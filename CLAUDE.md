@@ -5,7 +5,9 @@
 이 파일이 프롬프트보다 우선한다. README.md·shared/*.md와 부딪치면 멈추고 보고한다.
 
 ## 0. 실행 환경 (먼저 확인)
-- 이 PC는 Windows(PowerShell)이다. WSL 아님. Python은 설치돼 있지 않을 수 있다 → 없으면 PowerShell(`Invoke-WebRequest`)로 호출하고, `tools/*.py`는 Python 설치 후에만 실행한다.
+- 수집 작업은 **WSL(Ubuntu) 안에서** 한다. 작업 폴더는 `~/finance-peer-fisis`(OneDrive 밖). Python 3은 WSL에 있다(Windows 쪽에는 없음).
+  명령은 `wsl bash -lc "cd ~/finance-peer-fisis && <명령>"` 형태로 보낸다. 복잡한 명령은 스크립트 파일로 만들어 실행한다(따옴표·`$` 깨짐 방지).
+- 키는 Windows 사용자 환경변수(`FISIS_AUTH_KEY`, `DART_API_KEY`)에 있고, `WSLENV`(`FISIS_AUTH_KEY/u:DART_API_KEY/u`)로 WSL에 전달된다. 값 앞뒤 공백은 `strip()` 후 사용한다(FISIS 키는 32자, DART 키는 40자).
 - 작업 폴더가 `finance-peer-fisis`(git 저장소)가 아니면 멈추고 보고한다.
 - 시작하면 `git status`와 `git log -3 --oneline`으로 현재 상태를 한 줄 요약한다.
 
