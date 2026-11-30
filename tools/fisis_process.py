@@ -4,7 +4,7 @@ raw/ 의 append-only JSON을 읽어 표양식 표준(shared/table_format.md)에 
 processed/*.csv 를 생성한다. raw 는 절대 수정하지 않는다.
 
 시점 매핑 (분기말):
-    FY23=202312  FY24=202412  FY25=202512  25.6월=202506  26최신월=202603(202606 미공시)
+    FY23=202312  FY24=202412  FY25=202512  25.6월=202506  26최신월=202606
     Gap = 26최신 - 25.6월
 
 비율 지표: FISIS 공시비율(%)을 그대로 사용(직접 재계산 불가) → Gap은 %p 1열.
@@ -22,7 +22,8 @@ import json
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-RAW_SUBDIR = "202303_202606"
+# 202303_202606: 202603까지 존재(당시 202606 미공시) / 202606_202606: 이후 추가 수집분. 같은 키는 뒤 폴더가 우선
+RAW_SUBDIRS = ["202303_202606", "202606_202606"]
 
 # 시점 → base_month
 PERIODS = [
@@ -30,10 +31,10 @@ PERIODS = [
     ("FY24", "202412"),
     ("FY25", "202512"),
     ("25.6월", "202506"),
-    ("26최신월", "202603"),  # 202606 미공시 → 26.1Q 사용
+    ("26최신월", "202606"),  # 26.2Q말 (2026-11 기준 공시됨)
 ]
 GAP_BASE = "202506"   # 25.6월
-GAP_LATEST = "202603" # 26최신월
+GAP_LATEST = "202606" # 26최신월
 
 # KB(자사) 최상단, 이후는 자산규모 내림차순으로 런타임 정렬
 COMPANIES = {
@@ -51,13 +52,14 @@ BILLION = 1_000_000_000  # 원 → 십억원
 
 def load(sector: str, prefix: str, num: str, cd: str) -> dict:
     """{account_cd: {base_month: value_str}} 로 raw 로드."""
-    path = REPO_ROOT / sector / "raw" / RAW_SUBDIR / f"{prefix}{num}_{cd}.json"
-    if not path.exists():
-        return {}
-    d = json.loads(path.read_text(encoding="utf-8"))
     out: dict[str, dict[str, str]] = {}
-    for r in d["rows"]:
-        out.setdefault(r["account_cd"], {})[r["base_month"]] = r.get("a")
+    for sub in RAW_SUBDIRS:
+        path = REPO_ROOT / sector / "raw" / sub / f"{prefix}{num}_{cd}.json"
+        if not path.exists():
+            continue
+        d = json.loads(path.read_text(encoding="utf-8"))
+        for r in d["rows"]:
+            out.setdefault(r["account_cd"], {})[r["base_month"]] = r.get("a")
     return out
 
 
