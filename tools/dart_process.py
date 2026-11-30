@@ -121,7 +121,15 @@ def build_fin(fs: str):
             vals = [pick(cache[(cd, y, rc)], kind, ids, rc) for _, y, rc in PERIODS]
             ga, gp = gap(vals[4], vals[6])
             note = "기말 잔액" if kind == "BS" else "손익: FY=연간, 반기·3분기=누적"
-            rows.append([COMPANIES[cd], cd, label, *[fmt(v) for v in vals], ga, gp, f"{fs_label} 기준. {note}"])
+            shown = label
+            note2 = f"{fs_label} 기준. {note}"
+            if fs == "CFS" and label == "당기순이익":
+                shown = "당기순이익(비지배지분 포함)"
+                note2 += ". 연결 순이익은 아래 '지배기업 순이익'을 기준으로 본다"
+            if fs == "CFS" and label == "지배기업 순이익":
+                shown = "지배기업 순이익(연결 기준 순이익)"
+                note2 += ". 지배기업 소유주지분 귀속 순이익(비지배지분 제외). 신한·우리금융·메리츠는 해당 계정이 연결 손익계산서에 없어 '없음'"
+            rows.append([COMPANIES[cd], cd, shown, *[fmt(v) for v in vals], ga, gp, note2])
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"재무요약_{fs_label}_십억원.csv"
     with path.open("w", encoding="utf-8-sig", newline="") as f:

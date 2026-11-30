@@ -108,9 +108,15 @@ def main():
         for lab, bm, y, rc, mult in [("FY23", "202312", 2023, "11011", 1), ("FY24", "202412", 2024, "11011", 1),
                                      ("FY25", "202512", 2025, "11011", 1), ("25.6월", "202506", 2025, "11012", 2),
                                      ("26.6월", "202606", 2026, "11012", 2)]:
-            o, c = pl(dc, y, rc, "OFS", "ifrs-full_ProfitLoss"), pl(dc, y, rc, "CFS", "ifrs-full_ProfitLoss")
+            o = pl(dc, y, rc, "OFS", "ifrs-full_ProfitLoss")
+            # 연결 순이익은 지배기업 소유주지분 기준. 해당 계정이 없는 회사(신한·우리금융·메리츠)는 연결 전체 순이익으로 대체
+            c = pl(dc, y, rc, "CFS", "ifrs-full_ProfitLossAttributableToOwnersOfParent")
+            c_note = "연결=지배기업 순이익"
+            if c is None:
+                c = pl(dc, y, rc, "CFS", "ifrs-full_ProfitLoss")
+                c_note = "연결=전체 순이익(지배기업 계정 없음)"
             add(nm, "당기순이익", lab, g("E", bm), None if o is None else o * mult, None if c is None else c * mult,
-                "DART는 반기누적×2(연환산 가정)" if mult == 2 else "")
+                c_note + (", DART는 반기누적×2(연환산 가정)" if mult == 2 else ""))
         for item, acct, aid in [("자본 평잔", "I", "ifrs-full_Equity"), ("총자산 평잔", "A", "ifrs-full_Assets")]:
             for lab, bm, y in [("FY24", "202412", 2024), ("FY25", "202512", 2025)]:
                 def avg(fs):
