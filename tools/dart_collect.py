@@ -4,12 +4,12 @@
 
 사용:
     python3 tools/dart_collect.py list                 # 정기공시(사업·반기·분기보고서 등) 목록
-    python3 tools/dart_collect.py fin                  # 단일회사 전체 재무제표 (연결 우선, 없으면 별도)
-    python3 tools/dart_collect.py fin --years 2025 2026
+    python3 tools/dart_collect.py fin                  # 단일회사 전체 재무제표 — 연결(CFS)·별도(OFS) 둘 다
+    python3 tools/dart_collect.py fin --years 2025 2026 --fs OFS
 
 저장 위치: capital/dart/raw/  (append-only: 이미 있는 파일은 건너뛴다)
     list/{corp_code}.json
-    fin/{corp_code}_{year}_{reprt}_{fs}.json   (fs: CFS 연결 / OFS 별도)
+    fin/{corp_code}_{year}_{reprt}_{fs}.json   (fs: CFS 연결 / OFS 별도 — 둘 다 보관)
     fin_missing.json                           (조회했지만 데이터 없는 조합 기록)
 
 중단 규칙: status 020(요청 제한 초과)·010/011/012(키·IP 문제)는 즉시 중단하고 부분 결과를 남긴다.
@@ -89,23 +89,27 @@ def collect_list(bgn: str, end: str):
         print(f"[{nm}] 정기공시 {len(rows)}건 → {path.relative_to(REPO_ROOT)}")
 
 
-def collect_fin(years: list[int]):
+def collect_fin(years: list[int], fs_list: list[str]):
+    """연결(CFS)·별도(OFS)를 각각 따로 받는다. 이미 있는 파일은 건너뛴다.
+
+    과거 버전은 연결이 있으면 별도를 받지 않았다(별도가 필요한 FISIS 대조에 쓸 수 없었음).
+    fin_missing.json 의 옛 항목('no data(CFS/OFS)')은 두 기준 모두 없는 것으로 본다.
+    """
     out_dir = RAW / "fin"
     out_dir.mkdir(parents=True, exist_ok=True)
     miss_path = RAW / "fin_missing.json"
     missing = json.loads(miss_path.read_text(encoding="utf-8")) if miss_path.exists() else []
-    seen_missing = {tuple(m[:3]) for m in missing}
+    seen_missing = {(m[0], m[1], m[2], "*" if str(m[3]).startswith("no data") else m[3]) for m in missing}
     calls = saved = 0
     try:
         for cd, nm in COMPANIES.items():
             for y in years:
                 for rc, rl in REPRTS.items():
-                    if any((out_dir / f"{cd}_{y}_{rc}_{fs}.json").exists() for fs in ("CFS", "OFS")):
-                        continue
-                    if (cd, str(y), rc) in seen_missing:
-                        continue
-                    got = False
-                    for fs in ("CFS", "OFS"):
+                    for fs in fs_list:
+                        if (out_dir / f"{cd}_{y}_{rc}_{fs}.json").exists():
+                            continue
+                        if (cd, str(y), rc, "*") in seen_missing or (cd, str(y), rc, fs) in seen_missing:
+                            continue
                         d = call("fnlttSinglAcntAll", {"corp_code": cd, "bsns_year": str(y),
                                                        "reprt_code": rc, "fs_div": fs})
                         calls += 1
@@ -115,11 +119,9 @@ def collect_fin(years: list[int]):
                                             "reprt_code": rc, "fs_div": fs, "rows": d["list"]},
                                            ensure_ascii=False, indent=1), encoding="utf-8")
                             saved += 1
-                            got = True
-                            break
-                    if not got:
-                        missing.append([cd, str(y), rc, "no data(CFS/OFS)"])
-                        print(f"  없음: {nm} {y} {rl}")
+                        else:
+                            missing.append([cd, str(y), rc, fs])
+                            print(f"  없음: {nm} {y} {rl} {fs} (status {d['status']})")
     finally:
         miss_path.write_text(json.dumps(missing, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"호출 {calls}회, 저장 {saved}건, 데이터 없음 누적 {len(missing)}건")
@@ -133,8 +135,10 @@ if __name__ == "__main__":
     pl.add_argument("--end", default=dt.date.today().strftime("%Y%m%d"))
     pf = sub.add_parser("fin")
     pf.add_argument("--years", nargs="+", type=int, default=[2023, 2024, 2025, 2026])
+    pf.add_argument("--fs", nargs="+", default=["CFS", "OFS"], choices=["CFS", "OFS"],
+                    help="CFS=연결, OFS=별도. FISIS는 별도 기준이므로 대조에는 OFS를 쓴다")
     a = p.parse_args()
     try:
-        collect_list(a.bgn, a.end) if a.cmd == "list" else collect_fin(a.years)
+        collect_list(a.bgn, a.end) if a.cmd == "list" else collect_fin(a.years, a.fs)
     except Fatal as e:
         sys.exit(f"치명적 오류로 중단: {e}")
