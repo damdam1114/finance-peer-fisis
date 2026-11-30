@@ -1,0 +1,96 @@
+{
+  "query": {
+    "financeCd": "0010255",
+    "listNo": "ST009",
+    "term": "Q",
+    "startBaseMm": "202606",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "12516184000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "I",
+      "account_nm": "자본(평잔)",
+      "a": "1834135000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "B",
+      "account_nm": "세전수익",
+      "a": "1940611000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "C",
+      "account_nm": "세전비용",
+      "a": "1740891000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "D",
+      "account_nm": "총경비",
+      "a": "107670000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "E",
+      "account_nm": "당기순이익",
+      "a": "163889000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "F",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "1.31"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "J",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "8.94"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "G",
+      "account_nm": "총자산경비율",
+      "a": ".86"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "H",
+      "account_nm": "수지비율",
+      "a": "89.71"
+    }
+  ]
+}

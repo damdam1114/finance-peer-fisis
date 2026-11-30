@@ -1,0 +1,72 @@
+{
+  "query": {
+    "financeCd": "0010268",
+    "listNo": "ST117",
+    "term": "Q",
+    "startBaseMm": "202606",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "연체율 산정 총채권(대차대조표  기준)",
+      "a": "15649571000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "연체율 산정 총채권(관리자산 기준)_1개월미만 연체액",
+      "a": "22154000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "연체율 산정 총채권(관리자산 기준)_1~3개월 연체액",
+      "a": "33341000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "연체율 산정 총채권(관리자산 기준)_3~6개월 연체액",
+      "a": "101790000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "연체율 산정 총채권(관리자산 기준)_6개월이상 연체액",
+      "a": "108472000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "연체율 산정 총채권(관리자산 기준)_연체액계",
+      "a": "243603000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "B",
+      "account_nm": "연체채권비율",
+      "a": "1.7"
+    }
+  ]
+}

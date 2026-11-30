@@ -1,0 +1,104 @@
+{
+  "query": {
+    "financeCd": "0010250",
+    "listNo": "SK008",
+    "term": "Q",
+    "startBaseMm": "202606",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "건전성 분류 총채권",
+      "a": "16004090000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "건전성 분류 총채권_고정",
+      "a": "128289000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류 총채권_회수의문",
+      "a": "161389000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "건전성 분류 총채권_추정손실",
+      "a": "101506000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "건전성 분류 총채권_고정이하여신",
+      "a": "391184000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "B",
+      "account_nm": "대손충당금 요적립액",
+      "a": "351358000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "C",
+      "account_nm": "대손충당금 실적립액",
+      "a": "514623000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "D",
+      "account_nm": "고정이하여신비율",
+      "a": "2.44"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "E",
+      "account_nm": "대손충당금적립비율(요적립액 대비)",
+      "a": "146.47"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "F",
+      "account_nm": "대손충당금적립비율(총여신 대비)",
+      "a": "3.22"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "G",
+      "account_nm": "대손충당금적립비율(고정이하여신 대비)",
+      "a": "131.56"
+    }
+  ]
+}
