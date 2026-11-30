@@ -1,0 +1,256 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE010",
+    "term": "Y",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "5863622000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "387365000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "-1.83"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "-107247000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "-27.69"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.75"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "102502000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "126.64"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "661135000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "522047000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "3392236000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "246814000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "-2.83"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "-96150000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "-38.96"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "2.45"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "83198000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "139.45"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "432149000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "309893000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "2580691000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "256626000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "-2.15"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "-55480000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "-21.62"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "2.84"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "73304000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "126.53"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "301003000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "237900000000"
+    }
+  ]
+}

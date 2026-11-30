@@ -1,0 +1,256 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE010",
+    "term": "Y",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "15905037000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "1889041000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".56"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "89056000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "4.71"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": ".79"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "126268000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "93.86"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1665504000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1774504000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "14400552000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "1865066000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".56"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "80799000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "4.33"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": ".99"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "142460000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "92.91"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1487421000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1600925000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "14071172000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "2047662000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".8"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "113059000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "5.52"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.16"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "163921000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "90.57"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1366298000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1508480000000"
+    }
+  ]
+}

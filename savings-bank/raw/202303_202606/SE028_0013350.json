@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE028",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5744711000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5744711000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "27925000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "950000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "143000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "4263803000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1191062000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "52768000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "208060000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5680786000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5680786000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "25054000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "800000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "220000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "4402047000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "998533000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "51052000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "203080000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5378843000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5378843000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "33060000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1294000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "238000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "4206599000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "862671000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "95558000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "179423000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4837544000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4837544000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "28900000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "375000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "172000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3745496000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "832209000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "63939000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "166453000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5099288000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5099288000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "35693000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "347000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "138000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3971895000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "893610000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "56659000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "140946000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4616378000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4616378000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "41321000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "292000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "149000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3388374000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "948241000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "101004000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "136997000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4908417000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4908417000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "26945000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "851000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "168000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3664265000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "937607000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "138192000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "140389000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4802548000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4802548000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "28392000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "939000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "187000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3520160000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1055726000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "52150000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "144994000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4777844000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4777844000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "29214000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "856000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "193000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3380143000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1183126000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "38537000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "145775000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4919074000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4919074000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "38165000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "992000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "234000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3507199000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1177200000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "35507000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "159777000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5021577000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5021577000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "45439000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1919000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "246000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3401849000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1295045000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "92258000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "184821000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5076049000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5076049000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "41647000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "826000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "140000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3419769000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1344534000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "56171000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "212962000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4847018000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4847018000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "31130000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "783000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "148000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3187959000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1337688000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "65517000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "223793000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4672623000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4672623000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "25449000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "876000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "121000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3105981000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1246373000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "61284000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "232539000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

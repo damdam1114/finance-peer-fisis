@@ -1,0 +1,352 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE011",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "339.52"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "3733377000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1099620000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "419.72"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "3204529000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "763495000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "144.83"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "3478310000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "2401707000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "245.11"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2948745000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1203020000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "368.81"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "3045253000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "825691000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "197.94"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2786503000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1407756000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "114.32"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1968364000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1721778000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "218.52"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2811365000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1286549000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "219.75"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2608503000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1187016000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "240.75"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2487679000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1033294000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "113.9"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "3421941000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "3004291000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "168.29"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1978237000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1175511000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "231.26"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2661720000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1150959000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "140.83"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "2270315000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1612102000000"
+    }
+  ]
+}

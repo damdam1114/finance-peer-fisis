@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "5323202000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "81259000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "201276000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "69611000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "352146000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.62"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "284736000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "286149000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.2"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "100.5"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "81.25"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4809417000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "127247000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "201880000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "23352000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "352479000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.33"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "243960000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "245177000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.93"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "100.5"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "69.55"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4364446000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "180869000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "228859000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "32364000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "442092000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "10.13"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "270952000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "273699000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.07"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.01"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "61.84"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "3600895000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "197784000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "225900000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "39332000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "463016000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.86"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "271021000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "271768000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.3"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "100.28"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "58.52"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "3157328000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "232519000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "234436000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "64315000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "531270000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "16.83"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "300712000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "309805000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.56"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "103.02"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "58.23"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2833084000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "289080000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "217363000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "44573000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "551016000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "19.45"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "273339000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "284873000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.81"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "104.22"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "51.63"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2462873000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "150118000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "167123000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "27424000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "344665000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "13.99"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "197105000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "199962000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.94"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.45"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "58.02"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2280074000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "137846000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "153110000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "32432000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "323388000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "14.18"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "188511000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "191530000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.2"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.6"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "59.23"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2095057000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "131047000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "146591000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "33145000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "310783000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "14.83"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "179035000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "182389000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.5"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.87"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "58.69"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1969492000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "96365000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "128153000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "31049000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "255567000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.98"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "156570000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "160455000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.99"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "102.48"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "62.78"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1909076000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "88269000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "114558000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "26987000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "229814000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.04"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "140927000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "143783000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.39"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "102.03"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "62.56"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1827234000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "66816000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "100851000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "26013000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "193680000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "10.6"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "125765000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "130259000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.98"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "103.57"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "67.25"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1895993000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "67293000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "93867000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "26431000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "187591000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.89"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "125872000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "127557000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.6"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.34"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "68"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1971250000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "58877000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "88008000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "25595000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "172480000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.75"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "121692000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "123326000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.12"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.34"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "71.5"
+    }
+  ]
+}

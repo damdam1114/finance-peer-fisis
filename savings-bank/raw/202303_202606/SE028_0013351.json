@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE028",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "12331908000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "12331908000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1600540000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1485000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "10724532000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "25000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "5317000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "12670631000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "12670631000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1388132000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1502000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "11276848000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4140000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "13062349000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "13062349000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1425271000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1272000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "11632489000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3307000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11927951000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11927951000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1633503000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1698000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "10289391000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3350000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11797492000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11797492000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1772201000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1309000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "10020860000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3113000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11239051000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11239051000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1886571000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1316000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "9346295000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4861000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11657016000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11657016000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "2048441000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1202000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "9599192000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "8173000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11611919000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11611919000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "2334594000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1435000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "9264771000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "11111000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "11573436000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "11573436000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3199771000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1428000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "8352363000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "19865000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "10977336000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "10977336000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3347963000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "2076000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "7611168000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "16120000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "10344536000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "10344536000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3220036000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1295000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "7116236000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "6960000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "9957375000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "9957375000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3252834000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1838000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "6696927000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "5770000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "9838698000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "9838698000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3481392000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "936000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "6350571000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "5792000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "10189051000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "10189051000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3299957000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "867000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "6882664000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "5556000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

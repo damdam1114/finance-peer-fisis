@@ -1,0 +1,464 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE018",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "10.81"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.29"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.52"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "8.18"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.53"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.53"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "7.79"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.05"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.47"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.57"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "8.17"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.03"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.38"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.65"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "7.72"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.38"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.64"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.74"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.16"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.21"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.42"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.78"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.43"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.83"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.05"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.79"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.67"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.76"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.93"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.82"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.02"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.35"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.5"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.85"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.66"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.45"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.58"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.87"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.13"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.14"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.27"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.87"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.8"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.75"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.85"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.89"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.72"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.42"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.55"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.87"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "12.5"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.75"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "9.91"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.84"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.73"
+    }
+  ]
+}

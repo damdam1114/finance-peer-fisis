@@ -1,0 +1,464 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE018",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.06"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.62"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.44"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.66"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.86"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.45"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.41"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.47"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "11.69"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.19"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.5"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "9.46"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.34"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "10.73"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.61"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.54"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.77"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.02"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.74"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.97"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "12.94"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.12"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.82"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.44"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.13"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.28"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.85"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.23"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.08"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.24"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.84"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.5"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.35"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.41"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.93"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.79"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "14.16"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.95"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "2.21"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "12.95"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "15.27"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "13"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "2.27"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "13.96"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "16.37"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "14.08"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "2.29"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "15.14"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "16.8"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "14.36"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "2.44"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "15.95"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.88"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "11.84"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "2.04"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "12.7"
+    }
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11796815000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "248156000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "444202000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "169397000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "861755000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.3"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "782003000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "1048345000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.96"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "134.06"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "120.91"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11876456000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "293273000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "383213000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "150923000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "827409000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.97"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "749449000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "988828000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.45"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "131.94"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "118.93"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "12165348000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "285234000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "386237000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "193265000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "864736000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.11"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "792240000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "1000113000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.37"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "126.24"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "115.17"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "12083468000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "322856000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "424408000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "166589000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "913853000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.56"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "792292000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "952835000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.13"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "120.26"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "104.17"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11781843000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "484839000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "477378000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "154780000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1116997000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.48"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "819007000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "991074000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.72"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "121.01"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "88.42"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11486423000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "690914000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "552586000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "134133000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1377633000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.99"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "827817000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "999814000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.96"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "120.78"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "72.21"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11144108000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "628274000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "503740000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "112989000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1245003000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.17"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "741108000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "905444000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.46"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "122.17"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "72.44"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11019167000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "482249000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "552237000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "57245000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1091731000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.91"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "686216000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "842432000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "122.76"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "76.78"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10856029000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "403348000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "608152000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "58141000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1069641000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.85"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "697727000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "828896000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.09"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "118.8"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "77.08"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10624516000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "344023000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "609260000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "95710000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "1048993000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.87"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "699911000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "819567000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.27"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "117.1"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "77.67"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "9948067000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "263061000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "567859000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "131824000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "962744000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.68"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "689466000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "788927000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.45"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "114.43"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "81.42"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "9794724000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "188706000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "524300000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "113918000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "826924000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.44"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "627244000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "705197000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.77"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.43"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.77"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10204624000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "216600000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "549781000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "125717000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "892098000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.74"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "680472000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "748636000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.78"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "110.02"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "83.43"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10594226000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "187531000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "588145000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "126199000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "901875000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.51"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "704890000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "769569000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.63"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "109.18"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.95"
+    }
+  ]
+}

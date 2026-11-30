@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2575799000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "41898000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "15070000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "43282000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "100250000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "3.89"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "105842000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "106953000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "3.72"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.05"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "106.05"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2576263000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "24430000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "20531000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "43112000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "88073000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "3.42"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "111461000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "113472000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.1"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.8"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "127.92"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2477743000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "19561000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "24830000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "58633000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "103024000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "4.16"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "128706000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "133489000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.08"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "103.72"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "129.03"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2406572000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "137591000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "42391000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "63301000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "243283000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "10.11"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "168247000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "183639000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.29"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "109.15"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "73.87"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2359344000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "190782000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "69214000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "27840000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "287836000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.2"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "150768000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "166168000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.83"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "110.21"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "56.31"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2254036000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "165542000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "86394000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "29986000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "281922000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.51"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "151720000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "164841000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.13"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "108.65"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "57.54"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2208095000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "141738000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "75221000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "34478000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "251437000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.39"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "143614000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "156999000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.98"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "109.32"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "61.43"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2159791000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "81197000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "97500000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "33413000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "212110000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.82"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "139178000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "148736000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.79"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.87"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "69.85"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2094930000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "74827000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "83533000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "40674000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "199034000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.5"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "134132000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "143254000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.74"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.8"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "71.32"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "2050081000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "67653000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "92083000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "49266000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "209002000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "10.19"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "146240000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "154149000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.41"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "105.41"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "72.49"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1985450000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "43129000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "92861000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "48619000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "184609000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.3"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "141399000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "146028000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.26"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "103.27"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "78.67"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1973459000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "28807000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "85471000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "57709000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "171987000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.72"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "141356000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "143281000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.16"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.36"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "81.88"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1943940000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "36361000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "80388000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "71423000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "188172000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.68"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "156564000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "159701000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.13"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "102"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.73"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "1909880000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "36833000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "65672000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "68332000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "170837000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "8.94"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "146151000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "148674000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.72"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.73"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "86.9"
+    }
+  ]
+}

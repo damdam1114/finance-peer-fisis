@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "13838026000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "160153000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "268859000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "94457000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "523469000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "3.78"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "453874000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "602431000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "3.92"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "132.73"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "115.08"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "13441800000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "211805000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "318726000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "99319000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "629850000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "4.69"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "489598000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "649926000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.39"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "132.75"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "103.19"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "12900633000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "259195000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "375648000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "121297000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "756140000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "5.86"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "541648000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "636387000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.53"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "117.49"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.16"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "12230668000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "275210000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "314012000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "134727000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "723949000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "5.92"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "517633000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "606743000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.6"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "117.21"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "83.81"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11784939000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "318947000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "339412000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "163482000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "821841000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.97"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "558847000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "647506000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.13"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "115.86"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "78.77"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11238440000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "296237000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "304189000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "167554000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "767980000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.83"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "532147000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "617420000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.15"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "116.02"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "80.4"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11166293000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "287680000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "260967000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "159133000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "707780000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.34"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "503028000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "577625000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.04"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "114.83"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "81.6"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11267951000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "271551000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "298589000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "146530000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "716670000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.36"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "508949000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "570295000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.96"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.05"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "79.56"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11325904000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "267071000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "314053000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "132547000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "713671000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.3"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "499293000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "562580000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.9"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.68"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "78.82"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "11217771000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "228987000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "291294000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "141170000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "661451000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "5.9"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "489360000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "549392000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.83"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.27"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "83.06"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10923759000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "217173000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "297411000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "134993000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "649577000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "5.95"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "492452000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "546723000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.94"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "111.02"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.17"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10792891000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "224903000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "310720000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "126405000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "662028000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.13"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "489757000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "544218000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.99"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "111.12"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "82.2"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10634453000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "227447000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "321555000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "133032000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "682034000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.41"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "514907000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "559557000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.21"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "108.67"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "82"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "10871289000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "225642000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "321841000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "144407000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "691890000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.36"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "531253000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "574198000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.15"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "108.08"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "82.96"
+    }
+  ]
+}

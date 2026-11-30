@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE019",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "24.93"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "238133000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "259612000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "695431000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.41"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "383515000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "259612000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "5611388000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "463093000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.42"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "247826000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "5611388000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "24.27"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "235683000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "259004000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "712254000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.97"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "403439000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "259004000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "5324593000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "466873000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.62"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "246163000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "5324593000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.02"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "219213000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "230893000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "721429000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.34"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "386570000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "230893000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "5127392000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "459472000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.7"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "292108000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "5127392000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.7"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "151178000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "181307000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "724208000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.46"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "379223000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "181307000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4879202000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "445100000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.75"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "280529000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4879202000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.9"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "154482000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "194329000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "719705000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.07"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "452968000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "194329000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4700132000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "440825000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.07"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "379115000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4700132000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.9"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "201781000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "239863000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "725563000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "8.57"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "588185000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "239863000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4519408000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "456836000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.01"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "362089000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4519408000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.83"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "199986000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "232262000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "727943000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "9.55"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "633426000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "232262000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4661893000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "463334000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.37"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "436914000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4661893000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "19.08"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "182930000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "214193000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "744627000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.48"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "530914000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "214193000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4665458000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "431502000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.5"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "349962000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4665458000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.54"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "212513000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "251605000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "735189000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "8.39"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "601928000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "251605000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4639361000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "461966000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.2"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "426785000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4639361000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.35"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "204899000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "240027000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "766986000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.06"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "530164000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "240027000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4552976000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "444752000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.33"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "333617000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4552976000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.5"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "220948000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "250097000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "777672000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.12"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "497929000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "250097000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4499248000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "450682000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.69"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "301151000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4499248000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "31.39"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "344983000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "364990000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "734039000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.43"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "619738000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "364990000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4512326000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "548380000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.54"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "295289000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4512326000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "31.25"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "360089000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "371985000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "780260000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.23"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "619227000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "371985000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4512000000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "545919000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.05"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "408240000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4512000000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "24.43"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "267204000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "278350000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "815462000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "5.93"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "514708000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "278350000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "4406317000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "423679000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.45"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "284287000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "4406317000000"
+    }
+  ]
+}

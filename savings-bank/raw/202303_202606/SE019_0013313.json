@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE019",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "13.96"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "49308000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "50686000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "302497000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.42"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "89785000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "50686000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2871201000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "122354000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.66"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "105160000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2871201000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "14.49"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "52078000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "54027000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "305373000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.21"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "87617000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "54027000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2896771000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "129276000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.52"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "101851000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2896771000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.99"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "63671000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "66216000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "308591000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.67"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "111924000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "66216000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2886285000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "142457000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.58"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "103375000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2886285000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "17.48"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "66424000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "69775000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "310135000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "123011000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "69775000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2807577000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "147581000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.85"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "108163000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2807577000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.5"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "86807000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "90867000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "312929000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.26"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "172623000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "90867000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2669345000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "161015000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.33"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "142272000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2669345000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.25"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "97869000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "106177000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "314798000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.96"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "203304000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "106177000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2624814000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "170473000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.38"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "141194000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2624814000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.61"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "104299000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "113645000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "328137000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.32"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "216756000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "113645000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2557703000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "169687000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.39"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "163545000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2557703000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "22.44"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "101226000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "109833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "341200000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.82"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "200353000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "109833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2534888000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "163798320000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.47"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "163927000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2534888000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.11"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "104798000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "113542000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "339934000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.7"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "202443000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "113542000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2566928000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "164647000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.98"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "179079000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2566928000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "22.08"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "101339000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "109934000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "349108000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.52"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "194573000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "109934000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2558819000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "156240000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.32"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "161590000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2558819000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.05"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "97319000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "103992000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "358290000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.02"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "177756000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "103992000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2598196000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "152406000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.65"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "146687000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2598196000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.3"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "94183000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "98611000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "365283000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.49"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "157944000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "98611000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2532213000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "146427000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.05"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "127826000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2532213000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.8"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "103100000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "107548000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "365283000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.29"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "168578000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "107548000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2831024000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "160841000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.92"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "139425000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2831024000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.45"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "111251000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "115341000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "359020000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.99"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "172817000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "115341000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "3061467000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "173864000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.58"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "140326000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "3061467000000"
+    }
+  ]
+}

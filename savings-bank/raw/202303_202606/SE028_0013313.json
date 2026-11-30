@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE028",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2476156000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2476156000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "4009000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2457980000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "2872000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "8926000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "2369000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2551380000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2551380000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "3693000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2517697000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "3103000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "25101000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "1786000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2622031000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2622031000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "2929000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2522200000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "2533000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "92711000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "1658000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2459588000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2459588000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "79565000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2313719000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "2207000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "62251000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "1846000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2378503000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2378503000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "213218000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2107170000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1773000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "54088000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "2254000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2315617000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2315617000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "210049000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1967651000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1795000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "133270000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "2852000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2320274000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2320274000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "220420000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1950128000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1904000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "144958000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "2864000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2276139000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2276139000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "241413000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1894820000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1871000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "134574000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3461000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2239614000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2239614000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "278245000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1899856000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1597000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "55750000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4166000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2273751000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2273751000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "236073000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1987573000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1585000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "44259000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4261000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2478712000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2478712000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "247931000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2019464000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1617000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "205649000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4051000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2433745000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2433745000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "259594000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2019707000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1856000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "148570000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "4018000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2885083000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2885083000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "263030000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2448238000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1940000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "167885000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3990000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "3107373000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "3107373000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "236783000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2641436000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "1627000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "223886000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "3641000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

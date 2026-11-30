@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "5611388000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "127914000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "97844000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "157757000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "383515000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "6.83"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "452481000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "473740000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "7.8"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "104.7"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "122.86"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "5324593000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "151454000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "105127000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "146858000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "403439000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.58"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "451571000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "474872000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.38"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "105.16"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "117.44"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "5127392000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "182888000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "52201000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "151481000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "386570000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.54"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "430323000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "467448000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.62"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "108.63"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "120.82"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4879202000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "244546000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "81437000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "53240000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "379223000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.77"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "357415000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "451515000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "8.86"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "126.33"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "119.01"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4700132000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "328580000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "92452000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "31936000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "452968000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.64"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "348899000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "440825000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.05"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "126.35"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "96.3"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4519408000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "436555000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "103998000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "47632000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "588185000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "13.01"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "364782000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "460814000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.91"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "126.33"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "78.17"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4661893000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "488687000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "109914000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "34825000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "633426000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "13.59"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "362174000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "467166000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.76"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "128.99"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "73.55"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4665458000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "374059000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "116271000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "40584000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "530914000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.38"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "346168000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "434682000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.13"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "125.57"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "81.58"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4639361000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "415193000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "134664000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "52071000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "601928000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.97"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "374784000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "465070000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.75"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "124.09"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "76.98"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4552976000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "328186000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "143225000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "58753000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "530164000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.64"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "365677000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "447854000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.55"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "122.47"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "83.94"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4499248000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "241627000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "191119000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "65183000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "497929000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.07"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "383280000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "453818000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.74"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "118.4"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "90.78"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4512326000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "223777000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "218182000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "177779000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "619738000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "13.73"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "503928000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "551516000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "11.76"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "109.44"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "88.74"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4512000000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "210538000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "219588000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "189101000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "619227000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "13.72"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "516732000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "548702000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "11.75"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.19"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "88.41"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "4406317000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "198449000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "213864000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "102395000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "514708000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.68"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "401155000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "426358000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "9.32"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.28"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "82.65"
+    }
+  ]
+}

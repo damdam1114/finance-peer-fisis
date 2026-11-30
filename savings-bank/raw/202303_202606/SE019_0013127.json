@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE019",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.72"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "61465000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "59662000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "236917000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.57"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "100250000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "61465000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2575799000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "103392000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.23"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "109054000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2575799000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "20.4"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "60278000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "60273000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "235162000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.13"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "88073000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "60273000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2576263000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "110306000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.42"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "88230000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2576263000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "25.3"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "77008000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "77909000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "226467000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.07"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "103024000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "77909000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2477743000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "130766000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.26"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "105552000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2477743000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "41.2"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "118064000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "130199000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "156395000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "5.08"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "243283000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "130199000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2406572000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "180122000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.51"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "108439000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2406572000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "36.25"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "107282000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "121649000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "174328000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.57"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "287836000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "121649000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2359344000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "163355000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.85"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "161558000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2359344000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "37.92"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "112410000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "124862000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "171592000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.51"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "281922000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "124862000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2254036000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "162531000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.22"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "162690000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2254036000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "37.3"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "107133000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "119472000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "167739000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.43"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "251437000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "119472000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2208095000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "155346000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.87"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "195955000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2208095000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "37.17"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "104854000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "112799000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "169300000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.94"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "212110000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "112799000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2159791000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "148057000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.72"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "188338000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2159791000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "36.17"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "101722000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "109180000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "172079000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.6"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "199034000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "109180000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2094930000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "142623000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.51"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "199299000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2094930000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "39.9"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "113705000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "119773000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "165203000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.7"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "209002000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "119773000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "2050081000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "153329000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.78"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "180088000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "2050081000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "39.39"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "110156000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "113223000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "166444000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.88"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "184609000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "113193000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "1985450000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "145559000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.48"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "168338000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "1985450000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "40.66"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "112547000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "113447000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "163384000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.2"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "171987000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "113447000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "1973459000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "142451000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.52"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "128657000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "1973459000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "45.3"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "127479000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "129634000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "151785000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.28"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "188172000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "129560000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "1943940000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "159385000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.32"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "161709000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "1943940000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "42.47"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "116820000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "118404000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "156650000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.98"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "170837000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "118404000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "1909880000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "148362000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.91"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "151081000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "1909880000000"
+    }
+  ]
+}

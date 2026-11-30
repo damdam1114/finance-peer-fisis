@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE008",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6904999000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "112131000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "100789000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "25096000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "238016000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "3.45"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "220902000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "226422000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "2.72"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "102.5"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "93.16"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6749387000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "136222000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "136845000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "20646000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "293713000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "4.35"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "261479000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "268506000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "3.29"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "102.69"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "91.19"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6989245000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "167731000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "145663000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "34021000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "347415000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "4.97"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "288259000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "292995000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "3.52"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "101.64"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "84.1"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6910510000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "236152000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "158391000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "14011000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "408554000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "5.91"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "287555000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "304011000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "3.75"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "105.72"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "74.19"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "7056260000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "362098000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "145095000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "25379000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "532572000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "7.55"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "319820000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "335198000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.16"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "104.81"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "62.7"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6996962000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "494101000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "147135000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "18539000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "659775000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.43"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "331933000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "342614000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.31"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "103.22"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "51.82"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "7152971000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "515745000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "118924000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "27121000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "661790000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.25"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "331049000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "345346000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.26"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "104.32"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "51.99"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "7512011000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "529152000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "137380000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "19532000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "686064000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.13"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "340872000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "361413000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.38"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.03"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "52.56"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "7363556000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "566421000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "152926000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "14686000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "734033000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.97"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "350521000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "374038000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "4.69"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "106.71"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "50.9"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "7189815000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "521750000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "166315000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "28447000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "716512000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.97"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "361800000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "390949000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.08"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "108.06"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "54.43"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6917109000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "496654000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "141865000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "35364000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "673883000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "9.74"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "343929000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "388414000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.27"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.93"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "57.51"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6496646000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "558732000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "143846000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "51647000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "754225000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "11.61"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "361416000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "421362000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.07"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "116.59"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "55.76"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6472113000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "612801000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "166062000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "38019000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "816882000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "12.62"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "371574000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "419989000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "6.09"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "113.03"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "51.3"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "총여신",
+      "a": "6288233000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "건전성 분류결과",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "건전성 분류결과_고정",
+      "a": "507767000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "건전성 분류결과_회수의문",
+      "a": "138617000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "건전성 분류결과_추정손실",
+      "a": "30295000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "고정이하분류여신",
+      "a": "676679000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "고정이하여신비율",
+      "a": "10.76"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금요적립액",
+      "a": "333695000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "대손충당금적립잔액",
+      "a": "375798000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A7",
+      "account_nm": "대손충당금적립비율(총여신대비)",
+      "a": "5.63"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A8",
+      "account_nm": "대손충당금적립비율(요적립액대비)",
+      "a": "112.62"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A9",
+      "account_nm": "대손충당금적립비율(고정이하여신대비)",
+      "a": "55.38"
+    }
+  ]
+}

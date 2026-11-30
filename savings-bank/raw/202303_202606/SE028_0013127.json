@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE028",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2569486000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2569486000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "30330000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "195000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "8307000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2463940000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "64756000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "96000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "1862000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2537394000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2537394000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "59347000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "195000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "10653000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2404494000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "61607000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "97000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "1001000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2724819000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2724819000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "111451000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "195000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "11767000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2534396000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "5500000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "60928000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "98000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "484000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2332271000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2332271000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "161739000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "16000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "8515000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2094659000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "6198000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "60700000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "99000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "345000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2450622000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2450622000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "222134000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "15000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "6142000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2160881000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "244000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "60947000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "100000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "159000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2229374000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2229374000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "259750000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "12000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "6300000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1883750000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "28697000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "50723000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "100000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "42000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2187974000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2187974000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "263353000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "14000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "6053000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1843815000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "34262000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "40367000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "102000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2267670000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2267670000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "296236000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "7000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "3832000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1892300000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "41191000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "33993000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "103000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2093647000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2093647000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "328504000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "7000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "3325000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1712106000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "14835000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "34761000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "101000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2044665000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2044665000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "314639000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "3127000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1637923000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "57128000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "31730000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "102000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2175963000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2175963000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "348808000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "3255000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1603979000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "186272000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "33532000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "103000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "9000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "1932147000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "1932147000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "387366000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "2129000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1494860000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "11235000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "36458000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "86000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "8000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2006321000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2006321000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "403442000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "1190000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1506167000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "52646000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "42784000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "87000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "1978158000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "1978158000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "361146000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "1519000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1549517000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "22391000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "43492000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "88000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE018",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.39"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "12.1"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.29"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "10.98"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "13.79"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "12.5"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.29"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.24"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "14.54"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "13.24"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.29"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.13"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "15"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "13.7"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.29"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "11.88"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "15.43"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "14.13"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "12.44"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "16.23"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "14.93"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "13.27"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "16.88"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "15.59"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "12.66"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "17.24"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "15.94"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "13.54"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "17.81"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "16.51"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "14.26"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "17.95"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "16.65"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "13.75"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "18.51"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "17.22"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "13.66"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "19.39"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "18.09"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "15.4"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "19.75"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "18.45"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "15.98"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "BIS기준 자기자본비율",
+      "a": "19.52"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기본자본비율",
+      "a": "18.22"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "보완자본비율",
+      "a": "1.3"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "단순자기자본 비율",
+      "a": "16.01"
+    }
+  ]
+}

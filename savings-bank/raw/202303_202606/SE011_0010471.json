@@ -1,0 +1,352 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE011",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "값"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "153.21"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1012223000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "660682000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "229.2"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1805983000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "787955000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "133.39"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1728634000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1295942000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "128.78"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "1367461000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "1061851000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "123.7"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "827515000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "668965000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "148.96"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "716714000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "481154000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "141.24"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "896285000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "634573000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "267.76"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "733728000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "274028000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "215.93"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "736324000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "341005000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "176.11"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "583171000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "331143000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "108.97"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "618316000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "567429000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "169.97"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "337851000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "198766000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "117.83"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "269322000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "228576000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "유동성비율",
+      "a": "140.17"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "유동성비율_유동성자산",
+      "a": "350571000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "유동성비율_유동성부채",
+      "a": "250111000000"
+    }
+  ]
+}

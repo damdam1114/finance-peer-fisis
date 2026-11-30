@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE028",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5378323000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5378323000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1539000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "4000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "411000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "4892095000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "454757000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "29517000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5723790000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5723790000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1395000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "346000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "5055255000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "637815000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "28974000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "5116812000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "5116812000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1446000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "3000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "254000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "4563377000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "470225000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "50000000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "31507000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "4171536000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "4171536000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1456000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "3000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "149000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "3860818000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "282588000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "26522000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "3194286000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "3194286000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1580000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "150000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2959388000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "205825000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "27342000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2845798000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2845798000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1464000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "155000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2650320000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "174279000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "19580000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2756192000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2756192000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1134000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "171000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2587499000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "149327000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "18061000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2486490000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2486490000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "2275000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "185000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2325087000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "140123000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "18818000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2343550000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2343550000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1480000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "217000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2186903000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "138513000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "16437000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2168728000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2168728000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1444000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "26000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "258000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2022449000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "128830000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "15721000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2168698000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2168698000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1182000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "301000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "2028033000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "123712000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "15470000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "1930644000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "1930644000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1241000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "347000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1819235000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "94759000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "15062000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "1933782000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "1933782000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1554000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "339000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1840504000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "77471000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "13914000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "예수부채",
+      "a": "2056483000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "예수부채_예수금",
+      "a": "2056483000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "예수부채_예수금_(보 통 예 금)",
+      "a": "1461000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "예수부채_예수금_(별 단 예 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "예수부채_예수금_(수 입 계 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "예수부채_예수금_(수 입 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "예수부채_예수금_(자유 적립 예금)",
+      "a": "335000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "예수부채_예수금_(정 기 예 금)",
+      "a": "1903710000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "예수부채_예수금_(저 축 예 금)",
+      "a": "108902000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "예수부채_예수금_(기업 자유 예금)",
+      "a": "30000000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "예수부채_예수금_(정 기 적 금)",
+      "a": "12075000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1C",
+      "account_nm": "예수부채_예수금_(근로자장기저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1D",
+      "account_nm": "예수부채_예수금_(가계 장기 저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1E",
+      "account_nm": "예수부채_예수금_(근로자우대저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "예수부채_예수금_(장기주택마련저축)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "예수부채_예수금_(기 타 예 수 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수부채_표지어음예수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "예수부채_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

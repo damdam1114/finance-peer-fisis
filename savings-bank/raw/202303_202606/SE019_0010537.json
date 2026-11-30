@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE019",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "7.92"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "104625000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "104629000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1217031000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "1.99"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "238016000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "104629000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6904999000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "216395000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "3.61"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "249126000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6904999000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "9.46"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "126281000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "128015000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1207136000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.55"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "293713000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "128015000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6749387000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "257250000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.13"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "278949000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6749387000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "11.18"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "152957000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "152857000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1215287000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.9"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "347415000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "152857000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6989245000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "282846000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "4.73"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "330421000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6989245000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "11.18"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "152983000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "153581000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1214862000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.85"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "408554000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "153581000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6910510000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "294996000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.14"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "355370000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6910510000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "14.12"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "186931000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "191199000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1132439000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "5.07"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "532572000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "191199000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "7056260000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "327380000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.36"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "519035000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "7056260000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "15.35"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "207510000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "211246000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1140599000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.73"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "659775000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "211246000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6996962000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "335792000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.08"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "495510000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6996962000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "14.94"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "205212000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "213427000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1159933000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.58"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "661790000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "213427000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "7152971000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "338948000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.15"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "582790000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "7152971000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "15.35"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "211580000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "225926000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1152782000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.43"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "686064000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "225926000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "7512011000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "356215000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.13"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "610531000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "7512011000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "15.83"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "223886000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "246041000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1168316000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.98"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "734033000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "246041000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "7363556000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "369568000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.21"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "677855000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "7363556000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.13"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "231532000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "259515000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1175721000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.72"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "716512000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "259515000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "7189815000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "386500000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.42"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "677621000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "7189815000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "15.21"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "219879000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "263337000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1182650000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.28"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "673883000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "263337000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6917109000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "384311000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.47"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "585825000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6917109000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.99"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "249922000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "306616000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1164187000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.36"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "754225000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "306616000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6496646000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "417511000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.59"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "558170000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6496646000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "16.68"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "263316000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "309045000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1269145000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "8.39"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "816882000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "309045000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6472113000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "415810000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.92"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "641803000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6472113000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "13.68"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "218251000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "258257000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1336983000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "7.07"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "676679000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "258257000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "6288233000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "371666000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.57"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "539168000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "6288233000000"
+    }
+  ]
+}

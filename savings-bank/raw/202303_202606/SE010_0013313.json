@@ -1,0 +1,256 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE010",
+    "term": "Y",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "3080246000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "295340000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".49"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "14963000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "5.07"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.46"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "44896000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "93.15"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "256023000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "274852000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "2880188000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "310280000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "1.06"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "30554000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "9.85"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.83"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "52798000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "84.99"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "222089000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "261304000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "2857257000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "333502000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "1.2"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "34405000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "10.32"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.96"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "55899000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "82.59"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "212267000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "256999000000"
+    }
+  ]
+}

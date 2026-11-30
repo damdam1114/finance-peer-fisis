@@ -1,0 +1,256 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE010",
+    "term": "Y",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "14541777000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "1300013000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".49"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "71091000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "5.47"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.39"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "201841000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "94.78"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1557468000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1643296000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "13702981000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "1464467000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": ".29"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "39218000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "2.68"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.38"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "188632000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "97.86"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1477747000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1510030000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "총자산(평잔)",
+      "a": "13080970000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "자기자본(평잔)",
+      "a": "1549497000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "총자산순이익률(ROA)",
+      "a": "1.29"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "당기순이익",
+      "a": "168758000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "자기자본순이익률(ROE)",
+      "a": "10.89"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E",
+      "account_nm": "총자산경비율",
+      "a": "1.46"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "E1",
+      "account_nm": "판매비와 일반관리비",
+      "a": "190881000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F",
+      "account_nm": "수지비율",
+      "a": "89.67"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F1",
+      "account_nm": "수지비율_영업비용",
+      "a": "1333234000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "F2",
+      "account_nm": "수지비율_영업수익",
+      "a": "1486897000000"
+    }
+  ]
+}

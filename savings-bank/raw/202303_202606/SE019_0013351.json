@@ -1,0 +1,1360 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE019",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원,%",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.4"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "459789000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "595122000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1369960000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.47"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "861755000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "595122000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11796815000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "1015499000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.83"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "805983000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11796815000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "22"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "421696000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "536923000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1380261000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.66"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "827409000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "536923000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11876456000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "956990000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.69"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "794616000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11876456000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.2"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "460168000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "555502000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1428039000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "2.76"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "864736000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "555502000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "12165348000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "971351000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.29"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "886880000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "12165348000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "22.85"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "465587000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "571525000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1465739000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.07"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "913853000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "571525000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "12083468000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "935011000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.86"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "828700000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "12083468000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "24.04"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "519255000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "646667000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1513631000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.35"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1116997000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "646667000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11781843000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "975613000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "8.87"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "1045534000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11781843000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "26.11"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "591616000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "741849000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1524031000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "6.06"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1377633000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "741849000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11486423000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "986313000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.76"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "1120716000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11486423000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "23.64"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "523690000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "666442000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1548521000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "5.64"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1245003000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "666442000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11144108000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "893082000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.72"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "1082705000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11144108000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.13"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "457229000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "601699000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1562532000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.81"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1091731000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "601699000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "11019167000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "830669000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.05"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "997647000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "11019167000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.64"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "477861000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "597821000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1610539000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.7"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1069641000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "597821000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "10856029000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "820021000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "9.08"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "986117000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "10856029000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.51"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "498198000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "609841000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1706445000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.48"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "1048993000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "609841000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "10624516000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "812685000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.35"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "780527000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "10624516000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "21.15"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "496861000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "591116000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1758367000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "4.05"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "962744000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "591116000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "9948067000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "782195000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "7.28"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "723809000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "9948067000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "18.55"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "435635000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "509198000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1839716000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.49"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "826924000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "509198000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "9794724000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "698800000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "5.84"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "572330000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "9794724000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "18.83"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "470889000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "538682000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1961957000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.73"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "892098000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "538682000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "10204624000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "740680000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.84"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "697525000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "10204624000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "손실위험도 가중여신비율",
+      "a": "22.55"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신",
+      "a": "483801000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "손실위험도 가중여신비율_(대손충당금)",
+      "a": "548188000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "손실위험도 가중여신비율_자기자본",
+      "a": "1596889000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "순고정이하 여신비율",
+      "a": "3.6"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B1",
+      "account_nm": "순고정이하 여신비율_고정이하분류여신",
+      "a": "901875000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B2",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "548188000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B3",
+      "account_nm": "순고정이하 여신비율_총여신",
+      "a": "10594226000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B4",
+      "account_nm": "순고정이하 여신비율_(대손충당금)",
+      "a": "760590000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "연체율",
+      "a": "6.58"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C1",
+      "account_nm": "연체율_연체금액",
+      "a": "697089000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C2",
+      "account_nm": "연체율_총여신",
+      "a": "10594226000000"
+    }
+  ]
+}
