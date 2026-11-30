@@ -1,0 +1,6188 @@
+{
+  "sector": "savings-bank",
+  "label": "상호저축은행",
+  "divisions": {
+    "E": {
+      "name": "상호저축은행",
+      "companies": [
+        {
+          "finance_cd": "0010529",
+          "finance_nm": "(구)부민상호저축은행[폐]",
+          "finance_path": "저축은행/(구)부민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010583",
+          "finance_nm": "(주)으뜸상호저축은행[폐]",
+          "finance_path": "저축은행/(주)으뜸상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010519",
+          "finance_nm": "(주)전북상호저축은행[폐]",
+          "finance_path": "저축은행/(주)전북상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010524",
+          "finance_nm": "(주)현대상호저축은행[폐]",
+          "finance_path": "저축은행/(주)현대상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010478",
+          "finance_nm": "CK저축은행",
+          "finance_path": "저축은행/CK저축은행"
+        },
+        {
+          "finance_cd": "0010358",
+          "finance_nm": "HB저축은행",
+          "finance_path": "저축은행/HB저축은행"
+        },
+        {
+          "finance_cd": "0012357",
+          "finance_nm": "OK2저축은행[폐]",
+          "finance_path": "저축은행/OK2저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010432",
+          "finance_nm": "갑을상호저축은행[폐]",
+          "finance_path": "저축은행/갑을상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010452",
+          "finance_nm": "경기상호저축은행[폐]",
+          "finance_path": "저축은행/경기상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010577",
+          "finance_nm": "경남상호저축은행[폐]",
+          "finance_path": "저축은행/경남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010567",
+          "finance_nm": "경북상호저축은행[폐]",
+          "finance_path": "저축은행/경북상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010434",
+          "finance_nm": "경북상호저축은행[폐]",
+          "finance_path": "저축은행/경북상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010570",
+          "finance_nm": "경은상호저축은행[폐]",
+          "finance_path": "저축은행/경은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010420",
+          "finance_nm": "경인상호저축은행[폐]",
+          "finance_path": "저축은행/경인상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010447",
+          "finance_nm": "경일상호저축은행[폐]",
+          "finance_path": "저축은행/경일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010548",
+          "finance_nm": "경일상호저축은행[폐]",
+          "finance_path": "저축은행/경일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010549",
+          "finance_nm": "경주상호저축은행[폐]",
+          "finance_path": "저축은행/경주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010390",
+          "finance_nm": "고려저축은행",
+          "finance_path": "저축은행/고려저축은행"
+        },
+        {
+          "finance_cd": "0010545",
+          "finance_nm": "골든브릿지저축은행[폐]",
+          "finance_path": "저축은행/골든브릿지저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010532",
+          "finance_nm": "광은상호저축은행[폐]",
+          "finance_path": "저축은행/광은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010525",
+          "finance_nm": "광주상호저축은행[폐]",
+          "finance_path": "저축은행/광주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010472",
+          "finance_nm": "구리상호저축은행[폐]",
+          "finance_path": "저축은행/구리상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010344",
+          "finance_nm": "국민상호저축은행[폐]",
+          "finance_path": "저축은행/국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010581",
+          "finance_nm": "국민상호저축은행[폐]",
+          "finance_path": "저축은행/국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010495",
+          "finance_nm": "국보상호저축은행[폐]",
+          "finance_path": "저축은행/국보상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010496",
+          "finance_nm": "국일상호저축은행[폐]",
+          "finance_path": "저축은행/국일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010391",
+          "finance_nm": "국제저축은행",
+          "finance_path": "저축은행/국제저축은행"
+        },
+        {
+          "finance_cd": "0010376",
+          "finance_nm": "금정상호저축은행[폐]",
+          "finance_path": "저축은행/금정상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010421",
+          "finance_nm": "금화저축은행",
+          "finance_path": "저축은행/금화저축은행"
+        },
+        {
+          "finance_cd": "0010357",
+          "finance_nm": "기산상호저축은행[폐]",
+          "finance_path": "저축은행/기산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010476",
+          "finance_nm": "기은상호저축은행[폐]",
+          "finance_path": "저축은행/기은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010552",
+          "finance_nm": "김천상호저축은행[폐]",
+          "finance_path": "저축은행/김천상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010449",
+          "finance_nm": "남양저축은행",
+          "finance_path": "저축은행/남양저축은행"
+        },
+        {
+          "finance_cd": "0010388",
+          "finance_nm": "다올저축은행",
+          "finance_path": "저축은행/다올저축은행"
+        },
+        {
+          "finance_cd": "0010436",
+          "finance_nm": "대구국민상호저축은행[폐]",
+          "finance_path": "저축은행/대구국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010435",
+          "finance_nm": "대구상호저축은행[폐]",
+          "finance_path": "저축은행/대구상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010392",
+          "finance_nm": "대동상호저축은행[폐]",
+          "finance_path": "저축은행/대동상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010485",
+          "finance_nm": "대명상호저축은행",
+          "finance_path": "저축은행/대명상호저축은행"
+        },
+        {
+          "finance_cd": "0010437",
+          "finance_nm": "대백저축은행",
+          "finance_path": "저축은행/대백저축은행"
+        },
+        {
+          "finance_cd": "0010466",
+          "finance_nm": "대생상호저축은행[폐]",
+          "finance_path": "저축은행/대생상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010423",
+          "finance_nm": "대신상호저축은행[폐]",
+          "finance_path": "저축은행/대신상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0012840",
+          "finance_nm": "대신저축은행",
+          "finance_path": "저축은행/대신저축은행"
+        },
+        {
+          "finance_cd": "0010553",
+          "finance_nm": "대아상호저축은행",
+          "finance_path": "저축은행/대아상호저축은행"
+        },
+        {
+          "finance_cd": "0010450",
+          "finance_nm": "대양상호저축은행[폐]",
+          "finance_path": "저축은행/대양상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010538",
+          "finance_nm": "대운상호저축은행[폐]",
+          "finance_path": "저축은행/대운상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010568",
+          "finance_nm": "대원상호저축은행",
+          "finance_path": "저축은행/대원상호저축은행"
+        },
+        {
+          "finance_cd": "0010497",
+          "finance_nm": "대전상호저축은행(구)[폐]",
+          "finance_path": "저축은행/대전상호저축은행(구)[폐]"
+        },
+        {
+          "finance_cd": "0010499",
+          "finance_nm": "대전상호저축은행[폐]",
+          "finance_path": "저축은행/대전상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010504",
+          "finance_nm": "대천상호저축은행[폐]",
+          "finance_path": "저축은행/대천상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010486",
+          "finance_nm": "대청상호저축은행[폐]",
+          "finance_path": "저축은행/대청상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010347",
+          "finance_nm": "대한상호저축은행[폐]",
+          "finance_path": "저축은행/대한상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010422",
+          "finance_nm": "대한상호저축은행[폐]",
+          "finance_path": "저축은행/대한상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010526",
+          "finance_nm": "대한저축은행",
+          "finance_path": "저축은행/대한저축은행"
+        },
+        {
+          "finance_cd": "0010498",
+          "finance_nm": "대화상호저축은행[폐]",
+          "finance_path": "저축은행/대화상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010372",
+          "finance_nm": "더블유저축은행[폐]",
+          "finance_path": "저축은행/더블유저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010528",
+          "finance_nm": "더블저축은행",
+          "finance_path": "저축은행/더블저축은행"
+        },
+        {
+          "finance_cd": "0010363",
+          "finance_nm": "더케이저축은행",
+          "finance_path": "저축은행/더케이저축은행"
+        },
+        {
+          "finance_cd": "0010482",
+          "finance_nm": "도민상호저축은행[폐]",
+          "finance_path": "저축은행/도민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010405",
+          "finance_nm": "동남상호저축은행[폐]",
+          "finance_path": "저축은행/동남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010539",
+          "finance_nm": "동방상호저축은행[폐]",
+          "finance_path": "저축은행/동방상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010348",
+          "finance_nm": "동방상호저축은행[폐]",
+          "finance_path": "저축은행/동방상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010445",
+          "finance_nm": "동아상호저축은행[폐]",
+          "finance_path": "저축은행/동아상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010394",
+          "finance_nm": "동아상호저축은행[폐]",
+          "finance_path": "저축은행/동아상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010351",
+          "finance_nm": "동아상호저축은행[폐]",
+          "finance_path": "저축은행/동아상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010527",
+          "finance_nm": "동양저축은행",
+          "finance_path": "저축은행/동양저축은행"
+        },
+        {
+          "finance_cd": "0010574",
+          "finance_nm": "동원제일저축은행",
+          "finance_path": "저축은행/동원제일저축은행"
+        },
+        {
+          "finance_cd": "0010479",
+          "finance_nm": "동해상호저축은행[폐]",
+          "finance_path": "저축은행/동해상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010554",
+          "finance_nm": "동화상호저축은행[폐]",
+          "finance_path": "저축은행/동화상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010551",
+          "finance_nm": "드림저축은행",
+          "finance_path": "저축은행/드림저축은행"
+        },
+        {
+          "finance_cd": "0010349",
+          "finance_nm": "디비저축은행",
+          "finance_path": "저축은행/디비저축은행"
+        },
+        {
+          "finance_cd": "0010404",
+          "finance_nm": "디에이치저축은행",
+          "finance_path": "저축은행/디에이치저축은행"
+        },
+        {
+          "finance_cd": "0010550",
+          "finance_nm": "라온저축은행",
+          "finance_path": "저축은행/라온저축은행"
+        },
+        {
+          "finance_cd": "0010556",
+          "finance_nm": "머스트삼일저축은행",
+          "finance_path": "저축은행/머스트삼일저축은행"
+        },
+        {
+          "finance_cd": "0010430",
+          "finance_nm": "모아저축은행",
+          "finance_path": "저축은행/모아저축은행"
+        },
+        {
+          "finance_cd": "0010555",
+          "finance_nm": "문경상호저축은행[폐]",
+          "finance_path": "저축은행/문경상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010412",
+          "finance_nm": "미래2상호저축은행[폐]",
+          "finance_path": "저축은행/미래2상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010585",
+          "finance_nm": "미래상호저축은행[폐]",
+          "finance_path": "저축은행/미래상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010399",
+          "finance_nm": "미래상호저축은행[폐]",
+          "finance_path": "저축은행/미래상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010354",
+          "finance_nm": "민국저축은행",
+          "finance_path": "저축은행/민국저축은행"
+        },
+        {
+          "finance_cd": "0010378",
+          "finance_nm": "바로저축은행",
+          "finance_path": "저축은행/바로저축은행"
+        },
+        {
+          "finance_cd": "0010543",
+          "finance_nm": "보해상호저축은행[폐]",
+          "finance_path": "저축은행/보해상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010397",
+          "finance_nm": "복산상호저축은행[폐]",
+          "finance_path": "저축은행/복산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010355",
+          "finance_nm": "부국상호저축은행[폐]",
+          "finance_path": "저축은행/부국상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010453",
+          "finance_nm": "부림저축은행",
+          "finance_path": "저축은행/부림저축은행"
+        },
+        {
+          "finance_cd": "0010415",
+          "finance_nm": "부산2상호저축은행[폐]",
+          "finance_path": "저축은행/부산2상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010401",
+          "finance_nm": "부산국민상호저축은행[폐]",
+          "finance_path": "저축은행/부산국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010398",
+          "finance_nm": "부산상호저축은행[폐]",
+          "finance_path": "저축은행/부산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010403",
+          "finance_nm": "부산에이치케이저축은행[폐]",
+          "finance_path": "저축은행/부산에이치케이저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010454",
+          "finance_nm": "부일상호저축은행[폐]",
+          "finance_path": "저축은행/부일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010400",
+          "finance_nm": "부일상호저축은행[폐]",
+          "finance_path": "저축은행/부일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010455",
+          "finance_nm": "부흥상호저축은행[폐]",
+          "finance_path": "저축은행/부흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010474",
+          "finance_nm": "분당상호저축은행[폐]",
+          "finance_path": "저축은행/분당상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013002",
+          "finance_nm": "비엔케이저축은행",
+          "finance_path": "저축은행/비엔케이저축은행"
+        },
+        {
+          "finance_cd": "0010558",
+          "finance_nm": "삼원상호저축은행[폐]",
+          "finance_path": "저축은행/삼원상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010582",
+          "finance_nm": "삼일상호저축은행[폐]",
+          "finance_path": "저축은행/삼일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010457",
+          "finance_nm": "삼정저축은행",
+          "finance_path": "저축은행/삼정저축은행"
+        },
+        {
+          "finance_cd": "0012120",
+          "finance_nm": "삼호저축은행",
+          "finance_path": "저축은행/삼호저축은행"
+        },
+        {
+          "finance_cd": "0010360",
+          "finance_nm": "삼화상호저축은행[폐]",
+          "finance_path": "저축은행/삼화상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010517",
+          "finance_nm": "삼화상호저축은행[폐]",
+          "finance_path": "저축은행/삼화상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010361",
+          "finance_nm": "삼환상호저축은행[폐]",
+          "finance_path": "저축은행/삼환상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010473",
+          "finance_nm": "상상인저축은행",
+          "finance_path": "저축은행/상상인저축은행"
+        },
+        {
+          "finance_cd": "0010508",
+          "finance_nm": "상상인플러스저축은행",
+          "finance_path": "저축은행/상상인플러스저축은행"
+        },
+        {
+          "finance_cd": "0010364",
+          "finance_nm": "서울상호저축은행[폐]",
+          "finance_path": "저축은행/서울상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010507",
+          "finance_nm": "서일상호저축은행[폐]",
+          "finance_path": "저축은행/서일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010459",
+          "finance_nm": "석진상호저축은행[폐]",
+          "finance_path": "저축은행/석진상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010542",
+          "finance_nm": "성암상호저축은행[폐]",
+          "finance_path": "저축은행/성암상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010381",
+          "finance_nm": "성원상호저축은행[폐]",
+          "finance_path": "저축은행/성원상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010468",
+          "finance_nm": "세람상호저축은행",
+          "finance_path": "저축은행/세람상호저축은행"
+        },
+        {
+          "finance_cd": "0010533",
+          "finance_nm": "센트럴저축은행",
+          "finance_path": "저축은행/센트럴저축은행"
+        },
+        {
+          "finance_cd": "0010352",
+          "finance_nm": "솔로몬상호저축은행[폐]",
+          "finance_path": "저축은행/솔로몬상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010572",
+          "finance_nm": "솔브레인저축은행",
+          "finance_path": "저축은행/솔브레인저축은행"
+        },
+        {
+          "finance_cd": "0010469",
+          "finance_nm": "수원상호저축은행[폐]",
+          "finance_path": "저축은행/수원상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010440",
+          "finance_nm": "수평상호저축은행[폐]",
+          "finance_path": "저축은행/수평상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010523",
+          "finance_nm": "스마일저축은행[폐]",
+          "finance_path": "저축은행/스마일저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010534",
+          "finance_nm": "스마트저축은행",
+          "finance_path": "저축은행/스마트저축은행"
+        },
+        {
+          "finance_cd": "0010350",
+          "finance_nm": "스카이저축은행",
+          "finance_path": "저축은행/스카이저축은행"
+        },
+        {
+          "finance_cd": "0010521",
+          "finance_nm": "스타저축은행",
+          "finance_path": "저축은행/스타저축은행"
+        },
+        {
+          "finance_cd": "0010475",
+          "finance_nm": "신경기상호저축은행[폐]",
+          "finance_path": "저축은행/신경기상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010396",
+          "finance_nm": "신동화상호저축은행[폐]",
+          "finance_path": "저축은행/신동화상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010429",
+          "finance_nm": "신라상호저축은행[폐]",
+          "finance_path": "저축은행/신라상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010413",
+          "finance_nm": "신세계상호저축은행[폐]",
+          "finance_path": "저축은행/신세계상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010441",
+          "finance_nm": "신양상호저축은행[폐]",
+          "finance_path": "저축은행/신양상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010367",
+          "finance_nm": "신영상호저축은행[폐]",
+          "finance_path": "저축은행/신영상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010442",
+          "finance_nm": "신우상호저축은행[폐]",
+          "finance_path": "저축은행/신우상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010480",
+          "finance_nm": "신일상호저축은행[폐]",
+          "finance_path": "저축은행/신일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010424",
+          "finance_nm": "신일상호저축은행[폐]",
+          "finance_path": "저축은행/신일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010368",
+          "finance_nm": "신중앙상호저축은행[폐]",
+          "finance_path": "저축은행/신중앙상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010494",
+          "finance_nm": "신충북상호저축은행[폐]",
+          "finance_path": "저축은행/신충북상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010493",
+          "finance_nm": "신충은상호저축은행[폐]",
+          "finance_path": "저축은행/신충은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010369",
+          "finance_nm": "신한상호저축은행[폐]",
+          "finance_path": "저축은행/신한상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013313",
+          "finance_nm": "신한저축은행",
+          "finance_path": "저축은행/신한저축은행"
+        },
+        {
+          "finance_cd": "0013001",
+          "finance_nm": "신한저축은행[폐]",
+          "finance_path": "저축은행/신한저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010559",
+          "finance_nm": "신흥상호저축은행[폐]",
+          "finance_path": "저축은행/신흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010501",
+          "finance_nm": "쌍인상호저축은행[폐]",
+          "finance_path": "저축은행/쌍인상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010580",
+          "finance_nm": "아림상호저축은행[폐]",
+          "finance_path": "저축은행/아림상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010509",
+          "finance_nm": "아산저축은행",
+          "finance_path": "저축은행/아산저축은행"
+        },
+        {
+          "finance_cd": "0012889",
+          "finance_nm": "아이비케이저축은행",
+          "finance_path": "저축은행/아이비케이저축은행"
+        },
+        {
+          "finance_cd": "0010407",
+          "finance_nm": "아주상호저축은행[폐]",
+          "finance_path": "저축은행/아주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010443",
+          "finance_nm": "아진상호저축은행[폐]",
+          "finance_path": "저축은행/아진상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010448",
+          "finance_nm": "안국저축은행",
+          "finance_path": "저축은행/안국저축은행"
+        },
+        {
+          "finance_cd": "0010463",
+          "finance_nm": "안양저축은행",
+          "finance_path": "저축은행/안양저축은행"
+        },
+        {
+          "finance_cd": "0010425",
+          "finance_nm": "안흥상호저축은행[폐]",
+          "finance_path": "저축은행/안흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010345",
+          "finance_nm": "애큐온저축은행",
+          "finance_path": "저축은행/애큐온저축은행"
+        },
+        {
+          "finance_cd": "0010365",
+          "finance_nm": "에스비아이2저축은행[폐]",
+          "finance_path": "저축은행/에스비아이2저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010490",
+          "finance_nm": "에스비아이3저축은행[폐]",
+          "finance_path": "저축은행/에스비아이3저축은행[폐]"
+        },
+        {
+          "finance_cd": "0011911",
+          "finance_nm": "에스비아이4저축은행[폐]",
+          "finance_path": "저축은행/에스비아이4저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010370",
+          "finance_nm": "에스비아이저축은행",
+          "finance_path": "저축은행/에스비아이저축은행"
+        },
+        {
+          "finance_cd": "0010569",
+          "finance_nm": "에스앤티저축은행",
+          "finance_path": "저축은행/에스앤티저축은행"
+        },
+        {
+          "finance_cd": "0010428",
+          "finance_nm": "에이스상호저축은행[폐]",
+          "finance_path": "저축은행/에이스상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0012711",
+          "finance_nm": "엔에이치저축은행",
+          "finance_path": "저축은행/엔에이치저축은행"
+        },
+        {
+          "finance_cd": "0010439",
+          "finance_nm": "엠에스상호저축은행",
+          "finance_path": "저축은행/엠에스상호저축은행"
+        },
+        {
+          "finance_cd": "0010541",
+          "finance_nm": "여수상호저축은행[폐]",
+          "finance_path": "저축은행/여수상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010433",
+          "finance_nm": "열린상호저축은행[폐]",
+          "finance_path": "저축은행/열린상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010374",
+          "finance_nm": "열린상호저축은행[폐]",
+          "finance_path": "저축은행/열린상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010444",
+          "finance_nm": "영남국민상호저축은행[폐]",
+          "finance_path": "저축은행/영남국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010395",
+          "finance_nm": "영남상호저축은행[폐]",
+          "finance_path": "저축은행/영남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010561",
+          "finance_nm": "영덕상호저축은행[폐]",
+          "finance_path": "저축은행/영덕상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010564",
+          "finance_nm": "영주상호저축은행[폐]",
+          "finance_path": "저축은행/영주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010464",
+          "finance_nm": "영진저축은행",
+          "finance_path": "저축은행/영진저축은행"
+        },
+        {
+          "finance_cd": "0010557",
+          "finance_nm": "영천상호저축은행[폐]",
+          "finance_path": "저축은행/영천상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0011551",
+          "finance_nm": "예가람저축은행",
+          "finance_path": "저축은행/예가람저축은행"
+        },
+        {
+          "finance_cd": "0010505",
+          "finance_nm": "예산상호저축은행[폐]",
+          "finance_path": "저축은행/예산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013327",
+          "finance_nm": "예성저축은행[폐]",
+          "finance_path": "저축은행/예성저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013320",
+          "finance_nm": "예한솔저축은행[폐]",
+          "finance_path": "저축은행/예한솔저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010383",
+          "finance_nm": "오렌지상호저축은행[폐]",
+          "finance_path": "저축은행/오렌지상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010563",
+          "finance_nm": "오성경주상호저축은행[폐]",
+          "finance_path": "저축은행/오성경주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010562",
+          "finance_nm": "오성저축은행",
+          "finance_path": "저축은행/오성저축은행"
+        },
+        {
+          "finance_cd": "0010346",
+          "finance_nm": "오에스비저축은행",
+          "finance_path": "저축은행/오에스비저축은행"
+        },
+        {
+          "finance_cd": "0013351",
+          "finance_nm": "오케이저축은행",
+          "finance_path": "저축은행/오케이저축은행"
+        },
+        {
+          "finance_cd": "0010510",
+          "finance_nm": "오투저축은행",
+          "finance_path": "저축은행/오투저축은행"
+        },
+        {
+          "finance_cd": "0010540",
+          "finance_nm": "올리브상호저축은행[폐]",
+          "finance_path": "저축은행/올리브상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010488",
+          "finance_nm": "우리금융저축은행",
+          "finance_path": "저축은행/우리금융저축은행"
+        },
+        {
+          "finance_cd": "0010418",
+          "finance_nm": "우리저축은행",
+          "finance_path": "저축은행/우리저축은행"
+        },
+        {
+          "finance_cd": "0010451",
+          "finance_nm": "우신상호저축은행[폐]",
+          "finance_path": "저축은행/우신상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010408",
+          "finance_nm": "우양상호저축은행[폐]",
+          "finance_path": "저축은행/우양상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010465",
+          "finance_nm": "우정상호저축은행[폐]",
+          "finance_path": "저축은행/우정상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010373",
+          "finance_nm": "우풍상호저축은행[폐]",
+          "finance_path": "저축은행/우풍상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010573",
+          "finance_nm": "울산상호저축은행[폐]",
+          "finance_path": "저축은행/울산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010481",
+          "finance_nm": "원주상호저축은행[폐]",
+          "finance_path": "저축은행/원주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013350",
+          "finance_nm": "웰컴저축은행",
+          "finance_path": "저축은행/웰컴저축은행"
+        },
+        {
+          "finance_cd": "0010518",
+          "finance_nm": "유남상호저축은행[폐]",
+          "finance_path": "저축은행/유남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010438",
+          "finance_nm": "유니온상호저축은행",
+          "finance_path": "저축은행/유니온상호저축은행"
+        },
+        {
+          "finance_cd": "0010389",
+          "finance_nm": "유안타저축은행",
+          "finance_path": "저축은행/유안타저축은행"
+        },
+        {
+          "finance_cd": "0010467",
+          "finance_nm": "융창저축은행",
+          "finance_path": "저축은행/융창저축은행"
+        },
+        {
+          "finance_cd": "0010406",
+          "finance_nm": "인베스트상호저축은행[폐]",
+          "finance_path": "저축은행/인베스트상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010419",
+          "finance_nm": "인성저축은행",
+          "finance_path": "저축은행/인성저축은행"
+        },
+        {
+          "finance_cd": "0010426",
+          "finance_nm": "인천저축은행",
+          "finance_path": "저축은행/인천저축은행"
+        },
+        {
+          "finance_cd": "0010530",
+          "finance_nm": "일신상호저축은행[폐]",
+          "finance_path": "저축은행/일신상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010511",
+          "finance_nm": "장항상호저축은행[폐]",
+          "finance_path": "저축은행/장항상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010531",
+          "finance_nm": "전남국민상호저축은행[폐]",
+          "finance_path": "저축은행/전남국민상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010520",
+          "finance_nm": "전일상호저축은행[폐]",
+          "finance_path": "저축은행/전일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010516",
+          "finance_nm": "전주상호저축은행[폐]",
+          "finance_path": "저축은행/전주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010427",
+          "finance_nm": "정우상호저축은행[폐]",
+          "finance_path": "저축은행/정우상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0011767",
+          "finance_nm": "제이티저축은행",
+          "finance_path": "저축은행/제이티저축은행"
+        },
+        {
+          "finance_cd": "0013308",
+          "finance_nm": "제이티친애저축은행",
+          "finance_path": "저축은행/제이티친애저축은행"
+        },
+        {
+          "finance_cd": "0010382",
+          "finance_nm": "제일2상호저축은행[폐]",
+          "finance_path": "저축은행/제일2상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010446",
+          "finance_nm": "제일상호저축은행[폐]",
+          "finance_path": "저축은행/제일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010512",
+          "finance_nm": "제일상호저축은행[폐]",
+          "finance_path": "저축은행/제일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010377",
+          "finance_nm": "제일상호저축은행[폐]",
+          "finance_path": "저축은행/제일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010584",
+          "finance_nm": "제주상호저축은행[폐]",
+          "finance_path": "저축은행/제주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010366",
+          "finance_nm": "조은저축은행",
+          "finance_path": "저축은행/조은저축은행"
+        },
+        {
+          "finance_cd": "0010547",
+          "finance_nm": "조일상호저축은행[폐]",
+          "finance_path": "저축은행/조일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010513",
+          "finance_nm": "조치원상호저축은행[폐]",
+          "finance_path": "저축은행/조치원상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010409",
+          "finance_nm": "조흥상호저축은행[폐]",
+          "finance_path": "저축은행/조흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010575",
+          "finance_nm": "조흥저축은행",
+          "finance_path": "저축은행/조흥저축은행"
+        },
+        {
+          "finance_cd": "0010470",
+          "finance_nm": "좋은상호저축은행[폐]",
+          "finance_path": "저축은행/좋은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010375",
+          "finance_nm": "주은상호저축은행[폐]",
+          "finance_path": "저축은행/주은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010371",
+          "finance_nm": "주은영동상호저축은행[폐]",
+          "finance_path": "저축은행/주은영동상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010379",
+          "finance_nm": "중앙부산상호저축은행[폐]",
+          "finance_path": "저축은행/중앙부산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010502",
+          "finance_nm": "중앙상호저축은행[폐]",
+          "finance_path": "저축은행/중앙상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010576",
+          "finance_nm": "진주저축은행",
+          "finance_path": "저축은행/진주저축은행"
+        },
+        {
+          "finance_cd": "0010380",
+          "finance_nm": "진흥상호저축은행[폐]",
+          "finance_path": "저축은행/진흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010560",
+          "finance_nm": "참저축은행",
+          "finance_path": "저축은행/참저축은행"
+        },
+        {
+          "finance_cd": "0010578",
+          "finance_nm": "창녕상호저축은행[폐]",
+          "finance_path": "저축은행/창녕상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010487",
+          "finance_nm": "청주상호저축은행[폐]",
+          "finance_path": "저축은행/청주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010489",
+          "finance_nm": "청주저축은행",
+          "finance_path": "저축은행/청주저축은행"
+        },
+        {
+          "finance_cd": "0010515",
+          "finance_nm": "충남상호저축은행[폐]",
+          "finance_path": "저축은행/충남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010579",
+          "finance_nm": "충무상호저축은행[폐]",
+          "finance_path": "저축은행/충무상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010491",
+          "finance_nm": "충북상호저축은행[폐]",
+          "finance_path": "저축은행/충북상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010500",
+          "finance_nm": "충일상호저축은행[폐]",
+          "finance_path": "저축은행/충일상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010506",
+          "finance_nm": "충일서산상호저축은행[폐]",
+          "finance_path": "저축은행/충일서산상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013127",
+          "finance_nm": "케이비저축은행",
+          "finance_path": "저축은행/케이비저축은행"
+        },
+        {
+          "finance_cd": "0010359",
+          "finance_nm": "키움예스저축은행",
+          "finance_path": "저축은행/키움예스저축은행"
+        },
+        {
+          "finance_cd": "0010456",
+          "finance_nm": "키움저축은행",
+          "finance_path": "저축은행/키움저축은행"
+        },
+        {
+          "finance_cd": "0010362",
+          "finance_nm": "텔슨상호저축은행(구)[폐]",
+          "finance_path": "저축은행/텔슨상호저축은행(구)[폐]"
+        },
+        {
+          "finance_cd": "0010417",
+          "finance_nm": "토마토2상호저축은행[폐]",
+          "finance_path": "저축은행/토마토2상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010462",
+          "finance_nm": "토마토상호저축은행[폐]",
+          "finance_path": "저축은행/토마토상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0011664",
+          "finance_nm": "파랑새상호저축은행[폐]",
+          "finance_path": "저축은행/파랑새상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010471",
+          "finance_nm": "페퍼저축은행",
+          "finance_path": "저축은행/페퍼저축은행"
+        },
+        {
+          "finance_cd": "0010460",
+          "finance_nm": "평택저축은행",
+          "finance_path": "저축은행/평택저축은행"
+        },
+        {
+          "finance_cd": "0010565",
+          "finance_nm": "포항상호저축은행[폐]",
+          "finance_path": "저축은행/포항상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010356",
+          "finance_nm": "푸른저축은행",
+          "finance_path": "저축은행/푸른저축은행"
+        },
+        {
+          "finance_cd": "0010353",
+          "finance_nm": "프라임상호저축은행[폐]",
+          "finance_path": "저축은행/프라임상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010393",
+          "finance_nm": "플러스상호저축은행[폐]",
+          "finance_path": "저축은행/플러스상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010384",
+          "finance_nm": "하나상호저축은행[폐]",
+          "finance_path": "저축은행/하나상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0013166",
+          "finance_nm": "하나저축은행",
+          "finance_path": "저축은행/하나저축은행"
+        },
+        {
+          "finance_cd": "0010410",
+          "finance_nm": "한국상호저축은행[폐]",
+          "finance_path": "저축은행/한국상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010385",
+          "finance_nm": "한국상호저축은행주식회사[폐]",
+          "finance_path": "저축은행/한국상호저축은행주식회사[폐]"
+        },
+        {
+          "finance_cd": "0010537",
+          "finance_nm": "한국투자저축은행",
+          "finance_path": "저축은행/한국투자저축은행"
+        },
+        {
+          "finance_cd": "0010571",
+          "finance_nm": "한나라상호저축은행[폐]",
+          "finance_path": "저축은행/한나라상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010483",
+          "finance_nm": "한도상호저축은행[폐]",
+          "finance_path": "저축은행/한도상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010402",
+          "finance_nm": "한마음상호저축은행[폐]",
+          "finance_path": "저축은행/한마음상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010458",
+          "finance_nm": "한보상호저축은행[폐]",
+          "finance_path": "저축은행/한보상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010492",
+          "finance_nm": "한성저축은행",
+          "finance_path": "저축은행/한성저축은행"
+        },
+        {
+          "finance_cd": "0010566",
+          "finance_nm": "한신상호저축은행(구)[폐]",
+          "finance_path": "저축은행/한신상호저축은행(구)[폐]"
+        },
+        {
+          "finance_cd": "0010586",
+          "finance_nm": "한양상호저축은행[폐]",
+          "finance_path": "저축은행/한양상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010522",
+          "finance_nm": "한울저축은행[폐]",
+          "finance_path": "저축은행/한울저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010411",
+          "finance_nm": "한은상호저축은행[폐]",
+          "finance_path": "저축은행/한은상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010503",
+          "finance_nm": "한일중부상호저축은행[폐]",
+          "finance_path": "저축은행/한일중부상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010514",
+          "finance_nm": "한주상호저축은행[폐]",
+          "finance_path": "저축은행/한주상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010386",
+          "finance_nm": "한중상호저축은행[폐]",
+          "finance_path": "저축은행/한중상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010477",
+          "finance_nm": "한화저축은행",
+          "finance_path": "저축은행/한화저축은행"
+        },
+        {
+          "finance_cd": "0010544",
+          "finance_nm": "한흥상호저축은행[폐]",
+          "finance_path": "저축은행/한흥상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010387",
+          "finance_nm": "해동상호저축은행[폐]",
+          "finance_path": "저축은행/해동상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010461",
+          "finance_nm": "해동상호저축은행[폐]",
+          "finance_path": "저축은행/해동상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0011550",
+          "finance_nm": "해솔저축은행[폐]",
+          "finance_path": "저축은행/해솔저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010414",
+          "finance_nm": "현대상호저축은행[폐]",
+          "finance_path": "저축은행/현대상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010535",
+          "finance_nm": "호남상호저축은행[폐]",
+          "finance_path": "저축은행/호남상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010546",
+          "finance_nm": "홍익상호저축은행[폐]",
+          "finance_path": "저축은행/홍익상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010484",
+          "finance_nm": "홍천상호저축은행[폐]",
+          "finance_path": "저축은행/홍천상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010536",
+          "finance_nm": "화신상호저축은행[폐]",
+          "finance_path": "저축은행/화신상호저축은행[폐]"
+        },
+        {
+          "finance_cd": "0010416",
+          "finance_nm": "흥국저축은행",
+          "finance_path": "저축은행/흥국저축은행"
+        },
+        {
+          "finance_cd": "0010431",
+          "finance_nm": "흥성상호저축은행[폐]",
+          "finance_path": "저축은행/흥성상호저축은행[폐]"
+        }
+      ],
+      "statistics": [
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "일반현황",
+          "list_no": "SE001",
+          "list_nm": "임직원현황",
+          "accounts": [
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A1",
+              "account_nm": "임 원"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A11",
+              "account_nm": "임 원_상근"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A12",
+              "account_nm": "임 원_비상근"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A2",
+              "account_nm": "직 원"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A24",
+              "account_nm": "직 원_정규직원"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A25",
+              "account_nm": "직 원_비정규직원"
+            },
+            {
+              "list_no": "SE001",
+              "list_nm": "임직원현황",
+              "account_cd": "A",
+              "account_nm": "총임직원"
+            }
+          ],
+          "sml_div_cd": "A"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "일반현황",
+          "list_no": "SE002",
+          "list_nm": "점포현황",
+          "accounts": [
+            {
+              "list_no": "SE002",
+              "list_nm": "점포현황",
+              "account_cd": "A11",
+              "account_nm": "국 내_본점"
+            },
+            {
+              "list_no": "SE002",
+              "list_nm": "점포현황",
+              "account_cd": "A12",
+              "account_nm": "국 내_지점"
+            },
+            {
+              "list_no": "SE002",
+              "list_nm": "점포현황",
+              "account_cd": "A13",
+              "account_nm": "국 내_출장소"
+            },
+            {
+              "list_no": "SE002",
+              "list_nm": "점포현황",
+              "account_cd": "A14",
+              "account_nm": "국 내_사무소"
+            },
+            {
+              "list_no": "SE002",
+              "list_nm": "점포현황",
+              "account_cd": "A",
+              "account_nm": "합 계"
+            }
+          ],
+          "sml_div_cd": "A"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE003",
+          "list_nm": "요약재무상태표(자산)",
+          "accounts": [
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A1",
+              "account_nm": "현금 및 예치금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A11",
+              "account_nm": "현금 및 예치금_현금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A12",
+              "account_nm": "현금 및 예치금_외국통화"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A13",
+              "account_nm": "현금 및 예치금_예치금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A130",
+              "account_nm": "현금 및 예치금_예치금_(당 좌 예 치 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A131",
+              "account_nm": "현금 및 예치금_예치금_(보 통 예 치 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A132",
+              "account_nm": "현금 및 예치금_예치금_(정 기 예 치 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A133",
+              "account_nm": "현금 및 예치금_예치금_(적 금 예 치 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A134",
+              "account_nm": "현금 및 예치금_예치금_(중앙회 예치금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A135",
+              "account_nm": "현금 및 예치금_예치금_(지급준비예치금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A136",
+              "account_nm": "현금 및 예치금_예치금_(금 전 신 탁)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A137",
+              "account_nm": "현금 및 예치금_예치금_(주가지수선물예치금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A138",
+              "account_nm": "현금 및 예치금_예치금_(기 타 예 치 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A2",
+              "account_nm": "유가증권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A27",
+              "account_nm": "유가증권_당기손익인식지정금융자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A21",
+              "account_nm": "유가증권_단기매매증권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A210",
+              "account_nm": "유가증권_단기매매증권_(주 식)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A211",
+              "account_nm": "유가증권_단기매매증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A212",
+              "account_nm": "유가증권_단기매매증권_(회 사 채)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A213",
+              "account_nm": "유가증권_단기매매증권_(수 익 증 권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A214",
+              "account_nm": "유가증권_단기매매증권_(C P)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A215",
+              "account_nm": "유가증권_단기매매증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A216",
+              "account_nm": "유가증권_단기매매증권_(기타단기매매증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A22",
+              "account_nm": "유가증권_매도가능증권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A220",
+              "account_nm": "유가증권_매도가능증권_(주 식)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A221",
+              "account_nm": "유가증권_매도가능증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A222",
+              "account_nm": "유가증권_매도가능증권_(회 사 채)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A223",
+              "account_nm": "유가증권_매도가능증권_(수 익 증 권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A224",
+              "account_nm": "유가증권_매도가능증권_(C P)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A225",
+              "account_nm": "유가증권_매도가능증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A226",
+              "account_nm": "유가증권_매도가능증권_(기타매도가능증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A23",
+              "account_nm": "유가증권_만기보유증권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A230",
+              "account_nm": "유가증권_만기보유증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A231",
+              "account_nm": "유가증권_만기보유증권_(회 사 채)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A232",
+              "account_nm": "유가증권_만기보유증권_(C P)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A233",
+              "account_nm": "유가증권_만기보유증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A234",
+              "account_nm": "유가증권_매도가능증권_(기타만기보유증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A24",
+              "account_nm": "유가증권_지분법적용투자주식"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A240",
+              "account_nm": "유가증권_지분법적용투자주식_(주 식)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A241",
+              "account_nm": "유가증권_지분법적용투자주식_(출 자 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A242",
+              "account_nm": "유가증권_지분법적용투자주식_(외화유가증권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A3",
+              "account_nm": "대출채권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A33",
+              "account_nm": "대출채권_대출금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A330",
+              "account_nm": "대출채권_대출금_(계 급 부 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A331",
+              "account_nm": "대출채권_대출금_(부 금 급 부 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A332",
+              "account_nm": "대출채권_대출금_(할 인 어 음)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A333",
+              "account_nm": "대출채권_대출금_(계약금액내대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A334",
+              "account_nm": "대출채권_대출금_(예적금담보대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A335",
+              "account_nm": "대출채권_대출금_(일반 자금 대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A336",
+              "account_nm": "대출채권_대출금_(종합 통장 대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A337",
+              "account_nm": "대출채권_대출금_(주택 자금 대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A338",
+              "account_nm": "대출채권_대출금_(외상 채권 대출)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A339",
+              "account_nm": "대출채권_대출금_(C P)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A33A",
+              "account_nm": "대출채권_대출금_(기타 대출 채권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A37",
+              "account_nm": "대출채권_할부금융채권"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A36",
+              "account_nm": "대출채권_(이연대출부대수익)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A38",
+              "account_nm": "대출채권_(이연대출부대비용)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A31",
+              "account_nm": "대출채권_(대손충당금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A32",
+              "account_nm": "대출채권_(현재가치할인차금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A42",
+              "account_nm": "유형자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A47",
+              "account_nm": "유형자산_(토 지)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A48",
+              "account_nm": "유형자산_(건 물)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A49",
+              "account_nm": "유형자산_(차 량 운 반 구)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4A",
+              "account_nm": "유형자산_(동 산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4B",
+              "account_nm": "유형자산_(건설 중인 자산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4C",
+              "account_nm": "유형자산_(기타의유형자산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A45",
+              "account_nm": "유형자산_(감가상각누계액)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A46",
+              "account_nm": "유형자산_(손상차손누계액)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5",
+              "account_nm": "기타자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A50",
+              "account_nm": "기타자산_보증금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A51",
+              "account_nm": "기타자산_미수금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A510",
+              "account_nm": "기타자산_미수금_대손충당금(-)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A52",
+              "account_nm": "기타자산_미 수 수 익"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A520",
+              "account_nm": "기타자산_미 수 수 익_대손충당금(-)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A53",
+              "account_nm": "기타자산_선 급 비 용"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A54",
+              "account_nm": "기타자산_선 급 금"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A55",
+              "account_nm": "기타자산_파생상품자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A550",
+              "account_nm": "기타자산_파생상품자산_(이자율관련)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5500",
+              "account_nm": "기타자산_파생상품자산_(이자율관련)_이자율선도"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5501",
+              "account_nm": "기타자산_파생상품자산_(이자율관련)_이자율스왑"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5502",
+              "account_nm": "기타자산_파생상품자산_(이자율관련)_매입이자율옵션"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A551",
+              "account_nm": "기타자산_파생상품자산_(통화관련)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5510",
+              "account_nm": "기타자산_파생상품자산_(통화관련)_통화선도"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5511",
+              "account_nm": "기타자산_파생상품자산_(통화관련)_통화스왑"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5512",
+              "account_nm": "기타자산_파생상품자산_(통화관련)_매입통화옵션"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A552",
+              "account_nm": "기타자산_파생상품자산_(주식관련)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5520",
+              "account_nm": "기타자산_파생상품자산_(주식관련)_주식선도"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5521",
+              "account_nm": "기타자산_파생상품자산_(주식관련)_주식스왑"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5522",
+              "account_nm": "기타자산_파생상품자산_(주식관련)_매입주식옵션"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A553",
+              "account_nm": "기타자산_파생상품자산_(신용관련)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5530",
+              "account_nm": "기타자산_파생상품자산_(신용관련)_신용파생상품스왑"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5531",
+              "account_nm": "기타자산_파생상품자산_(신용관련)_매입신용파생상품옵션"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A5532",
+              "account_nm": "기타자산_파생상품자산_(신용관련)_기타"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A554",
+              "account_nm": "기타자산_파생상품자산_(기타파생상품자산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A41",
+              "account_nm": "기타자산_투자자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A44",
+              "account_nm": "기타자산_투자자산_비업무용자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A440",
+              "account_nm": "기타자산_투자자산_비업무용자산_비업무용토지"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A441",
+              "account_nm": "기타자산_투자자산_비업무용자산_비업무용건물"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A442",
+              "account_nm": "기타자산_투자자산_비업무용자산_비업무용동산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4D",
+              "account_nm": "기타자산_투자자산_기타투자자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A43",
+              "account_nm": "기타자산_무형자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A430",
+              "account_nm": "기타자산_무형자산_(영 업 권)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A431",
+              "account_nm": "기타자산_무형자산_(개 발 비)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A432",
+              "account_nm": "기타자산_무형자산(기타의무형자산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4E",
+              "account_nm": "기타자산_이연법인세자산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F",
+              "account_nm": "기타자산_잡 자 산"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F0",
+              "account_nm": "기타자산_잡 자 산_(가 지 급 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F1",
+              "account_nm": "기타자산_잡 자 산_(종업원대여금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F2",
+              "account_nm": "기타자산_잡 자 산_(용 도 품)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F3",
+              "account_nm": "기타자산_잡 자 산_(공 탁 금)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F4",
+              "account_nm": "기타자산_잡 자 산_(선급 법인세)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4F5",
+              "account_nm": "기타자산_잡 자 산_(기타 잡자산)"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4G",
+              "account_nm": "기타자산_내 국 환"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A4H",
+              "account_nm": "기타자산_기타"
+            },
+            {
+              "list_no": "SE003",
+              "list_nm": "요약재무상태표(자산)",
+              "account_cd": "A",
+              "account_nm": "자산총계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE004",
+          "list_nm": "요약재무상태표(부채 및 자본)",
+          "accounts": [
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A11",
+              "account_nm": "예수부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A111",
+              "account_nm": "예수부채_예수금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1110",
+              "account_nm": "예수부채_예수금_(보 통 예 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1111",
+              "account_nm": "예수부채_예수금_(별 단 예 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1112",
+              "account_nm": "예수부채_예수금_(수 입 계 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1113",
+              "account_nm": "예수부채_예수금_(수 입 부 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1114",
+              "account_nm": "예수부채_예수금_(자유 적립 예금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1115",
+              "account_nm": "예수부채_예수금_(정 기 예 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1116",
+              "account_nm": "예수부채_예수금_(저 축 예 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1117",
+              "account_nm": "예수부채_예수금_(기업 자유 예금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1118",
+              "account_nm": "예수부채_예수금_(정 기 적 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1119",
+              "account_nm": "예수부채_예수금_(근로자장기저축)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1120",
+              "account_nm": "예수부채_예수금_(가계 장기 저축)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1121",
+              "account_nm": "예수부채_예수금_(근로자우대저축)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1122",
+              "account_nm": "예수부채_예수금_(장기주택마련저축)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1123",
+              "account_nm": "예수부채_예수금_(기 타 예 수 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A112",
+              "account_nm": "예수부채_표지어음예수금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A113",
+              "account_nm": "예수부채_(현재가치할인차금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A12",
+              "account_nm": "차입부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A121",
+              "account_nm": "차입부채_차입금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1210",
+              "account_nm": "차입부채_차입금_(당 좌 차 월)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1211",
+              "account_nm": "차입부채_차입금_(금융기관차입금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1212",
+              "account_nm": "차입부채_차입금_(기타)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A123",
+              "account_nm": "차입부채_(현재가치할인차금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A131",
+              "account_nm": "차입부채_사채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A132",
+              "account_nm": "차입부채_(사채할인발행차금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A133",
+              "account_nm": "차입부채_(사채할증발행차금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14",
+              "account_nm": "기타부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A140",
+              "account_nm": "기타부채_퇴직급여충당부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A141",
+              "account_nm": "기타부채_퇴직연금운용자산(-)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A142",
+              "account_nm": "기타부채_기타충당부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A143",
+              "account_nm": "기타부채_파생상품부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1430",
+              "account_nm": "기타부채_파생상품부채_(이자율관련)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14300",
+              "account_nm": "기타부채_파생상품부채_이자율선도"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14301",
+              "account_nm": "기타부채_파생상품부채_이자율스왑"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14302",
+              "account_nm": "기타부채_파생상품부채_매도이자율옵션"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1431",
+              "account_nm": "기타부채_파생상품부채_(통화관련)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14310",
+              "account_nm": "기타부채_파생상품부채_(통화관련)_통화선도"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14311",
+              "account_nm": "기타부채_파생상품부채_(통화관련)_통화스왑"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14312",
+              "account_nm": "기타부채_파생상품부채_(통화관련)_매도통화옵션"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1432",
+              "account_nm": "기타부채_파생상품부채_(주식관련)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14320",
+              "account_nm": "기타부채_파생상품부채_(주식관련)_주식선도"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14321",
+              "account_nm": "기타부채_파생상품부채_(주식관련)_주식스왑"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14322",
+              "account_nm": "기타부채_파생상품부채_(주식관련)_매도주식옵션"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1433",
+              "account_nm": "기타부채_파생상품부채_(신용관련)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14330",
+              "account_nm": "기타부채_파생상품부채_(신용관련)_신용파생상품스왑"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14331",
+              "account_nm": "기타부채_파생상품부채_(신용관련)_매도신용파생상품옵션"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14332",
+              "account_nm": "기타부채_파생상품부채_(신용관련)_기타"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1434",
+              "account_nm": "기타부채_파생상품부채_(기타파생상품부채)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A144",
+              "account_nm": "기타부채_미 지 급 금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A145",
+              "account_nm": "기타부채_미지급 비용"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A146",
+              "account_nm": "기타부채_선 수 수 익"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A147",
+              "account_nm": "기타부채_수입 보증금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A148",
+              "account_nm": "기타부채_이연법인세부채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A149",
+              "account_nm": "기타부채_잡 부 채"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1490",
+              "account_nm": "기타부채_잡 부 채_(가 수 금)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1491",
+              "account_nm": "기타부채_잡 부 채_(수 입 제 세)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1492",
+              "account_nm": "기타부채_잡 부 채_(미지급법인세)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1493",
+              "account_nm": "기타부채_잡 부 채_(기 타 부 채)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14A",
+              "account_nm": "기타부채_내국환"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14B",
+              "account_nm": "기타부채_기타"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A14C",
+              "account_nm": "요구불상환지분"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A1",
+              "account_nm": "부채총계"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A21",
+              "account_nm": "자본금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A211",
+              "account_nm": "자본금_보통주자본금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A212",
+              "account_nm": "자본금_우선주자본금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A22",
+              "account_nm": "자본잉여금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A221",
+              "account_nm": "자본잉여금_주식발행초과금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A222",
+              "account_nm": "자본잉여금_감자차익"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A223",
+              "account_nm": "자본잉여금_기타자본잉여금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A224",
+              "account_nm": "자본잉여금_재평가 적립금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A24",
+              "account_nm": "자본조정"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A240",
+              "account_nm": "자본조정_주식할인발행차금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A241",
+              "account_nm": "자본조정_자 기 주 식"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A242",
+              "account_nm": "자본조정_기타 자본 조정"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A25",
+              "account_nm": "기타포괄손익누계액"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A250",
+              "account_nm": "기타포괄손익누계액_매도가능증권평가손익"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2500",
+              "account_nm": "기타포괄손익누계액_매도가능증권평가손익_(매도가능증권평가이익)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2501",
+              "account_nm": "기타포괄손익누계액_매도가능증권평가손익_(매도가능증권평가손실)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A251",
+              "account_nm": "기타포괄손익누계액_지분법자본변동"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2510",
+              "account_nm": "기타포괄손익누계액_지분법자본변동_(지분법자본변동)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2511",
+              "account_nm": "기타포괄손익누계액_지분법자본변동_(부의지분법자본변동)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A252",
+              "account_nm": "기타포괄손익누계액_현금흐름위험회피평가손익"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2520",
+              "account_nm": "기타포괄손익누계액_현금흐름위험회피평가손익_(현금흐름위험회피평가이익)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2521",
+              "account_nm": "기타포괄손익누계액_현금흐름위험회피평가손익_(현금흐름위험회피평가손실)"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A253",
+              "account_nm": "기타포괄손익누계액_유형자산재평가이익"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A254",
+              "account_nm": "기타포괄손익누계액_외환차이누계액"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A255",
+              "account_nm": "기타포괄손익누계액_기타"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A23",
+              "account_nm": "이익잉여금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A230",
+              "account_nm": "이익잉여금_이 익 준 비 금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A231",
+              "account_nm": "이익잉여금_기타법정적립금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A232",
+              "account_nm": "이익잉여금_기업합리화적립금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A233",
+              "account_nm": "이익잉여금_배 당 준 비 금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A234",
+              "account_nm": "이익잉여금_임 의 적 립 금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A235",
+              "account_nm": "이익잉여금_미처분이익잉여금"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A2",
+              "account_nm": "자본총계"
+            },
+            {
+              "list_no": "SE004",
+              "list_nm": "요약재무상태표(부채 및 자본)",
+              "account_cd": "A",
+              "account_nm": "부채 및 자본총계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE005",
+          "list_nm": "각주계정",
+          "accounts": [
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "A",
+              "account_nm": "지급보증"
+            },
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "B",
+              "account_nm": "매입주가지수선물"
+            },
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "C",
+              "account_nm": "매도주가지수선물"
+            },
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "D",
+              "account_nm": "대손상각채권"
+            },
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "E",
+              "account_nm": "현금배당예정액"
+            },
+            {
+              "list_no": "SE005",
+              "list_nm": "각주계정",
+              "account_cd": "F",
+              "account_nm": "주식배당예정액"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE006",
+          "list_nm": "요약손익계산서",
+          "accounts": [
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A",
+              "account_nm": "영업수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A1",
+              "account_nm": "이자수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A11",
+              "account_nm": "이자수익_예치금이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A16",
+              "account_nm": "이자수익_당기손익인식증권이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A17",
+              "account_nm": "이자수익_매도가능증권이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A18",
+              "account_nm": "이자수익_만기보유증권이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A13",
+              "account_nm": "이자수익_대출금이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A130",
+              "account_nm": "이자수익_대출금이자_계 급 부 이 익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A131",
+              "account_nm": "이자수익_대출금이자_부 금 급 부 이 익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A132",
+              "account_nm": "이자수익_대출금이자_어 음 할 인 료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A133",
+              "account_nm": "이자수익_대출금이자_계약금액내대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A134",
+              "account_nm": "이자수익_대출금이자_예적금담보대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A135",
+              "account_nm": "이자수익_대출금이자_일반자금 대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A136",
+              "account_nm": "이자수익_대출금이자_종합통장 대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A137",
+              "account_nm": "이자수익_대출금이자_주택자금 대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A138",
+              "account_nm": "이자수익_대출금이자_외상채권 대출이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A139",
+              "account_nm": "이자수익_대출금이자_기타대출 채권이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A15",
+              "account_nm": "이자수익_할부금융이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A14",
+              "account_nm": "이자수익_기타이자수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A140",
+              "account_nm": "이자수익_기타이자수익_종업원대여금이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A141",
+              "account_nm": "이자수익_기타이자수익_수 입 잡 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A142",
+              "account_nm": "이자수익_기타이자수익_기 타"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A3",
+              "account_nm": "유가증권관련수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A30",
+              "account_nm": "유가증권관련수익_당기손익인식증권관련수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A300",
+              "account_nm": "유가증권관련수익_당기손익인식증권관련수익_당기손익인식증권평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A301",
+              "account_nm": "유가증권관련수익_당기손익인식증권관련수익_당기손익인식증권상환이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A302",
+              "account_nm": "유가증권관련수익_당기손익인식증권관련수익_당기손익인식증권매매이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A31",
+              "account_nm": "유가증권관련수익_매도가능증권관련수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A310",
+              "account_nm": "유가증권관련수익_매도가능증권관련수익_매도가능증권상환이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A311",
+              "account_nm": "유가증권관련수익_매도가능증권관련수익_매도가능증권매매이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A312",
+              "account_nm": "유가증권관련수익_매도가능증권관련수익_매도가능증권손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A32",
+              "account_nm": "유가증권관련수익_만기보유증권관련수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A320",
+              "account_nm": "유가증권관련수익_만기보유증권관련수익_만기보유증권상환이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A321",
+              "account_nm": "유가증권관련수익_만기보유증권관련수익_만기보유증권매매이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A322",
+              "account_nm": "유가증권관련수익_만기보유증권관련수익_만기보유증권손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A4",
+              "account_nm": "대출채권관련수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A40",
+              "account_nm": "대출채권관련수익_대출채권매매이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A41",
+              "account_nm": "대출채권관련수익_대출채권상환이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A2",
+              "account_nm": "수수료수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A21",
+              "account_nm": "수수료수익_송금수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A22",
+              "account_nm": "수수료수익_추심수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A25",
+              "account_nm": "수수료수익_대리사무취급수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A26",
+              "account_nm": "수수료수익_보호예수수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A27",
+              "account_nm": "수수료수익_중도해지수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A28",
+              "account_nm": "수수료수익_할부금융수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A23",
+              "account_nm": "수수료수익_기타수입수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A5",
+              "account_nm": "배당금수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A50",
+              "account_nm": "배당금수익_당기손익인식증권배당금"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A51",
+              "account_nm": "배당금수익_매도가능증권배당금"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24",
+              "account_nm": "기타수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A240",
+              "account_nm": "기타수익_비업무용자산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A241",
+              "account_nm": "기타수익_외환 거래 수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A242",
+              "account_nm": "기타수익_파생상품관련이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A2420",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24200",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익_이자율관련거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24201",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익_통화관련거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24202",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익_주식관련거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24203",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익_신용관련거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24204",
+              "account_nm": "기타수익_파생상품관련이익_파생상품거래이익_기타파생상품관련거래이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A2421",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24210",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익_이자율관련평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24211",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익_통화관련평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24212",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익_주식관련평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24213",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익_신용관련평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24214",
+              "account_nm": "기타수익_파생상품관련이익_파생상품평가이익_기타파생상품관련평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A243",
+              "account_nm": "기타수익_선수 수익 환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A244",
+              "account_nm": "기타수익_미지급비용환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A245",
+              "account_nm": "기타수익_유형자산재평가손실환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A246",
+              "account_nm": "기타수익_유형자산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A2460",
+              "account_nm": "기타수익_유형자산처분이익_업무용자산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A2461",
+              "account_nm": "기타수익_유형자산처분이익_비업무용자산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A247",
+              "account_nm": "기타수익_투자부동산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A248",
+              "account_nm": "기타수익_기타비금융자산처분이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A249",
+              "account_nm": "기타수익_유형자산손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24A",
+              "account_nm": "기타수익_무형자산손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24B",
+              "account_nm": "기타수익_기타비금융자산손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24C",
+              "account_nm": "기타수익_기타자산대손충당금환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24D",
+              "account_nm": "기타수익_충당부채환입액"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24D0",
+              "account_nm": "기타수익_충당부채환입액_대손충당금환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24D1",
+              "account_nm": "기타수익_충당부채환입액_지급보증충당부채환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24D2",
+              "account_nm": "기타수익_충당부채환입액_기타충당부채환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24E",
+              "account_nm": "기타수익_염가매수차익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24F",
+              "account_nm": "기타수익_수입임대료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24G",
+              "account_nm": "기타수익_지분법평가이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24G0",
+              "account_nm": "기타수익_지분법적용투자주식 매매이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24G1",
+              "account_nm": "기타수익_지분법적용투자주식 손상차손환입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24H",
+              "account_nm": "기타수익_기타영업외수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24H0",
+              "account_nm": "기타수익_기타영업외수익_유입물건운용수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24H1",
+              "account_nm": "기타수익_기타영업외수익_잡 이 익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24I",
+              "account_nm": "기타수익_자산수증이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24J",
+              "account_nm": "기타수익_채무면제이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24K",
+              "account_nm": "기타수익_보 험 차 익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24L",
+              "account_nm": "기타수익_기타특별이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "A24M",
+              "account_nm": "기타수익_전기오류수정이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B",
+              "account_nm": "영업비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B1",
+              "account_nm": "이자비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B11",
+              "account_nm": "이자비용_예수금이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B110",
+              "account_nm": "이자비용_예수금이자_보 통 예 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B111",
+              "account_nm": "이자비용_예수금이자_별 단 예 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B112",
+              "account_nm": "이자비용_예수금이자_계 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B113",
+              "account_nm": "이자비용_예수금이자_부 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B114",
+              "account_nm": "이자비용_예수금이자_자유적립예금 이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B115",
+              "account_nm": "이자비용_예수금이자_정 기 예 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B116",
+              "account_nm": "이자비용_예수금이자_저 축 예 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B117",
+              "account_nm": "이자비용_예수금이자_기업자유예금 이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B118",
+              "account_nm": "이자비용_예수금이자_정 기 적 금 이 자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B119",
+              "account_nm": "이자비용_예수금이자_근로자장기저축이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B11A",
+              "account_nm": "이자비용_예수금이자_가계 장기 저축 이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B11B",
+              "account_nm": "이자비용_예수금이자_근로자우대 저축이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B11C",
+              "account_nm": "이자비용_예수금이자_장기주택마련저축이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B11D",
+              "account_nm": "이자비용_예수금이자_기타 예수금 이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B12",
+              "account_nm": "이자비용_표지어음예수금이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B13",
+              "account_nm": "이자비용_차입부채이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B15",
+              "account_nm": "이자비용_사채이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B16",
+              "account_nm": "이자비용_기타이자비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B17",
+              "account_nm": "이자비용_요구불상환지분이자"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B5",
+              "account_nm": "유가증권관련비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B50",
+              "account_nm": "유가증권관련비용_당기손익인식증권관련비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B500",
+              "account_nm": "유가증권관련비용_당기손익인식증권관련비용_당기손익인식증권평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B501",
+              "account_nm": "유가증권관련비용_당기손익인식증권관련비용_당기손익인식증권상환손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B502",
+              "account_nm": "유가증권관련비용_당기손익인식증권관련비용_당기손익인식증권매매손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B503",
+              "account_nm": "유가증권관련비용_당기손익인식증권관련비용_유가증권매입제비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B51",
+              "account_nm": "유가증권관련비용_매도가능증권관련비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B510",
+              "account_nm": "유가증권관련비용_매도가능증권관련비용_매도가능증권상환손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B511",
+              "account_nm": "유가증권관련비용_매도가능증권관련비용_매도가능증권매매손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B512",
+              "account_nm": "유가증권관련비용_매도가능증권관련비용_매도가능증권손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B52",
+              "account_nm": "유가증권관련비용_만기보유증권관련비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B520",
+              "account_nm": "유가증권관련비용_만기보유증권관련비용_만기보유증권상환손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B521",
+              "account_nm": "유가증권관련비용_만기보유증권관련비용_만기보유증권매매손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B522",
+              "account_nm": "유가증권관련비용_만기보유증권관련비용_만기보유증권손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B53",
+              "account_nm": "대출채권관련손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B530",
+              "account_nm": "대출채권관련손실_대출채권매매손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B531",
+              "account_nm": "대출채권관련손실_대출채권상환손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B2",
+              "account_nm": "수수료비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B20",
+              "account_nm": "수수료비용_송금지급수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B21",
+              "account_nm": "수수료비용_추심지급수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B22",
+              "account_nm": "수수료비용_연체대출금회수수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B23",
+              "account_nm": "수수료비용_기타지급수수료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B4",
+              "account_nm": "판매비와 관리비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B41",
+              "account_nm": "판매비와 관리비_급여"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B43",
+              "account_nm": "판매비와 관리비_퇴직급여"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B44",
+              "account_nm": "판매비와 관리비_해고 및 명예퇴직급여"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B42",
+              "account_nm": "판매비와 관리비_경비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3",
+              "account_nm": "기타비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B30",
+              "account_nm": "기타비용_비업무용자산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B31",
+              "account_nm": "기타비용_비업무용자산손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B32",
+              "account_nm": "기타비용_비업무용자산상각비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B33",
+              "account_nm": "기타비용_외환 거래 손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B34",
+              "account_nm": "기타비용_파생상품관련손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B340",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3400",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실_이자율관련거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3401",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실_통화관련거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3402",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실_주식관련거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3403",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실_신용관련거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3404",
+              "account_nm": "기타비용_파생상품관련손실_파생상품거래손실_기타파생상품관련거래손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B341",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3410",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실_이자율관련평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3411",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실_통화관련평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3412",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실_주식관련평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3413",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실_신용관련평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3414",
+              "account_nm": "기타비용_파생상품관련손실_파생상품평가손실_기타파생상품관련평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B342",
+              "account_nm": "기타비용_파생상품관련손실_기타"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B35",
+              "account_nm": "기타비용_예 금 보 험 료"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B36",
+              "account_nm": "기타비용_미수 수익 환급"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B37",
+              "account_nm": "기타비용_선급 비용 환급"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B38",
+              "account_nm": "기타비용_유형자산재평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B39",
+              "account_nm": "기타비용_유형자산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B390",
+              "account_nm": "기타비용_유형자산처분손실_업무용자산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B391",
+              "account_nm": "기타비용_유형자산처분손실_비업무용자산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3A",
+              "account_nm": "기타비용_투자부동산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3B",
+              "account_nm": "기타비용_기타비금융자산처분손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3C",
+              "account_nm": "기타비용_유형자산손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3D",
+              "account_nm": "기타비용_무형자산손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3E",
+              "account_nm": "기타비용_기타비금융자산손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3F",
+              "account_nm": "기타비용_기타자산대손상각비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3G",
+              "account_nm": "기타비용_충당부채전입액"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3G0",
+              "account_nm": "기타비용_충당부채전입액_대손상각비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3G1",
+              "account_nm": "기타비용_충당부채전입액_지급보증충당부채전입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3G2",
+              "account_nm": "기타비용_충당부채전입액_기타충당부채전입"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3H",
+              "account_nm": "기타비용_지분법평가손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3H0",
+              "account_nm": "기타비용_지분법적용투자주식 매매손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3H1",
+              "account_nm": "기타비용_지분법적용투자주식 손상차손"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3I",
+              "account_nm": "기타비용_기타영업외비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3I0",
+              "account_nm": "기타비용_기타영업외비용_기 부 금"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3I1",
+              "account_nm": "기타비용_기타영업외비용_유입물건관리비"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3I2",
+              "account_nm": "기타비용_기타영업외비용_규 정 위 약 금"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3I3",
+              "account_nm": "기타비용_기타영업외비용_잡 손 실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3J",
+              "account_nm": "기타비용_재 해 손 실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3K",
+              "account_nm": "기타비용_기타 특별 손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B3L",
+              "account_nm": "기타비용_전기오류수정손실"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "B6",
+              "account_nm": "법인세비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "C",
+              "account_nm": "영업이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "D",
+              "account_nm": "영업외수익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "E",
+              "account_nm": "영업외비용"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "L",
+              "account_nm": "영업외이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "I",
+              "account_nm": "법인세차감전계속사업이익"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "J",
+              "account_nm": "법인세"
+            },
+            {
+              "list_no": "SE006",
+              "list_nm": "요약손익계산서",
+              "account_cd": "K",
+              "account_nm": "당기순이익"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE012",
+          "list_nm": "자금의 조달 및 운용현황(자산)",
+          "accounts": [
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A",
+              "account_nm": "자산"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A11",
+              "account_nm": "자산_3개월 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A12",
+              "account_nm": "자산_6개월 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A13",
+              "account_nm": "자산_1년 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A14",
+              "account_nm": "자산_3년 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A15",
+              "account_nm": "자산_3년 초과"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A16",
+              "account_nm": "자산_고정이하분류자산"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A2",
+              "account_nm": "대출금"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A21",
+              "account_nm": "대출금_3개월 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A22",
+              "account_nm": "대출금_6개월 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A23",
+              "account_nm": "대출금_1년 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A24",
+              "account_nm": "대출금_3년 이하"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A25",
+              "account_nm": "대출금_3년 초과"
+            },
+            {
+              "list_no": "SE012",
+              "list_nm": "자금의 조달 및 운용현황(자산)",
+              "account_cd": "A26",
+              "account_nm": "대출금_고정이하분류자산"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE013",
+          "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+          "accounts": [
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A",
+              "account_nm": "부채 및 자본"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A11",
+              "account_nm": "부채 및 자본_3개월 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A12",
+              "account_nm": "부채 및 자본_6개월 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A13",
+              "account_nm": "부채 및 자본_1년 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A14",
+              "account_nm": "부채 및 자본_3년 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A15",
+              "account_nm": "부채 및 자본_3년 초과"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A16",
+              "account_nm": "부채 및 자본_고정이하분류자산"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A2",
+              "account_nm": "예수금"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A21",
+              "account_nm": "예수금_3개월 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A22",
+              "account_nm": "예수금_6개월 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A23",
+              "account_nm": "예수금_1년 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A24",
+              "account_nm": "예수금_3년 이하"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A25",
+              "account_nm": "예수금_3년 초과"
+            },
+            {
+              "list_no": "SE013",
+              "list_nm": "자금의 조달 및 운용현황(부채 및 자본)",
+              "account_cd": "A26",
+              "account_nm": "예수금_고정이하분류자산"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE014",
+          "list_nm": "부문별 손익현황(이자부문)",
+          "accounts": [
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A",
+              "account_nm": "이자 순수익"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A1",
+              "account_nm": "이자수익"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A11",
+              "account_nm": "이자수익_예치금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A12",
+              "account_nm": "이자수익_유가증권이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A121",
+              "account_nm": "이자수익_유가증권이자_단기매매증권"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A122",
+              "account_nm": "이자수익_유가증권이자_매도가능증권"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A123",
+              "account_nm": "이자수익_유가증권이자_만기보유증권"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A13",
+              "account_nm": "이자수익_대출채권이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A130",
+              "account_nm": "이자수익_대출채권이자_계급부이익"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A131",
+              "account_nm": "이자수익_대출채권이자_부금급부이익"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A132",
+              "account_nm": "이자수익_대출채권이자_어음할인료"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A133",
+              "account_nm": "이자수익_대출채권이자_계약금액내대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A134",
+              "account_nm": "이자수익_대출채권이자_예적금담보대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A135",
+              "account_nm": "이자수익_대출채권이자_일반자금 대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A136",
+              "account_nm": "이자수익_대출채권이자_종합통장 대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A137",
+              "account_nm": "이자수익_대출채권이자_주택자금 대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A138",
+              "account_nm": "이자수익_대출채권이자_외상채권 대출이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A139",
+              "account_nm": "이자수익_대출채권이자_기타대출 채권이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A15",
+              "account_nm": "이자수익_할부금융이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A14",
+              "account_nm": "이자수익_기타이자수익"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A2",
+              "account_nm": "이자비용"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A21",
+              "account_nm": "이자비용_예수금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A210",
+              "account_nm": "이자비용_예수금이자_보통예금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A211",
+              "account_nm": "이자비용_예수금이자_별단예금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A212",
+              "account_nm": "이자비용_예수금이자_계금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A213",
+              "account_nm": "이자비용_예수금이자_부금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A214",
+              "account_nm": "이자비용_예수금이자_자유적립예금 이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A215",
+              "account_nm": "이자비용_예수금이자_정기예금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A216",
+              "account_nm": "이자비용_예수금이자_저축예금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A217",
+              "account_nm": "이자비용_예수금이자_기업자유예금 이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A218",
+              "account_nm": "이자비용_예수금이자_정기적금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A219",
+              "account_nm": "이자비용_예수금이자_근로자장기저축이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A21A",
+              "account_nm": "이자비용_예수금이자_가계장기저축이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A21B",
+              "account_nm": "이자비용_예수금이자_근로자우대 저축이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A21C",
+              "account_nm": "이자비용_예수금이자_장기주택마련저축이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A21D",
+              "account_nm": "이자비용_예수금이자_기타 예수금 이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A25",
+              "account_nm": "이자비용_표지어음예수금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A22",
+              "account_nm": "이자비용_차입금이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A23",
+              "account_nm": "이자비용_사채이자"
+            },
+            {
+              "list_no": "SE014",
+              "list_nm": "이자부문",
+              "account_cd": "A24",
+              "account_nm": "이자비용_기타이자비용"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE015",
+          "list_nm": "부문별 손익현황(수수료부문)",
+          "accounts": [
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A",
+              "account_nm": "수수료 순수익"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A1",
+              "account_nm": "수수료수익"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A11",
+              "account_nm": "수수료수익_송금수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A12",
+              "account_nm": "수수료수익_추심수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A14",
+              "account_nm": "수수료수익_대리사무취급수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A15",
+              "account_nm": "수수료수익_보호예수수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A16",
+              "account_nm": "수수료수익_중도해지수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A17",
+              "account_nm": "수수료수익_할부금융수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A13",
+              "account_nm": "수수료수익_기타수입수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A2",
+              "account_nm": "수수료비용"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A21",
+              "account_nm": "수수료비용_송금지급수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A22",
+              "account_nm": "수수료비용_추심지급수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A24",
+              "account_nm": "수수료비용_연체대출금회수수수료"
+            },
+            {
+              "list_no": "SE015",
+              "list_nm": "수수료부문",
+              "account_cd": "A23",
+              "account_nm": "수수료비용_기타지급수수료"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE020",
+          "list_nm": "대출금 운용(용도별 대출)",
+          "accounts": [
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "A",
+              "account_nm": "기업자금 대출"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "A1",
+              "account_nm": "기업자금 대출_중소기업"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "A11",
+              "account_nm": "기업자금 대출_중소기업_(개인사업자)"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "A2",
+              "account_nm": "기업자금 대출_대기업"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "B",
+              "account_nm": "가계자금 대출"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "C",
+              "account_nm": "공공 및 기타자금 대출"
+            },
+            {
+              "list_no": "SE020",
+              "list_nm": "용도별 대출",
+              "account_cd": "D",
+              "account_nm": "합계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE021",
+          "list_nm": "대출금 운용(담보별 대출)",
+          "accounts": [
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "A",
+              "account_nm": "담보"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "A1",
+              "account_nm": "담보_예적금"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "A2",
+              "account_nm": "담보_부동산"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "A3",
+              "account_nm": "담보_기타"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "B",
+              "account_nm": "보증"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "C",
+              "account_nm": "신용"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "D",
+              "account_nm": "기타"
+            },
+            {
+              "list_no": "SE021",
+              "list_nm": "담보별 대출",
+              "account_cd": "E",
+              "account_nm": "합계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE022",
+          "list_nm": "대출금 운용(소액신용대출 취급현황)",
+          "accounts": [
+            {
+              "list_no": "SE022",
+              "list_nm": "소액신용대출 취급현황",
+              "account_cd": "A",
+              "account_nm": "총대출"
+            },
+            {
+              "list_no": "SE022",
+              "list_nm": "소액신용대출 취급현황",
+              "account_cd": "B",
+              "account_nm": "소액신용대출"
+            },
+            {
+              "list_no": "SE022",
+              "list_nm": "소액신용대출 취급현황",
+              "account_cd": "C",
+              "account_nm": "소액신용대출연체액"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE023",
+          "list_nm": "자산 부문별 현황(현금 및 예치금)",
+          "accounts": [
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "A",
+              "account_nm": "현금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "C",
+              "account_nm": "외국통화"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B",
+              "account_nm": "예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B5",
+              "account_nm": "예치금_당좌예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B1",
+              "account_nm": "예치금_보통예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B6",
+              "account_nm": "예치금_정기예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B7",
+              "account_nm": "예치금_적금예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B2",
+              "account_nm": "예치금_중앙회예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B3",
+              "account_nm": "예치금_지급준비예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B8",
+              "account_nm": "예치금_금전신탁"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B9",
+              "account_nm": "예치금_주가지수선물예치금"
+            },
+            {
+              "list_no": "SE023",
+              "list_nm": "현금 및 예치금",
+              "account_cd": "B4",
+              "account_nm": "예치금_기타예치금"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE024",
+          "list_nm": "자산 부문별 현황(유가증권)",
+          "accounts": [
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A",
+              "account_nm": "단기매매증권"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A1",
+              "account_nm": "단기매매증권_(주식)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A2",
+              "account_nm": "단기매매증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A4",
+              "account_nm": "단기매매증권_(회사채)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A3",
+              "account_nm": "단기매매증권_(수익증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A5",
+              "account_nm": "단기매매증권_(C P)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A6",
+              "account_nm": "단기매매증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "A7",
+              "account_nm": "단기매매증권_(기타단기매매증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B",
+              "account_nm": "매도가능증권"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B1",
+              "account_nm": "매도가능증권_(주식)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B2",
+              "account_nm": "매도가능증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B4",
+              "account_nm": "매도가능증권_(회사채)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B3",
+              "account_nm": "매도가능증권_(수익증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B5",
+              "account_nm": "매도가능증권_(C P)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B6",
+              "account_nm": "매도가능증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "B7",
+              "account_nm": "매도가능증권_(기타매도가능증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C",
+              "account_nm": "만기보유증권"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C1",
+              "account_nm": "만기보유증권_(지준유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C2",
+              "account_nm": "만기보유증권_(회사채)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C3",
+              "account_nm": "만기보유증권_(C P)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C4",
+              "account_nm": "만기보유증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "C5",
+              "account_nm": "만기보유증권_(기타만기보유증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "D",
+              "account_nm": "지분법적용투자증권"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "D1",
+              "account_nm": "지분법적용투자증권_(주식)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "D2",
+              "account_nm": "지분법적용투자증권_(출자금)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "D3",
+              "account_nm": "지분법적용투자증권_(외화유가증권)"
+            },
+            {
+              "list_no": "SE024",
+              "list_nm": "유가증권",
+              "account_cd": "E",
+              "account_nm": "유가증권 계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE025",
+          "list_nm": "자산 부문별 현황(유형자산)",
+          "accounts": [
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "A",
+              "account_nm": "토지"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "B",
+              "account_nm": "건물"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "G",
+              "account_nm": "차량운반구"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "C",
+              "account_nm": "동산"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "H",
+              "account_nm": "건설중인 자산"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "D",
+              "account_nm": "기타"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "E",
+              "account_nm": "(감가삼각누계액)"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "I",
+              "account_nm": "(손상차손누계액)"
+            },
+            {
+              "list_no": "SE025",
+              "list_nm": "유형자산",
+              "account_cd": "F",
+              "account_nm": "유형자산 계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE026",
+          "list_nm": "자산 부문별 현황(기타주요자산)",
+          "accounts": [
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "A",
+              "account_nm": "보증금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "B",
+              "account_nm": "미수금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "B1",
+              "account_nm": "미수금_대손충당금(-)"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "C",
+              "account_nm": "미수수익"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "C1",
+              "account_nm": "미수수익_대손충당금(-)"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "G",
+              "account_nm": "선급비용"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "H",
+              "account_nm": "선급금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "I",
+              "account_nm": "파생상품자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "D",
+              "account_nm": "투자자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "E",
+              "account_nm": "무형자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "E1",
+              "account_nm": "무형자산_영업권"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "E2",
+              "account_nm": "무형자산_개발비"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "E3",
+              "account_nm": "무형자산_기타의 무형자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "F",
+              "account_nm": "비업무용자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "F1",
+              "account_nm": "비업무용자산_토지"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "F2",
+              "account_nm": "비업무용자산_건물"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "F3",
+              "account_nm": "비업무용자산_동산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "J",
+              "account_nm": "기타 투자자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "K",
+              "account_nm": "이연법인세자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L",
+              "account_nm": "잡자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L1",
+              "account_nm": "잡자산_가지급금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L2",
+              "account_nm": "잡자산_종업원대여금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L3",
+              "account_nm": "잡자산_용도품"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L4",
+              "account_nm": "잡자산_공탁금"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L5",
+              "account_nm": "잡자산_선급법인세"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "L6",
+              "account_nm": "잡자산_기타 잡자산"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "M",
+              "account_nm": "내국환"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "N",
+              "account_nm": "기타"
+            },
+            {
+              "list_no": "SE026",
+              "list_nm": "기타주요자산",
+              "account_cd": "O",
+              "account_nm": "합계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE027",
+          "list_nm": "자산 부문별 현황(대출채권)",
+          "accounts": [
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A",
+              "account_nm": "대출채권"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A1",
+              "account_nm": "대출채권_대출금"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A15",
+              "account_nm": "대출채권_대출금_(계 급 부 금)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A16",
+              "account_nm": "대출채권_대출금_(부 금 급 부 금)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A11",
+              "account_nm": "대출채권_대출금_(할 인 어 음)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A12",
+              "account_nm": "대출채권_대출금_(계약금액내대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A17",
+              "account_nm": "대출채권_대출금_(예적금담보대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A13",
+              "account_nm": "대출채권_대출금_(일반 자금 대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A14",
+              "account_nm": "대출채권_대출금_(종합 통장 대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A18",
+              "account_nm": "대출채권_대출금_(주택 자금 대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A19",
+              "account_nm": "대출채권_대출금_(외상 채권 대출)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A1A",
+              "account_nm": "대출채권_대출금_(C P)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A1B",
+              "account_nm": "대출채권_대출금_(기타 대출 채권)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A6",
+              "account_nm": "대출채권_할부금융채권"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A3",
+              "account_nm": "대출채권_이연대출부대수익(-)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A4",
+              "account_nm": "대출채권_대손충당금(-)"
+            },
+            {
+              "list_no": "SE027",
+              "list_nm": "대출채권",
+              "account_cd": "A5",
+              "account_nm": "대출채권_현재가치할인차금(-)"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE028",
+          "list_nm": "부채 부문별 현황(예수부채)",
+          "accounts": [
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A",
+              "account_nm": "예수부채"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1",
+              "account_nm": "예수부채_예수금"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A11",
+              "account_nm": "예수부채_예수금_(보 통 예 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A12",
+              "account_nm": "예수부채_예수금_(별 단 예 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1A",
+              "account_nm": "예수부채_예수금_(수 입 계 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1B",
+              "account_nm": "예수부채_예수금_(수 입 부 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A13",
+              "account_nm": "예수부채_예수금_(자유 적립 예금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A14",
+              "account_nm": "예수부채_예수금_(정 기 예 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A15",
+              "account_nm": "예수부채_예수금_(저 축 예 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A16",
+              "account_nm": "예수부채_예수금_(기업 자유 예금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A17",
+              "account_nm": "예수부채_예수금_(정 기 적 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1C",
+              "account_nm": "예수부채_예수금_(근로자장기저축)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1D",
+              "account_nm": "예수부채_예수금_(가계 장기 저축)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A1E",
+              "account_nm": "예수부채_예수금_(근로자우대저축)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A18",
+              "account_nm": "예수부채_예수금_(장기주택마련저축)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A19",
+              "account_nm": "예수부채_예수금_(기 타 예 수 금)"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A2",
+              "account_nm": "예수부채_표지어음예수금"
+            },
+            {
+              "list_no": "SE028",
+              "list_nm": "예수부채",
+              "account_cd": "A3",
+              "account_nm": "예수부채_현재가치할인차금(-)"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE029",
+          "list_nm": "부채 부문별 현황(차입부채)",
+          "accounts": [
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A",
+              "account_nm": "차입부채"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A1",
+              "account_nm": "차입부채_차입금"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A10",
+              "account_nm": "차입부채_차입금_(당 좌 차 월)"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A11",
+              "account_nm": "차입부채_차입금_(금융기관차입금)"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A12",
+              "account_nm": "차입부채_차입금_(기타)"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A3",
+              "account_nm": "차입부채_(현재가치할인차금)"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A4",
+              "account_nm": "차입부채_사채"
+            },
+            {
+              "list_no": "SE029",
+              "list_nm": "차입부채",
+              "account_cd": "A5",
+              "account_nm": "차입부채_(사채할인발행차금)"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE030",
+          "list_nm": "자본금 및 자본잉여금",
+          "accounts": [
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "A",
+              "account_nm": "자본금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "A1",
+              "account_nm": "자본금_보통주자본금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "A2",
+              "account_nm": "자본금_우선주자본금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "B",
+              "account_nm": "자본잉여금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "B1",
+              "account_nm": "자본잉여금_주식발행초과금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "B2",
+              "account_nm": "자본잉여금_감자차익"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "B3",
+              "account_nm": "자본잉여금_기타자본잉여금"
+            },
+            {
+              "list_no": "SE030",
+              "list_nm": "자본금 및 자본잉여금",
+              "account_cd": "B4",
+              "account_nm": "자본잉여금_재평가 적립금"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE031",
+          "list_nm": "예금자별 예수금",
+          "accounts": [
+            {
+              "list_no": "SE031",
+              "list_nm": "예금자별 예수금",
+              "account_cd": "A",
+              "account_nm": "개인"
+            },
+            {
+              "list_no": "SE031",
+              "list_nm": "예금자별 예수금",
+              "account_cd": "B",
+              "account_nm": "기업"
+            },
+            {
+              "list_no": "SE031",
+              "list_nm": "예금자별 예수금",
+              "account_cd": "B1",
+              "account_nm": "기업_개인사업자"
+            },
+            {
+              "list_no": "SE031",
+              "list_nm": "예금자별 예수금",
+              "account_cd": "C",
+              "account_nm": "기타"
+            },
+            {
+              "list_no": "SE031",
+              "list_nm": "예금자별 예수금",
+              "account_cd": "D",
+              "account_nm": "합계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE032",
+          "list_nm": "비업무용 부동산 보유현황",
+          "accounts": [
+            {
+              "list_no": "SE032",
+              "list_nm": "비업무용 부동산 보유현황",
+              "account_cd": "A",
+              "account_nm": "비업무용 토지"
+            },
+            {
+              "list_no": "SE032",
+              "list_nm": "비업무용 부동산 보유현황",
+              "account_cd": "B",
+              "account_nm": "비업무용 건물"
+            },
+            {
+              "list_no": "SE032",
+              "list_nm": "비업무용 부동산 보유현황",
+              "account_cd": "D",
+              "account_nm": "비업무용 동산"
+            },
+            {
+              "list_no": "SE032",
+              "list_nm": "비업무용 부동산 보유현황",
+              "account_cd": "C",
+              "account_nm": "합계"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "재무현황",
+          "list_no": "SE036",
+          "list_nm": "대출금 운용(업종별 기업대출금)",
+          "accounts": [
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A",
+              "account_nm": "기업대출금 계"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A1",
+              "account_nm": "제조업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A2",
+              "account_nm": "건설업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A3",
+              "account_nm": "도매 및 소매업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A4",
+              "account_nm": "운수 및 창고업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A5",
+              "account_nm": "숙박 및 음식점업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A6",
+              "account_nm": "부동산업"
+            },
+            {
+              "list_no": "SE036",
+              "list_nm": "업종별 기업대출금",
+              "account_cd": "A7",
+              "account_nm": "기타"
+            }
+          ],
+          "sml_div_cd": "B"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE008",
+          "list_nm": "여신건전성",
+          "accounts": [
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A1",
+              "account_nm": "총여신"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A2",
+              "account_nm": "건전성 분류결과"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A21",
+              "account_nm": "건전성 분류결과_고정"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A22",
+              "account_nm": "건전성 분류결과_회수의문"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A23",
+              "account_nm": "건전성 분류결과_추정손실"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A3",
+              "account_nm": "고정이하분류여신"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A4",
+              "account_nm": "고정이하여신비율"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A5",
+              "account_nm": "대손충당금요적립액"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A6",
+              "account_nm": "대손충당금적립잔액"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A7",
+              "account_nm": "대손충당금적립비율(총여신대비)"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A8",
+              "account_nm": "대손충당금적립비율(요적립액대비)"
+            },
+            {
+              "list_no": "SE008",
+              "list_nm": "여신건전성",
+              "account_cd": "A9",
+              "account_nm": "대손충당금적립비율(고정이하여신대비)"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE010",
+          "list_nm": "수익성",
+          "accounts": [
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "A",
+              "account_nm": "총자산(평잔)"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "B",
+              "account_nm": "자기자본(평잔)"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "C",
+              "account_nm": "총자산순이익률(ROA)"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "C1",
+              "account_nm": "당기순이익"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "D",
+              "account_nm": "자기자본순이익률(ROE)"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "E",
+              "account_nm": "총자산경비율"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "E1",
+              "account_nm": "판매비와 일반관리비"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "F",
+              "account_nm": "수지비율"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "F1",
+              "account_nm": "수지비율_영업비용"
+            },
+            {
+              "list_no": "SE010",
+              "list_nm": "수익성",
+              "account_cd": "F2",
+              "account_nm": "수지비율_영업수익"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE011",
+          "list_nm": "유동성",
+          "accounts": [
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "A",
+              "account_nm": "유동성비율"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "A1",
+              "account_nm": "유동성비율_유동성자산"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "A2",
+              "account_nm": "유동성비율_유동성부채"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "B",
+              "account_nm": "실가용 자금비율"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "B1",
+              "account_nm": "실가용 자금비율_실가용자금(평잔)"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "B2",
+              "account_nm": "실가용 자금비율_총예수금(평잔)"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "C",
+              "account_nm": "유형자산비율"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "C1",
+              "account_nm": "유형자산비율_유형자산"
+            },
+            {
+              "list_no": "SE011",
+              "list_nm": "유동성",
+              "account_cd": "C2",
+              "account_nm": "유형자산비율_자기자본"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE016",
+          "list_nm": "자본적정성(BIS기준 자기자본비율 산출내역)",
+          "accounts": [
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A",
+              "account_nm": "기본자본계"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A1",
+              "account_nm": "기본자본계_자본금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A2",
+              "account_nm": "기본자본계_자본잉여금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A3",
+              "account_nm": "기본자본계_이익잉여금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A4",
+              "account_nm": "기본자본계_연결회사의 외부주주지분"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "A5",
+              "account_nm": "기본자본계_공제항목"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B",
+              "account_nm": "보완자본계"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B1",
+              "account_nm": "보완자본계_상위 기한부 후순위 채무"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B2",
+              "account_nm": "보완자본계_하위 기한부 후순위 채무"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B3",
+              "account_nm": "보완자본계_재평가적립금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B4",
+              "account_nm": "보완자본계_매도가능증권 평가이익 등"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B5",
+              "account_nm": "보완자본계_대손충당금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "B6",
+              "account_nm": "기타"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "C",
+              "account_nm": "경영정상화 장기차입금"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "D",
+              "account_nm": "공제항목계"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "E",
+              "account_nm": "자기자본"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "F",
+              "account_nm": "위험가중자산"
+            },
+            {
+              "list_no": "SE016",
+              "list_nm": "BIS기준 자기자본비율 산출내역",
+              "account_cd": "G",
+              "account_nm": "BIS기준 자기자본비율"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE017",
+          "list_nm": "자본적정성(단순자기자본비율 산출내역)",
+          "accounts": [
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A",
+              "account_nm": "자기자본(BS)"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A1",
+              "account_nm": "자기자본(BS)_납입자본금"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A2",
+              "account_nm": "자기자본(BS)_자본잉여금"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A3",
+              "account_nm": "자기자본(BS)_이익잉여금"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A4",
+              "account_nm": "자기자본(BS)_기타포괄손익누계액"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "A5",
+              "account_nm": "자기자본(BS)_자본조정"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "B",
+              "account_nm": "총자산"
+            },
+            {
+              "list_no": "SE017",
+              "list_nm": "단순자기자본비율 산출내역",
+              "account_cd": "C",
+              "account_nm": "단순자기자본비율"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE018",
+          "list_nm": "자본적정성(자본적정성지표)",
+          "accounts": [
+            {
+              "list_no": "SE018",
+              "list_nm": "자본적정성지표",
+              "account_cd": "A",
+              "account_nm": "BIS기준 자기자본비율"
+            },
+            {
+              "list_no": "SE018",
+              "list_nm": "자본적정성지표",
+              "account_cd": "A1",
+              "account_nm": "기본자본비율"
+            },
+            {
+              "list_no": "SE018",
+              "list_nm": "자본적정성지표",
+              "account_cd": "A2",
+              "account_nm": "보완자본비율"
+            },
+            {
+              "list_no": "SE018",
+              "list_nm": "자본적정성지표",
+              "account_cd": "B",
+              "account_nm": "단순자기자본 비율"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "주요경영지표",
+          "list_no": "SE019",
+          "list_nm": "자산건전성",
+          "accounts": [
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "A",
+              "account_nm": "손실위험도 가중여신비율"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "A1",
+              "account_nm": "손실위험도 가중여신비율_손실위험도 가중여신"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "A2",
+              "account_nm": "손실위험도 가중여신비율_(대손충당금)"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "A3",
+              "account_nm": "손실위험도 가중여신비율_자기자본"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "B",
+              "account_nm": "순고정이하 여신비율"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "B1",
+              "account_nm": "순고정이하 여신비율_고정이하분류여신"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "B2",
+              "account_nm": "순고정이하 여신비율_(대손충당금)"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "B3",
+              "account_nm": "순고정이하 여신비율_총여신"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "B4",
+              "account_nm": "순고정이하 여신비율_(대손충당금)"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "C",
+              "account_nm": "연체율"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "C1",
+              "account_nm": "연체율_연체금액"
+            },
+            {
+              "list_no": "SE019",
+              "list_nm": "자산건전성",
+              "account_cd": "C2",
+              "account_nm": "연체율_총여신"
+            }
+          ],
+          "sml_div_cd": "C"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "보도자료통계",
+          "list_no": "SE033",
+          "list_nm": "주요손익현황",
+          "accounts": [
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A",
+              "account_nm": "당기순손익"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A1",
+              "account_nm": "이자손익"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A2",
+              "account_nm": "유가증권관련손익(배당금수익포함)"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A3",
+              "account_nm": "수수료손익"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A4",
+              "account_nm": "기타영업손익"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A5",
+              "account_nm": "대손충당금 전입액"
+            },
+            {
+              "list_no": "SE033",
+              "list_nm": "주요손익현황",
+              "account_cd": "A6",
+              "account_nm": "기타(판관비, 영업외손익 등)"
+            }
+          ],
+          "sml_div_cd": "P"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "보도자료통계",
+          "list_no": "SE034",
+          "list_nm": "고정이하여신비율 및 대손충당금 적립현황",
+          "accounts": [
+            {
+              "list_no": "SE034",
+              "list_nm": "고정이하여신비율 및 대손충당금 적립현황",
+              "account_cd": "A",
+              "account_nm": "고정이하여신비율"
+            },
+            {
+              "list_no": "SE034",
+              "list_nm": "고정이하여신비율 및 대손충당금 적립현황",
+              "account_cd": "B",
+              "account_nm": "대손충당금 적립율"
+            },
+            {
+              "list_no": "SE034",
+              "list_nm": "고정이하여신비율 및 대손충당금 적립현황",
+              "account_cd": "C",
+              "account_nm": "Coverage Ratio"
+            }
+          ],
+          "sml_div_cd": "P"
+        },
+        {
+          "lrg_div_nm": "저축은행",
+          "sml_div_nm": "보도자료통계",
+          "list_no": "SE035",
+          "list_nm": "BIS기준 자기자본 비율",
+          "accounts": [
+            {
+              "list_no": "SE035",
+              "list_nm": "BIS기준 자기자본 비율",
+              "account_cd": "A",
+              "account_nm": "자기자본"
+            },
+            {
+              "list_no": "SE035",
+              "list_nm": "BIS기준 자기자본 비율",
+              "account_cd": "B",
+              "account_nm": "위험가중자산"
+            },
+            {
+              "list_no": "SE035",
+              "list_nm": "BIS기준 자기자본 비율",
+              "account_cd": "C",
+              "account_nm": "BIS비율"
+            }
+          ],
+          "sml_div_cd": "P"
+        }
+      ]
+    }
+  }
+}
