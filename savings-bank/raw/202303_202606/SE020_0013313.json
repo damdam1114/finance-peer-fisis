@@ -1,0 +1,800 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE020",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "790053000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "790053000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "207977000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2053519000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "27629000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2871201000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "720844000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "720844000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "203798000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2148164000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "27763000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2896771000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "717344000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "717344000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "200626000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2153041000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "15900000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2886285000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "668724000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "668724000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "161114000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2092815000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "46038000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2807577000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "576399000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "576399000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "122970000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2060768000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "32178000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2669345000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "509667000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "490667000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "77916000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "19000000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2092826000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "22321000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2624814000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "501023000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "477023000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "58573000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "24000000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2044213000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "12467000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2557703000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "487833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "463833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "71081000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "24000000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2024442000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "22613000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2534888000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "441736000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "417736000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "63744000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "24000000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2090517000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "34675000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2566928000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "406732000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "377732000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "50724000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "29000000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2108560000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "43527000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2558819000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "477785000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "428785000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "53656000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "49000000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2057058000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "63353000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2598196000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "496485000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "452485000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "60027000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "44000000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "1969118000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "66610000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2532213000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "583777000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "521583000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "57532000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "62194000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2166845000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "80402000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "2831024000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "662749000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "591638000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "74106000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "71111000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "2246718000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "152000000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "3061467000000"
+    }
+  ]
+}

@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE013",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1194716000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1890684000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5661906000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7754434000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1217313000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1194716000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1890684000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5443755000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7536283000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "282000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "872887000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3238414000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5400056000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7403645000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1207422000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "872887000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3238414000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5171586000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7175175000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "286000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2510988000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3654069000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "6110266000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "8138845000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1215577000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2510988000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3654069000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5809839000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7838418000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "290000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1258869000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2048055000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5445156000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7221919000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1215156000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1258869000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2048055000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5199734000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "6976497000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "294000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "832680000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2205986000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5443551000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7229857000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1132620000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "832680000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2205986000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5182518000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "6968824000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "181000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1431315000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3158507000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5743685000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7548329000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1140782000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1431315000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3158507000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5434219000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7238863000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "183000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1802754000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3081486000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5450964000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7224721000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1160121000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1802754000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3081486000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5100631000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "6874388000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "188000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1329613000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2513069000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "6886316000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7918524000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1152966000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1329613000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2513069000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "6613680000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7645888000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "184000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1218512000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2244364000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "6790821000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7567352000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1168505000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1218512000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2244364000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "6500808000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7277339000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "189000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1061322000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "4086732000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "6579560000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7351446000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1175914000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1061322000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "4086732000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "6270204000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7042090000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "193000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "3038485000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "4194031000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "7072637000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "7823388000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1182848000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "3038485000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "4194031000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "6766293000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "7517044000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "198000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1219765000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2167742000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5555278000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "6341121000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1164350000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1219765000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2167742000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5361777000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "6147620000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "163000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1198902000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2656954000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5900642000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "6696467000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1269299000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1198902000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2656954000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "5394466000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "6190291000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "154000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1645724000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3041721000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5472504000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "6191175000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1337141000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1645724000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3041721000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4963824000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5682495000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "158000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    }
+  ]
+}

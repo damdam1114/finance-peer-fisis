@@ -1,0 +1,912 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE036",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2725720000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "81951000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "390775000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "198541000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "98502000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "97827000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1105438000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "752686000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2587819000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "59234000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "358482000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "195203000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "106357000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "92857000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1065772000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "709914000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2473658000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "57409000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "343436000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "185308000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "105533000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "91166000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "974880000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "715926000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2381112000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "59648000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "330230000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "188775000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "108846000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "91038000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "936206000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "666369000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2308720000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "61496000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "319354000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "194035000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "115747000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "96193000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "871277000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "650618000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2102225000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "56092000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "261221000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "190395000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "110685000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "97686000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "847103000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "539043000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2101227000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "55300000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "233617000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "189404000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "109053000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "95027000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "772610000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "646216000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1973735000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "55897000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "202923000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "192406000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "102486000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "96714000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "671440000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "651869000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1949888000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "58954000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "198445000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "192588000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "100378000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "95968000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "653359000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "650196000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1835349000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "57338000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "189953000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "182639000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "104995000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "91098000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "568697000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "640629000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1758619000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "55559000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "178494000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "169591000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "100873000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "86620000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "470899000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "696583000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1748298000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "59147000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "180788000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "168134000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "91177000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "77328000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "469930000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "701794000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1727405000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "62869000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "167487000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "171167000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "86894000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "77256000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "473245000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "688487000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1649795000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "69489000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "180916000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "182507000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "84880000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "80670000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "287419000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "763914000000"
+    }
+  ]
+}

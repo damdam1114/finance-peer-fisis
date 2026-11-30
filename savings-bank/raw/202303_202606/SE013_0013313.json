@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE013",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "485759000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "824316000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2117622000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2553513000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "459698000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "406991000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "745548000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2038854000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2424745000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "51411000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "445134000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1146467000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2187109000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2628692000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "460494000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "367457000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1068790000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2109432000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2501015000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "50365000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "890190000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1448499000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2304407000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2725669000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "447401000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "801567000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1359876000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2215784000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2587046000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "34985000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "806297000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1304663000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2208963000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2559910000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "440455000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "728963000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1227329000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2131629000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2432576000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "27012000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "842803000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1199650000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2158314000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2584469000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "341588000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "760741000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1117588000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2076252000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2352407000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "26096000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "784357000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1316355000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2148653000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2513895000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "342113000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "710640000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1242638000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2024936000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2290178000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "25439000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "977970000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1376362000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2174292000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2535778000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "351366000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "890816000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1289208000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2037138000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2298624000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "21650000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "850480000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1215350000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2153442000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2495012000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "354079000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "770047000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1134917000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2023009000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2264579000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "11560000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "833052000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1140332000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2088106000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2464909000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "352733000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "696206000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1053486000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2001260000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2228063000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "11551000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "715571000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1215295000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2217787000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2441105000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "361802000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "636792000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1136516000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2039008000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2262326000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "11425000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1031319000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1489599000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2448059000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2650715000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "370832000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "948579000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1406859000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2265319000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2467975000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "10737000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "927234000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1369973000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2436145000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2591429000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "376550000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "859301000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1302040000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2268212000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2423496000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "10249000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1026199000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1487868000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "597950000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "3037921000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "362888000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "864886000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1326555000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "436637000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2876607000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "8476000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1079928000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1597600000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3105096000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "3221104000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "368285000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "958091000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1475763000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2983259000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "3099267000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "8106000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    }
+  ]
+}

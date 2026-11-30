@@ -1,0 +1,800 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE033",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "13671000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "54546000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "11579000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "14521000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-46570000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "34058000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-17505000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "3129000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "120663000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "15791000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "29268000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-110910000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "87749000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-41769000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "11443000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "181096000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "17383000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "43015000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-155179000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "124762000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-59166000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "3991000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "249700000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "21083000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "50918000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-225104000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "188887000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-76716000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "6798000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "76863000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "5080000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "9214000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-65288000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "58174000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-25026000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "11405000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "156433000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "10297000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "20320000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-136542000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "122052000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-43320000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "27913000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "240666000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "13886000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "30139000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-173348000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "151064000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-68745000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "40137000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "331150000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "21610000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "34048000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-235795000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "206573000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-94075000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "12636000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "88337000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "3516000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "1882000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-70424000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "63229000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-21381000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "21807000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "174797000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "13744000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "4250000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-149496000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "133499000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-39046000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "26378000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "257017000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "16634000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "9426000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-203055000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "179353000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-57660000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "1583000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "336176000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "20547000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "9646000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-279453000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "248506000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-66883000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "98014000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "80424000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "121416000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "2422000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-52159000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "45183000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-61410000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "당기순손익",
+      "a": "153034000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자손익",
+      "a": "161232000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "유가증권관련손익(배당금수익포함)",
+      "a": "154636000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A3",
+      "account_nm": "수수료손익",
+      "a": "2603000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A4",
+      "account_nm": "기타영업손익",
+      "a": "-73830000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A5",
+      "account_nm": "대손충당금 전입액",
+      "a": "63565000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A6",
+      "account_nm": "기타(판관비, 영업외손익 등)",
+      "a": "-94624000000"
+    }
+  ]
+}

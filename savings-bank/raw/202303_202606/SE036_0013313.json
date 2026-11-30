@@ -1,0 +1,912 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE036",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "790053000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "5576000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "128531000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "6420000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "24722000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "3942000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "506511000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "114351000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "720844000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "5225000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "116631000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "5237000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "25185000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "4101000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "520671000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "43794000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "717344000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "7374000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "109898000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "4738000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "26786000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "4034000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "504009000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "60505000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "668724000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "10244000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "105337000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "4689000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "28616000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "2520000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "445470000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "71848000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "576399000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "8282000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "91141000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "4774000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "16308000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "2482000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "386421000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "66991000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "509667000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "10698000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "73567000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "5036000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "17622000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "2359000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "323702000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "76683000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "501023000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "10427000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "71847000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "2662000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "17771000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "5352000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "286436000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "106528000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "487833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "15536000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "46524000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "3197000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "22011000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "18835000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "281888000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "99842000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "441736000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "11679000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "40977000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "2550000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "19180000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "19102000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "239442000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "108806000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "406732000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "10922000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "26721000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "2709000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "19337000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "19442000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "206950000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "120651000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "477785000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "22044000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "8099000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "2759000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "26880000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "28270000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "199947000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "189786000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "496485000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "21681000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "8646000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "9263000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "32111000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "22135000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "195222000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "207427000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "583777000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "27347000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "9965000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "9793000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "33141000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "23745000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "193651000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "286135000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "662749000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "47241000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "7893000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "10979000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "31382000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "21886000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "232347000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "311021000000"
+    }
+  ]
+}

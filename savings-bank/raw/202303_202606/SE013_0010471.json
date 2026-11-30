@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE013",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1054541000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1715644000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3859913000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "4993359000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1041326000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "991940000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1637495000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3737852000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4847192000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "531131000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1311855000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2470866000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3979198000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5296084000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1090025000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1272111000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2393014000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3869821000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5153002000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "570788000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1724220000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2632409000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3583190000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "4775667000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "1001669000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1645380000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2527741000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3458964000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4611153000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "505659000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1284397000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1822513000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2844666000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "3931657000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "787214000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1196647000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1721357000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2719962000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "3766013000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "405523000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "796854000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1172558000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2033234000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "3020659000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "659031000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "741401000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1105756000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1944126000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2887069000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "307217000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "574649000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1169345000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1738939000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2643483000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "626532000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "553538000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1127601000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1679025000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2536572000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "309226000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "747322000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "973145000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1610089000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2551127000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "643220000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "709571000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "929635000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1542693000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2432335000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "323857000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "379987000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "683140000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1588170000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2333930000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "557455000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "362580000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "658074000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1502836000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2226826000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "259664000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "454911000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "748345000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1512640000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2220106000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "543624000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "433246000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "717360000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1416396000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2102963000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "240587000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "444021000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1021167000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1402282000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2066426000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "503486000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "418053000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "946454000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1312729000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1957624000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "211104000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "720213000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "874968000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1331446000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2028333000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "533447000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "651497000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "800699000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1241221000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1918332000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "250366000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "275645000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "475339000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "950335000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "1662685000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "593813000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "256481000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "451179000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "910180000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1607195000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "323449000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "292727000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "514314000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "883319000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "1624255000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "660304000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "273402000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "490290000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "842495000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1566576000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "367206000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "372921000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "578621000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "925587000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "1705733000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "681295000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "358545000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "564185000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "877544000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1657148000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "399335000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    }
+  ]
+}

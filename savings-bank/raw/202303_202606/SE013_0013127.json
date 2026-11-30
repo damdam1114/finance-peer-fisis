@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE013",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "504966000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "855232000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2378830000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2656804000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "293906000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "498090000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "848356000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2292330000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2569412000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "74000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "419902000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1413057000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2186143000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2613348000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "292121000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "419158000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1412313000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2113908000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2537320000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "74000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1140478000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1509514000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "2395917000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2817441000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "283426000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1140136000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1509172000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "2304918000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2724744000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "75000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "607384000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1047149000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1897929000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2401770000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "214526000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "606365000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1046130000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1830235000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2332195000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "76000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "717679000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1142943000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1957001000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2529773000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "232077000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "717129000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1142393000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1881706000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2450545000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "77000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "744624000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1158143000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1775445000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2312170000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "229389000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "743792000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1157311000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1698666000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2229296000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "78000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "729738000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1075464000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1717326000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2258179000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "225573000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "729375000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1075101000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1652888000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2187894000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "80000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "696235000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "911592000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1841632000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2331464000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "226553000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "695656000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "911013000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1778716000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2267609000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "61000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "573144000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "949589000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1720920000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2157080000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "229557000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "572604000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "949049000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1658773000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2093585000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "62000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "759631000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1262974000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1734258000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2107756000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "223419000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "759092000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1262435000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1673257000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2044665000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1045782000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1287140000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1850205000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2238001000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "224617000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1045436000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1286794000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1789564000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2175963000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "647220000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "829175000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1586920000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "1980481000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "222338000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "645130000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "827085000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1538965000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1932147000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "644049000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "948833000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1680948000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2050681000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "210664000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "643421000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "948205000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1637214000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "2006321000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "689157000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "1061097000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "1644329000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "2023267000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "215997000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "688689000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "1060629000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "1601753000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "1978158000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    }
+  ]
+}

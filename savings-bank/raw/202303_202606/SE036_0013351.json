@@ -1,0 +1,912 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE036",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "6396927000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "303584000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "809145000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "1204538000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "232656000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "490287000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2270221000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1086496000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "6164020000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "271642000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "761999000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "1051296000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "200151000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "384002000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2291109000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1203821000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "6023361000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "265020000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "750876000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "976275000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "195985000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "340667000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2295153000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1199385000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "5889928000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "258186000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "747620000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "882513000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "188901000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "309692000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2336876000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1166140000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "5681159000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "263427000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "674103000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "816321000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "171978000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "273958000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2291248000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1190124000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "5377388000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "263270000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "607552000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "732482000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "145745000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "242205000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2226979000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1159155000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "5193052000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "259686000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "518656000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "657539000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "132362000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "207231000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2254766000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1162812000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "5019767000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "262522000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "503966000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "627273000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "125053000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "201790000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2251985000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1047178000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4910934000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "266118000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "421495000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "597457000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "125568000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "190530000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2154778000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1154988000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4694068000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "262444000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "346704000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "585200000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "106321000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "176929000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "2164172000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1052298000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4277119000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "250664000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "317519000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "555673000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "92867000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "182317000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1834138000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1043941000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4383790000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "225966000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "292737000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "552908000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "94437000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "177871000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1704089000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1335782000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4700821000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "209985000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "336154000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "561125000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "97767000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "182173000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1820450000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1493167000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "4954413000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "213581000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "361865000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "575664000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "111020000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "193836000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "1857902000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1640545000000"
+    }
+  ]
+}

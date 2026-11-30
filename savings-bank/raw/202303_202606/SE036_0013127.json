@@ -1,0 +1,912 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE036",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1258994000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "25631000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "148877000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "26133000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "40682000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "47773000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "793417000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "176481000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1136284000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "24665000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "133587000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "25159000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "23666000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "40014000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "731028000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "158165000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1023875000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "22888000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "131268000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "24963000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "27898000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "30169000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "635002000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "151687000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "924717000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "16784000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "125353000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "27310000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "20978000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "30925000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "564850000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "138517000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "842394000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "21604000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "111598000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "30362000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "21647000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "26432000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "478244000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "152507000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "754723000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "19169000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "94330000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "26917000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "16636000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "27123000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "415580000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "154968000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "695853000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "30579000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "75804000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "25293000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "16853000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "25821000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "382674000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "138829000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "638344000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "17537000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "63944000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "22272000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "22789000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "26071000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "352855000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "132876000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "571740000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "12688000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "57577000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "20738000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "21413000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "29162000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "308785000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "121377000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "533657000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "13665000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "49833000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "14954000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "21500000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "29606000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "280832000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "123267000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "503655000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "19269000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "31516000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "20547000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "24213000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "30771000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "239602000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "137737000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "460874000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "15761000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "24148000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "18713000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "18275000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "36621000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "202391000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "144965000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "434995000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "15140000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "24069000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "20219000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "17844000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "32122000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "188241000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "137360000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "384930000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "10769000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "13515000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "19337000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "17846000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "30470000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "165434000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "127559000000"
+    }
+  ]
+}

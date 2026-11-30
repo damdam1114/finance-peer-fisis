@@ -1,0 +1,5057 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE014",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "당분기",
+    "b": "누계"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "101277000000",
+      "b": "101277000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "162214000000",
+      "b": "162214000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "9468000000",
+      "b": "9468000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "476000000",
+      "b": "476000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "153000000",
+      "b": "153000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "323000000",
+      "b": "323000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "148471000000",
+      "b": "148471000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "77000000",
+      "b": "77000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "122424000000",
+      "b": "122424000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "25853000000",
+      "b": "25853000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "117000000",
+      "b": "117000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "3117000000",
+      "b": "3117000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "682000000",
+      "b": "682000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "60937000000",
+      "b": "60937000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "60392000000",
+      "b": "60392000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "29000000",
+      "b": "29000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "48872000000",
+      "b": "48872000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "9290000000",
+      "b": "9290000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "207000000",
+      "b": "207000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1993000000",
+      "b": "1993000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "545000000",
+      "b": "545000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "95256000000",
+      "b": "196533000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "155968000000",
+      "b": "318182000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "8664000000",
+      "b": "18132000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "479000000",
+      "b": "955000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "153000000",
+      "b": "306000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "326000000",
+      "b": "649000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "142844000000",
+      "b": "291315000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "63000000",
+      "b": "140000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "117708000000",
+      "b": "240132000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "24728000000",
+      "b": "50581000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "345000000",
+      "b": "462000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "3259000000",
+      "b": "6376000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "722000000",
+      "b": "1404000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "60712000000",
+      "b": "121649000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "60173000000",
+      "b": "120565000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "27000000",
+      "b": "56000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "51033000000",
+      "b": "99905000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7337000000",
+      "b": "16627000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "104000000",
+      "b": "311000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1670000000",
+      "b": "3663000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "539000000",
+      "b": "1084000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "86621000000",
+      "b": "283154000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "147491000000",
+      "b": "465673000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "8972000000",
+      "b": "27104000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "319000000",
+      "b": "1274000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "306000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "319000000",
+      "b": "968000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "134228000000",
+      "b": "425543000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "73000000",
+      "b": "213000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "111314000000",
+      "b": "351446000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "22564000000",
+      "b": "73145000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "277000000",
+      "b": "739000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "3341000000",
+      "b": "9717000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "631000000",
+      "b": "2035000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "60870000000",
+      "b": "182519000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "60252000000",
+      "b": "180817000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "22000000",
+      "b": "78000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "51586000000",
+      "b": "151491000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6316000000",
+      "b": "22943000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "66000000",
+      "b": "377000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "2260000000",
+      "b": "5923000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "618000000",
+      "b": "1702000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "89220000000",
+      "b": "372374000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "145540000000",
+      "b": "611213000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "8198000000",
+      "b": "35302000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "464000000",
+      "b": "1738000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "214000000",
+      "b": "520000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "250000000",
+      "b": "1218000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "132096000000",
+      "b": "557639000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "70000000",
+      "b": "283000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "109679000000",
+      "b": "461125000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "21546000000",
+      "b": "94691000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "801000000",
+      "b": "1540000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "3862000000",
+      "b": "13579000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "920000000",
+      "b": "2955000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "56320000000",
+      "b": "238839000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "55470000000",
+      "b": "236287000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "25000000",
+      "b": "103000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "47742000000",
+      "b": "199233000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "5563000000",
+      "b": "28506000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "108000000",
+      "b": "485000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "2031000000",
+      "b": "7954000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "850000000",
+      "b": "2552000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "89789000000",
+      "b": "89789000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "139081000000",
+      "b": "139081000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "6477000000",
+      "b": "6477000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "368000000",
+      "b": "368000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "153000000",
+      "b": "153000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "215000000",
+      "b": "215000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "126969000000",
+      "b": "126969000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "53000000",
+      "b": "53000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "104961000000",
+      "b": "104961000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "21666000000",
+      "b": "21666000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "289000000",
+      "b": "289000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "4268000000",
+      "b": "4268000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "999000000",
+      "b": "999000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "49292000000",
+      "b": "49292000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "48385000000",
+      "b": "48385000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "27000000",
+      "b": "27000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "40727000000",
+      "b": "40727000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "5659000000",
+      "b": "5659000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "88000000",
+      "b": "88000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1883000000",
+      "b": "1883000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "907000000",
+      "b": "907000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "89805000000",
+      "b": "179594000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "136018000000",
+      "b": "275099000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "5818000000",
+      "b": "12295000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "282000000",
+      "b": "650000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "92000000",
+      "b": "245000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "190000000",
+      "b": "405000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "124170000000",
+      "b": "251139000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "52000000",
+      "b": "105000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "104868000000",
+      "b": "209829000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "19044000000",
+      "b": "40710000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "206000000",
+      "b": "495000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "4887000000",
+      "b": "9155000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "861000000",
+      "b": "1860000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "46213000000",
+      "b": "95505000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "45315000000",
+      "b": "93700000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "30000000",
+      "b": "57000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "37279000000",
+      "b": "78006000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6324000000",
+      "b": "11983000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "205000000",
+      "b": "293000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1475000000",
+      "b": "3358000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "898000000",
+      "b": "1805000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "91844000000",
+      "b": "271438000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "137551000000",
+      "b": "412650000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "6495000000",
+      "b": "18790000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "475000000",
+      "b": "1125000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "213000000",
+      "b": "458000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "262000000",
+      "b": "667000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "124290000000",
+      "b": "375429000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "50000000",
+      "b": "155000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "107255000000",
+      "b": "317084000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "16396000000",
+      "b": "57106000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "589000000",
+      "b": "1084000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "5652000000",
+      "b": "14807000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "639000000",
+      "b": "2499000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "45707000000",
+      "b": "141212000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "45090000000",
+      "b": "138790000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "36000000",
+      "b": "93000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "36095000000",
+      "b": "114101000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6693000000",
+      "b": "18676000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "599000000",
+      "b": "892000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1666000000",
+      "b": "5024000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "617000000",
+      "b": "2422000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "88265000000",
+      "b": "359703000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "134787000000",
+      "b": "547437000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "5426000000",
+      "b": "24216000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "273000000",
+      "b": "1398000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "62000000",
+      "b": "520000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "211000000",
+      "b": "878000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "122593000000",
+      "b": "498022000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "51000000",
+      "b": "206000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "107157000000",
+      "b": "424241000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "13497000000",
+      "b": "70603000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1888000000",
+      "b": "2972000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "5998000000",
+      "b": "20805000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "497000000",
+      "b": "2996000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "46522000000",
+      "b": "187734000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "46027000000",
+      "b": "184817000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "27000000",
+      "b": "120000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "36880000000",
+      "b": "150981000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6946000000",
+      "b": "25622000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "435000000",
+      "b": "1327000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1737000000",
+      "b": "6761000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "495000000",
+      "b": "2917000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "93394000000",
+      "b": "93394000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "135815000000",
+      "b": "135815000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4682000000",
+      "b": "4682000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "211000000",
+      "b": "211000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "61000000",
+      "b": "61000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "150000000",
+      "b": "150000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "123988000000",
+      "b": "123988000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "37000000",
+      "b": "37000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "110210000000",
+      "b": "110210000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "12416000000",
+      "b": "12416000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1325000000",
+      "b": "1325000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "6373000000",
+      "b": "6373000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "561000000",
+      "b": "561000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "42421000000",
+      "b": "42421000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "41867000000",
+      "b": "41867000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "30000000",
+      "b": "30000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "32568000000",
+      "b": "32568000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7240000000",
+      "b": "7240000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "60000000",
+      "b": "60000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1967000000",
+      "b": "1967000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "554000000",
+      "b": "554000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "97078000000",
+      "b": "190472000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "136811000000",
+      "b": "272626000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4975000000",
+      "b": "9657000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "214000000",
+      "b": "425000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "62000000",
+      "b": "123000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "152000000",
+      "b": "302000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "124197000000",
+      "b": "248185000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "38000000",
+      "b": "75000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "111010000000",
+      "b": "221220000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "12168000000",
+      "b": "24584000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "981000000",
+      "b": "2306000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "6971000000",
+      "b": "13344000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "454000000",
+      "b": "1015000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "39733000000",
+      "b": "82154000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "39274000000",
+      "b": "81141000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "40000000",
+      "b": "70000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "30619000000",
+      "b": "63187000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6859000000",
+      "b": "14099000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "49000000",
+      "b": "109000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1705000000",
+      "b": "3672000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "459000000",
+      "b": "1013000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "96940000000",
+      "b": "287412000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "136896000000",
+      "b": "409522000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4783000000",
+      "b": "14440000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "152000000",
+      "b": "577000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "123000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "152000000",
+      "b": "454000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "123899000000",
+      "b": "372084000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "39000000",
+      "b": "114000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "110322000000",
+      "b": "331542000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "12573000000",
+      "b": "37157000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "965000000",
+      "b": "3271000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "7594000000",
+      "b": "20938000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "468000000",
+      "b": "1483000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "39956000000",
+      "b": "122110000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "39525000000",
+      "b": "120666000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "42000000",
+      "b": "112000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "30179000000",
+      "b": "93366000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7357000000",
+      "b": "21456000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "52000000",
+      "b": "161000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "1893000000",
+      "b": "5565000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "431000000",
+      "b": "1444000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "98632000000",
+      "b": "386044000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "136720000000",
+      "b": "546242000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "5001000000",
+      "b": "19441000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "153000000",
+      "b": "730000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "123000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "153000000",
+      "b": "607000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "122535000000",
+      "b": "494619000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "39000000",
+      "b": "153000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "109521000000",
+      "b": "441063000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "12176000000",
+      "b": "49333000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "799000000",
+      "b": "4070000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "8196000000",
+      "b": "29134000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "835000000",
+      "b": "2318000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "38088000000",
+      "b": "160198000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "37362000000",
+      "b": "158028000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "59000000",
+      "b": "171000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "7000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "27691000000",
+      "b": "121057000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7425000000",
+      "b": "28881000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "121000000",
+      "b": "282000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "2065000000",
+      "b": "7630000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "726000000",
+      "b": "2170000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "96367000000",
+      "b": "96367000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "130406000000",
+      "b": "130406000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3842000000",
+      "b": "3842000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "150000000",
+      "b": "150000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "150000000",
+      "b": "150000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "117462000000",
+      "b": "117462000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "29000000",
+      "b": "29000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "107062000000",
+      "b": "107062000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "8951000000",
+      "b": "8951000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1420000000",
+      "b": "1420000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "8239000000",
+      "b": "8239000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "713000000",
+      "b": "713000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "34039000000",
+      "b": "34039000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "33393000000",
+      "b": "33393000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "42000000",
+      "b": "42000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "23381000000",
+      "b": "23381000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7493000000",
+      "b": "7493000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "118000000",
+      "b": "118000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "2358000000",
+      "b": "2358000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "646000000",
+      "b": "646000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "96692000000",
+      "b": "193059000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "131344000000",
+      "b": "261750000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4082000000",
+      "b": "7924000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "150000000",
+      "b": "300000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "150000000",
+      "b": "300000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "117880000000",
+      "b": "235342000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "33000000",
+      "b": "62000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "108763000000",
+      "b": "215825000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6759000000",
+      "b": "15710000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2325000000",
+      "b": "3745000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "8582000000",
+      "b": "16821000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "650000000",
+      "b": "1363000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "34652000000",
+      "b": "68691000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "34089000000",
+      "b": "67482000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "32000000",
+      "b": "74000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "23868000000",
+      "b": "47249000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "7817000000",
+      "b": "15310000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "127000000",
+      "b": "245000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "2244000000",
+      "b": "4602000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "563000000",
+      "b": "1209000000"
+    }
+  ]
+}

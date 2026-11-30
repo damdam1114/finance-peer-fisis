@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE012",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3606231000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4818513000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6313062000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9099920000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "4214587000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "861755000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1679201000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2890248000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4382997000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7123789000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "3813726000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "861755000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3698553000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "5105511000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6740257000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9560752000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "4188681000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "827409000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1544116000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "3211217000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4828121000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7261191000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "3787700000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "827409000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3967019000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "5153207000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6857398000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9634676000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "4593643000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "864736000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1587806000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2772394000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4462196000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7070131000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "4228824000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "864736000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3217536000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4474498000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6105906000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9645066000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "3350269000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "913853000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1523005000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2772559000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4402268000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7890017000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "3275593000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "913853000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3600340000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4785684000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6156770000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9749802000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2927293000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1116997000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1632179000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2816324000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4186010000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7773575000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2887801000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1116997000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3000162000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "3915889000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "5274135000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9286635000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2655385000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1377633000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1307134000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2222661000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3572527000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7580238000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2525678000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1377633000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3394308000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4343213000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "5876353000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "10145212000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2394115000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1245003000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1017428000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "1886064000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3382560000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7639855000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2257067000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1245003000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3025609000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4673331000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6542223000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "10595072000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "1902184000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1091731000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1069377000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2571729000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4439550000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "8480640000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "1444709000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1091731000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3110255000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4180515000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6075082000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9674653000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2916932000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1069641000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1150484000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2166237000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3990361000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7579038000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2204994000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1069641000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "2822917000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "4268542000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "6022730000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9243494000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2881868000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "1048993000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1124576000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2402057000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "4155595000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7374173000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2199634000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "1048993000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "3113271000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "3811103000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "7197485000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "9074446000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2558370000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "962744000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1279201000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "1965539000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "5303916000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7177987000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "1806088000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "962744000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "2344210000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "3719772000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "5438457000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "8423632000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2903454000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "826924000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "802299000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2122278000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3770856000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "6754733000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2212223000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "826924000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "2634207000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "3650903000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "5146638000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "8623934000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "2784312000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "892098000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1050402000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "2036532000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3529617000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7003017000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2308976000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "892098000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "자산",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "자산_3개월 이하",
+      "a": "2431666000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "자산_6개월 이하",
+      "a": "3352496000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "자산_1년 이하",
+      "a": "5318859000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "자산_3년 이하",
+      "a": "8582468000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "자산_3년 초과",
+      "a": "3091681000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "자산_고정이하분류자산",
+      "a": "901875000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "대출금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A21",
+      "account_nm": "대출금_3개월 이하",
+      "a": "1008515000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A22",
+      "account_nm": "대출금_6개월 이하",
+      "a": "1928745000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A23",
+      "account_nm": "대출금_1년 이하",
+      "a": "3893230000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A24",
+      "account_nm": "대출금_3년 이하",
+      "a": "7151439000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A25",
+      "account_nm": "대출금_3년 초과",
+      "a": "2540600000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A26",
+      "account_nm": "대출금_고정이하분류자산",
+      "a": "901875000000"
+    }
+  ]
+}

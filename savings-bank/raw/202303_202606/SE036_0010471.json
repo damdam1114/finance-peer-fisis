@@ -1,0 +1,912 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE036",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2588392000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "238653000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "208151000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "674539000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "112988000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "266408000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "296020000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "791633000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2383923000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "211444000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "199628000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "610535000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "100623000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "240726000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "302302000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "718665000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "2185282000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "177383000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "193203000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "552202000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "92050000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "216018000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "307626000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "646800000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1886064000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "148322000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "177128000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "459109000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "77506000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "182915000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "294404000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "546680000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1636715000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "124199000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "161753000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "407848000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "70145000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "164566000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "270176000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "438028000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1480346000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "124318000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "146473000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "365802000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "61079000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "136657000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "225638000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "420379000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1206558000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "114239000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "126091000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "265208000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "47651000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "95530000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "176132000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "381707000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "1080212000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "98155000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "99033000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "228811000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "43201000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "85032000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "172959000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "353021000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "972642000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "101074000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "73417000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "197841000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "40485000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "68227000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "162495000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "329103000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "892224000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "77580000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "69928000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "168150000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "39712000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "57874000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "136935000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "342045000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "860899000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "85896000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "76800000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "143046000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "44240000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "49492000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "109734000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "351691000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "809970000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "97884000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "60042000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "127288000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "44553000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "48098000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "82712000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "349393000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "857128000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "121224000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "56235000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "122382000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "44993000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "51939000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "86861000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "373494000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "기업대출금 계",
+      "a": "893672000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "제조업",
+      "a": "121391000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "건설업",
+      "a": "65860000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "도매 및 소매업",
+      "a": "119655000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "운수 및 창고업",
+      "a": "40298000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "숙박 및 음식점업",
+      "a": "49565000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "부동산업",
+      "a": "97778000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "399125000000"
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE020",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "6398785000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "6057372000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3637161000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "341413000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "4817761000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "582724000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11799270000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "6165712000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5859588000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3465979000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "306124000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5118976000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "591612000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11876300000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "6024933000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5714125000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3384198000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "310808000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5549817000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "588941000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "12163691000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5891366000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5607313000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3167688000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "284053000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5563445000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "624652000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "12079463000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5682498000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5448450000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3013303000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "234048000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5510423000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "585452000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11778373000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5378623000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5127750000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2801323000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "250873000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5484740000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "620186000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11483549000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5194179000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4901114000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2761498000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "293065000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5336435000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "611311000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11141925000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5020781000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4715352000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2674915000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "305429000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5343951000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "652348000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11017080000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4910914000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4635290000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2677307000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "275624000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5306993000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "635766000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10853673000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4694054000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4361274000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2659268000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "332780000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5300905000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "627841000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10622800000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4277108000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3925783000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2490499000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "351325000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "5019990000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "649721000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "9946819000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4384018000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3915739000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2331811000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "468279000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "4930182000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "479680000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "9793880000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4701020000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4092558000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2363609000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "608462000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "4875651000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "627420000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10204091000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4954566000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4269674000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2513917000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "684892000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "4857345000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "782003000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10593914000000"
+    }
+  ]
+}

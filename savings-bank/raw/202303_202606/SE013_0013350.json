@@ -1,0 +1,1584 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE013",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2599725000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3112129000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "5004991000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "6073063000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "708971000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2276185000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2781177000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4674039000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5742111000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "2600000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1893234000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3160813000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4672716000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5978801000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "723774000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1600489000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2860656000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4372559000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5678644000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "2142000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2572117000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3179907000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4385897000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5694008000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "731983000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2262067000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2862445000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4068435000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5376546000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "2297000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1899020000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2783577000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3902496000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5162214000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "733054000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1579277000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2456422000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3575341000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4835059000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "2485000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2205666000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2549781000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4101536000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5430723000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "728096000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1878690000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2215393000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3767148000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5096334000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "2954000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "1759182000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2536929000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3715896000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "4922104000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "733288000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1457257000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2227592000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3406559000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4612767000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "3611000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2208609000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2973959000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3984648000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5233864000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "736179000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1886143000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2644081000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3654770000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4903986000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "4431000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2195833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2610527000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4186060000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5069803000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "753117000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1923465000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2338159000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3913692000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4797435000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "5113000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2016661000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2601495000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4221364000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5093449000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "744062000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1695498000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2280332000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3900201000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4772286000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "5558000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2163324000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3135857000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4355792000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5216432000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "776889000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1859209000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2831742000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4051677000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4912317000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "6757000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2763878000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "3399910000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4456805000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5350311000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "790214000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2425957000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "3061989000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4118884000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5012390000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "9187000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2410431000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2987697000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4291137000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5340960000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "749061000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2133868000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2711134000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "4014574000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "5064397000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "11652000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2292654000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2778150000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "4077935000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "5103169000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "796651000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "2023192000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2508688000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3808473000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4833707000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "13311000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "부채 및 자본",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "부채 및 자본_3개월 이하",
+      "a": "2139675000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "부채 및 자본_6개월 이하",
+      "a": "2892857000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "부채 및 자본_1년 이하",
+      "a": "3994579000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "부채 및 자본_3년 이하",
+      "a": "4958697000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "부채 및 자본_3년 초과",
+      "a": "834059000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "부채 및 자본_고정이하분류자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A2",
+      "account_nm": "예수금",
+      "a": ""
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A21",
+      "account_nm": "예수금_3개월 이하",
+      "a": "1838865000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A22",
+      "account_nm": "예수금_6개월 이하",
+      "a": "2592047000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A23",
+      "account_nm": "예수금_1년 이하",
+      "a": "3693769000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A24",
+      "account_nm": "예수금_3년 이하",
+      "a": "4657887000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A25",
+      "account_nm": "예수금_3년 초과",
+      "a": "14736000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A26",
+      "account_nm": "예수금_고정이하분류자산",
+      "a": "0"
+    }
+  ]
+}

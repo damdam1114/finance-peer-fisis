@@ -1,0 +1,1920 @@
+{
+  "query": {
+    "financeCd": "0013127",
+    "listNo": "SE027",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2489413000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2575799000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1243000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2095828000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "478509000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "219000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-17006000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "103392000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2490556000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2576263000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1024000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2125874000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "446996000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "2369000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-24599000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "110306000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2376677000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2477743000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1697000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2036087000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "437597000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "2362000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-29700000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "130766000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2263977000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2406572000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1101000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1973424000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "431688000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "359000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-37527000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "180122000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2246031000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2359344000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "414000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1955041000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "399515000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "4374000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-50042000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "163355000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2139984000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2254036000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "548000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1891868000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "353348000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "2000000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "6272000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-48479000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "162531000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2096793000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2208095000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1067000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1869388000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "310359000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "18000000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "9281000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-43699000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "155001000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2051739000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2159791000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "420000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1870833000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "271244000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "4000000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "13294000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-39789000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "147841000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1985730000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2094930000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "491000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1834126000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "240010000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "4000000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "16303000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-33423000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "142623000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1925554000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2050081000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "433000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1817102000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "211409000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "2000000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "19137000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-28654000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "153181000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1863554000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1985450000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "744000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1785074000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "174720000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "24912000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-23663000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "145559000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1852757000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1973459000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "401000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1806519000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "144073000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "22466000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21749000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "142451000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1803707000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1943940000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "456000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1772576000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "148847000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "22061000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-19152000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "159385000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1777537000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1909880000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "446000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1753981000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "137788000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "17665000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-16019000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "148362000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013127",
+      "finance_nm": "케이비저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}

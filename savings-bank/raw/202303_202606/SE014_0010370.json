@@ -1,0 +1,5057 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE014",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "당분기",
+    "b": "누계"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "225519000000",
+      "b": "225519000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "378946000000",
+      "b": "378946000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "21062000000",
+      "b": "21062000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "654000000",
+      "b": "654000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "26000000",
+      "b": "26000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "628000000",
+      "b": "628000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "356979000000",
+      "b": "356979000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "127000000",
+      "b": "127000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "340643000000",
+      "b": "340643000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6084000000",
+      "b": "6084000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "10125000000",
+      "b": "10125000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "251000000",
+      "b": "251000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "153427000000",
+      "b": "153427000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "153379000000",
+      "b": "153379000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "12496000000",
+      "b": "12496000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1921000000",
+      "b": "1921000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "138555000000",
+      "b": "138555000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "405000000",
+      "b": "405000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "48000000",
+      "b": "48000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "223562000000",
+      "b": "449081000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "374412000000",
+      "b": "753358000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "14585000000",
+      "b": "35647000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "698000000",
+      "b": "1352000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "72000000",
+      "b": "98000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "626000000",
+      "b": "1254000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "358867000000",
+      "b": "715846000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "86000000",
+      "b": "213000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "342546000000",
+      "b": "683189000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6047000000",
+      "b": "12131000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "10188000000",
+      "b": "20313000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "262000000",
+      "b": "513000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "150850000000",
+      "b": "304277000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "150803000000",
+      "b": "304182000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "10708000000",
+      "b": "23204000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2796000000",
+      "b": "4717000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "136651000000",
+      "b": "275206000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "648000000",
+      "b": "1053000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "47000000",
+      "b": "95000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "208665000000",
+      "b": "657746000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "366349000000",
+      "b": "1119707000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "16126000000",
+      "b": "51773000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "563000000",
+      "b": "1915000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "87000000",
+      "b": "185000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "476000000",
+      "b": "1730000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "349392000000",
+      "b": "1065238000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "8000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "87000000",
+      "b": "300000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "333810000000",
+      "b": "1016999000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "5481000000",
+      "b": "17612000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "10006000000",
+      "b": "30319000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "268000000",
+      "b": "781000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "157684000000",
+      "b": "461961000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "157636000000",
+      "b": "461818000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "22148000000",
+      "b": "45352000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "3245000000",
+      "b": "7962000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "131376000000",
+      "b": "406582000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "867000000",
+      "b": "1920000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "48000000",
+      "b": "143000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "208172000000",
+      "b": "865918000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "360034000000",
+      "b": "1479741000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "24806000000",
+      "b": "76579000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "750000000",
+      "b": "2665000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "75000000",
+      "b": "260000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "675000000",
+      "b": "2405000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "334200000000",
+      "b": "1399438000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "100000000",
+      "b": "400000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "319523000000",
+      "b": "1336522000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "5547000000",
+      "b": "23159000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "9030000000",
+      "b": "39349000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "278000000",
+      "b": "1059000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "151862000000",
+      "b": "613823000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "151838000000",
+      "b": "613656000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "28841000000",
+      "b": "74193000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2901000000",
+      "b": "10863000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "119160000000",
+      "b": "525742000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "936000000",
+      "b": "2856000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "24000000",
+      "b": "167000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "212728000000",
+      "b": "212728000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "334727000000",
+      "b": "334727000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "11289000000",
+      "b": "11289000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "6817000000",
+      "b": "6817000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "62000000",
+      "b": "62000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "6755000000",
+      "b": "6755000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "316331000000",
+      "b": "316331000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "115000000",
+      "b": "115000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "302897000000",
+      "b": "302897000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "5083000000",
+      "b": "5083000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "8236000000",
+      "b": "8236000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "290000000",
+      "b": "290000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "121999000000",
+      "b": "121999000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "121952000000",
+      "b": "121952000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "27386000000",
+      "b": "27386000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1483000000",
+      "b": "1483000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "92509000000",
+      "b": "92509000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "574000000",
+      "b": "574000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "47000000",
+      "b": "47000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "206714000000",
+      "b": "419442000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "321171000000",
+      "b": "655898000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "13718000000",
+      "b": "25007000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "6560000000",
+      "b": "13377000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "53000000",
+      "b": "115000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "6507000000",
+      "b": "13262000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "300603000000",
+      "b": "616934000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "70000000",
+      "b": "185000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "288425000000",
+      "b": "591322000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4121000000",
+      "b": "9204000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "7987000000",
+      "b": "16223000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "290000000",
+      "b": "580000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "114457000000",
+      "b": "236456000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "114413000000",
+      "b": "236365000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "21816000000",
+      "b": "49202000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1567000000",
+      "b": "3050000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "90520000000",
+      "b": "183029000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "510000000",
+      "b": "1084000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "44000000",
+      "b": "91000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "197440000000",
+      "b": "616882000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "311088000000",
+      "b": "966986000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "12552000000",
+      "b": "37559000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "3584000000",
+      "b": "16961000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "12000000",
+      "b": "127000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "3572000000",
+      "b": "16834000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "294678000000",
+      "b": "911612000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "58000000",
+      "b": "243000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "283080000000",
+      "b": "874402000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4024000000",
+      "b": "13228000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "7516000000",
+      "b": "23739000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "274000000",
+      "b": "854000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "113648000000",
+      "b": "350104000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "113605000000",
+      "b": "349970000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "22273000000",
+      "b": "71475000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1732000000",
+      "b": "4782000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "89060000000",
+      "b": "272089000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "540000000",
+      "b": "1624000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "43000000",
+      "b": "134000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "199503000000",
+      "b": "816385000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "315144000000",
+      "b": "1282130000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "21075000000",
+      "b": "58634000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "965000000",
+      "b": "17926000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "127000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "965000000",
+      "b": "17799000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "292853000000",
+      "b": "1204465000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "61000000",
+      "b": "304000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "280851000000",
+      "b": "1155253000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "3051000000",
+      "b": "16279000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "8890000000",
+      "b": "32629000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "251000000",
+      "b": "1105000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "115641000000",
+      "b": "465745000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "115597000000",
+      "b": "465567000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "20991000000",
+      "b": "92466000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1468000000",
+      "b": "6250000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "92603000000",
+      "b": "364692000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "535000000",
+      "b": "2159000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "44000000",
+      "b": "178000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "199576000000",
+      "b": "199576000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "298575000000",
+      "b": "298575000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "12962000000",
+      "b": "12962000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1479000000",
+      "b": "1479000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1479000000",
+      "b": "1479000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "283889000000",
+      "b": "283889000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "54000000",
+      "b": "54000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "272845000000",
+      "b": "272845000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2589000000",
+      "b": "2589000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "8401000000",
+      "b": "8401000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "245000000",
+      "b": "245000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "98999000000",
+      "b": "98999000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "98954000000",
+      "b": "98954000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "14883000000",
+      "b": "14883000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "706000000",
+      "b": "706000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "82981000000",
+      "b": "82981000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "384000000",
+      "b": "384000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "45000000",
+      "b": "45000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "207362000000",
+      "b": "406938000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "300615000000",
+      "b": "599190000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "12679000000",
+      "b": "25641000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "783000000",
+      "b": "2262000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "783000000",
+      "b": "2262000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "286928000000",
+      "b": "570817000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "40000000",
+      "b": "94000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "276988000000",
+      "b": "549833000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2098000000",
+      "b": "4687000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "7802000000",
+      "b": "16203000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "225000000",
+      "b": "470000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "93253000000",
+      "b": "192252000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "93212000000",
+      "b": "192166000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "12686000000",
+      "b": "27569000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "694000000",
+      "b": "1400000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "79451000000",
+      "b": "162432000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "381000000",
+      "b": "765000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "41000000",
+      "b": "86000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "203101000000",
+      "b": "610039000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "300065000000",
+      "b": "899255000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "16419000000",
+      "b": "42060000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "856000000",
+      "b": "3118000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "856000000",
+      "b": "3118000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "282544000000",
+      "b": "853361000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "44000000",
+      "b": "138000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "274035000000",
+      "b": "823868000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1669000000",
+      "b": "6356000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "6796000000",
+      "b": "22999000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "246000000",
+      "b": "716000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "96964000000",
+      "b": "289216000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "96927000000",
+      "b": "289093000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "11215000000",
+      "b": "38784000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "780000000",
+      "b": "2180000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "84517000000",
+      "b": "246949000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "415000000",
+      "b": "1180000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "37000000",
+      "b": "123000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "203892000000",
+      "b": "813931000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "292524000000",
+      "b": "1191779000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "18496000000",
+      "b": "60556000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "966000000",
+      "b": "4084000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "966000000",
+      "b": "4084000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "272823000000",
+      "b": "1126184000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "36000000",
+      "b": "174000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "264589000000",
+      "b": "1088457000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2010000000",
+      "b": "8366000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "6188000000",
+      "b": "29187000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "239000000",
+      "b": "955000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "88632000000",
+      "b": "377848000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "88606000000",
+      "b": "377699000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "11167000000",
+      "b": "49951000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "701000000",
+      "b": "2881000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "76287000000",
+      "b": "323236000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "450000000",
+      "b": "1630000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "26000000",
+      "b": "149000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "198048000000",
+      "b": "198048000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "267438000000",
+      "b": "267438000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "7486000000",
+      "b": "7486000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1081000000",
+      "b": "1081000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1081000000",
+      "b": "1081000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "258653000000",
+      "b": "258653000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "29000000",
+      "b": "29000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "250477000000",
+      "b": "250477000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2045000000",
+      "b": "2045000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "6102000000",
+      "b": "6102000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "218000000",
+      "b": "218000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "69390000000",
+      "b": "69390000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "69346000000",
+      "b": "69346000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "10402000000",
+      "b": "10402000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "521000000",
+      "b": "521000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "58217000000",
+      "b": "58217000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "206000000",
+      "b": "206000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "44000000",
+      "b": "44000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "199539000000",
+      "b": "397587000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "269690000000",
+      "b": "537128000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "6713000000",
+      "b": "14199000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1697000000",
+      "b": "2778000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1697000000",
+      "b": "2778000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "261061000000",
+      "b": "519714000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "25000000",
+      "b": "54000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "252345000000",
+      "b": "502822000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1824000000",
+      "b": "3869000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "6867000000",
+      "b": "12969000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "219000000",
+      "b": "437000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "70151000000",
+      "b": "139541000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "69931000000",
+      "b": "139277000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "10000000000",
+      "b": "20402000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "517000000",
+      "b": "1038000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "59238000000",
+      "b": "117455000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "176000000",
+      "b": "382000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "176000000",
+      "b": "176000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "44000000",
+      "b": "88000000"
+    }
+  ]
+}

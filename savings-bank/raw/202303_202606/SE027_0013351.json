@@ -1,0 +1,1920 @@
+{
+  "query": {
+    "financeCd": "0013351",
+    "listNo": "SE027",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10813063000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11799270000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2953000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9782843000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1978421000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "35053000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-31747000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "1015499000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "2455000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10945447000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11876300000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2399000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9942780000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1898073000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "33048000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-25981000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "956990000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-156000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "11215529000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "12163691000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "5474000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10271484000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1836788000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "49945000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21532000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "971351000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-1657000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "11167226000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "12079463000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3069000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10131611000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1895213000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "49570000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-18769000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "935011000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-4005000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10822576000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11778373000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2916000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9915393000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1785909000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "74155000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-16346000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "975613000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-3470000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10514419000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11483549000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2358000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9712573000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1693254000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "75364000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14309000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "986313000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-2874000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10262653000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11141925000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3537000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9539992000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1463969000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "134427000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-11627000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "893082000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-2183000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10197963000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11017080000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2503000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9573301000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1292387000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "148889000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-9465000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "830669000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-2087000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10044826000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10853673000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2107000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9566989000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1117405000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "167172000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-8818000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "820021000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-2356000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "9820181000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10622800000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2557000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9583088000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "885242000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "151913000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-8350000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "812685000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-1716000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "9175371000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "9946819000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3824000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9101287000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "707964000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "133744000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-9499000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "782195000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-1248000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "9106791000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "9793880000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2556000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "8976565000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "650120000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "164639000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-10867000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "698800000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-844000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "9476741000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10204091000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3020000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9235396000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "715909000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "249766000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-12797000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "740680000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-533000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "9847918000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10593914000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3157000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "9521787000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "712379000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "356591000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14282000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "760590000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013351",
+      "finance_nm": "오케이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-312000000"
+    }
+  ]
+}

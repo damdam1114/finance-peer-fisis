@@ -1,0 +1,1920 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE027",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "13264665000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "13838026000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "8795000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "12655095000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "337010000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "836756000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21688000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "594553000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "496000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "12830546000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "13441800000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "4444000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "12376400000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "293633000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "766953000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-31618000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "642441000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "431000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "12305842000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "12900633000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "6900000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "11918170000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "256890000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "718303000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-35281000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "629730000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "342000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "11668149000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "12230668000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "10404000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "11319543000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "252516000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "647835000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-38603000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "600824000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "298000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "11183931000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11784939000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "9390000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10935548000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "223339000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "616292000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-41878000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "642653000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "233000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10668730000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11238440000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3915000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10463607000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "184905000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "585643000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-44694000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "614267000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "137000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10642153000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11166293000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "4976000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10365459000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "179854000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "615634000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-51037000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "575089000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "88000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10756497000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11267951000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "4246000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10421099000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "134460000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "707776000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-56699000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "568106000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "47000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10826995000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11325904000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "4128000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10487927000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "131842000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "701637000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-62058000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "560930000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "37000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10738616000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "11217771000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2863000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10550211000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "110634000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "553693000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-68362000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "547685000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-168000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10447446000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10923759000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3483000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10303106000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "105072000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "511728000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-68641000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "545098000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-144000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10320319000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10792891000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2176000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10186365000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "107706000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "496274000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-69991000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "542699000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-136000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10145572000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10634453000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2006000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10002964000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "105093000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "524020000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-69283000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "558284000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-120000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "10371056000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "10871289000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "370000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1933000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "10225721000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "97615000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "545650000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-71457000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "572294000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "-604000000"
+    }
+  ]
+}

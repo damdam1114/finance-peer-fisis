@@ -1,0 +1,5057 @@
+{
+  "query": {
+    "financeCd": "0010537",
+    "listNo": "SE014",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "당분기",
+    "b": "누계"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "54546000000",
+      "b": "54546000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "148524000000",
+      "b": "148524000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "13415000000",
+      "b": "13415000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "818000000",
+      "b": "818000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "65000000",
+      "b": "65000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "753000000",
+      "b": "753000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "134118000000",
+      "b": "134118000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "26000000",
+      "b": "26000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "108037000000",
+      "b": "108037000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "25404000000",
+      "b": "25404000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "41000000",
+      "b": "41000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "610000000",
+      "b": "610000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "173000000",
+      "b": "173000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "93978000000",
+      "b": "93978000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "93891000000",
+      "b": "93891000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "10000000",
+      "b": "10000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "93341000000",
+      "b": "93341000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "12000000",
+      "b": "12000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "117000000",
+      "b": "117000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "406000000",
+      "b": "406000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "5000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "87000000",
+      "b": "87000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "66117000000",
+      "b": "120663000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "155221000000",
+      "b": "303745000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "15888000000",
+      "b": "29303000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "2762000000",
+      "b": "3580000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "1673000000",
+      "b": "1738000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1089000000",
+      "b": "1842000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "136400000000",
+      "b": "270518000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "33000000",
+      "b": "59000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "107499000000",
+      "b": "215536000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "26784000000",
+      "b": "52188000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "35000000",
+      "b": "76000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2049000000",
+      "b": "2659000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "171000000",
+      "b": "344000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "89104000000",
+      "b": "183082000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "89029000000",
+      "b": "182920000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "14000000",
+      "b": "24000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "88202000000",
+      "b": "181543000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "46000000",
+      "b": "58000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "97000000",
+      "b": "214000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "666000000",
+      "b": "1072000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "4000000",
+      "b": "9000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "75000000",
+      "b": "162000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "60433000000",
+      "b": "181096000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "156622000000",
+      "b": "460367000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "13775000000",
+      "b": "43078000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "2768000000",
+      "b": "6348000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "1432000000",
+      "b": "3170000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1336000000",
+      "b": "3178000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "139905000000",
+      "b": "410423000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "47000000",
+      "b": "106000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "108289000000",
+      "b": "323825000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "27881000000",
+      "b": "80069000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "27000000",
+      "b": "103000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3661000000",
+      "b": "6320000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "174000000",
+      "b": "518000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "96189000000",
+      "b": "279271000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "96132000000",
+      "b": "279052000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "14000000",
+      "b": "38000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "95110000000",
+      "b": "276653000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "74000000",
+      "b": "132000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "66000000",
+      "b": "280000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "863000000",
+      "b": "1935000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "4000000",
+      "b": "13000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "57000000",
+      "b": "219000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "68604000000",
+      "b": "249700000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "157179000000",
+      "b": "617546000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "10337000000",
+      "b": "53415000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "4347000000",
+      "b": "10695000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "2726000000",
+      "b": "5896000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1621000000",
+      "b": "4799000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "142309000000",
+      "b": "552732000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "28000000",
+      "b": "134000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "109983000000",
+      "b": "433808000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "27754000000",
+      "b": "107823000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "20000000",
+      "b": "123000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "4524000000",
+      "b": "10844000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "186000000",
+      "b": "704000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "88575000000",
+      "b": "367846000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "88428000000",
+      "b": "367480000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "18000000",
+      "b": "56000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "87262000000",
+      "b": "363915000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "94000000",
+      "b": "226000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "74000000",
+      "b": "354000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "976000000",
+      "b": "2911000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "4000000",
+      "b": "17000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "147000000",
+      "b": "366000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "76863000000",
+      "b": "76863000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "151917000000",
+      "b": "151917000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "6215000000",
+      "b": "6215000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "5895000000",
+      "b": "5895000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "4223000000",
+      "b": "4223000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1672000000",
+      "b": "1672000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "139616000000",
+      "b": "139616000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "14000000",
+      "b": "14000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "109795000000",
+      "b": "109795000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "25384000000",
+      "b": "25384000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "4422000000",
+      "b": "4422000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "191000000",
+      "b": "191000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "75054000000",
+      "b": "75054000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "74972000000",
+      "b": "74972000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "9000000",
+      "b": "9000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "74150000000",
+      "b": "74150000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "105000000",
+      "b": "105000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "32000000",
+      "b": "32000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "683000000",
+      "b": "683000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "-7000000",
+      "b": "-7000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "82000000",
+      "b": "82000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "79570000000",
+      "b": "156433000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "154761000000",
+      "b": "306678000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "9409000000",
+      "b": "15624000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1989000000",
+      "b": "7884000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "4223000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1989000000",
+      "b": "3661000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "143165000000",
+      "b": "282781000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "17000000",
+      "b": "31000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "114395000000",
+      "b": "224190000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "24952000000",
+      "b": "50336000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "1000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3800000000",
+      "b": "8222000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "198000000",
+      "b": "389000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "75191000000",
+      "b": "150245000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "75099000000",
+      "b": "150071000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "7000000",
+      "b": "16000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "74227000000",
+      "b": "148377000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "115000000",
+      "b": "220000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "12000000",
+      "b": "44000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "736000000",
+      "b": "1419000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "1000000",
+      "b": "-6000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "92000000",
+      "b": "174000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "84233000000",
+      "b": "240666000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "157319000000",
+      "b": "463997000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "8209000000",
+      "b": "23833000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "2122000000",
+      "b": "10006000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "4223000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "2122000000",
+      "b": "5783000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "146775000000",
+      "b": "429556000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "22000000",
+      "b": "53000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "118927000000",
+      "b": "343117000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "24419000000",
+      "b": "74755000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3407000000",
+      "b": "11629000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "213000000",
+      "b": "602000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "73086000000",
+      "b": "223331000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "72988000000",
+      "b": "223059000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "8000000",
+      "b": "24000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "71952000000",
+      "b": "220329000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "127000000",
+      "b": "347000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "82000000",
+      "b": "126000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "816000000",
+      "b": "2235000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "-4000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "98000000",
+      "b": "272000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "90484000000",
+      "b": "331150000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "164255000000",
+      "b": "628252000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "7640000000",
+      "b": "31473000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "2036000000",
+      "b": "12042000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "4223000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "2036000000",
+      "b": "7819000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "154402000000",
+      "b": "583958000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "21000000",
+      "b": "74000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "123602000000",
+      "b": "466719000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "27765000000",
+      "b": "102520000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3014000000",
+      "b": "14643000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "177000000",
+      "b": "779000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "73771000000",
+      "b": "297102000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "73659000000",
+      "b": "296718000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "7000000",
+      "b": "31000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "72643000000",
+      "b": "292972000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "136000000",
+      "b": "483000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "77000000",
+      "b": "203000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "795000000",
+      "b": "3030000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "-4000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "112000000",
+      "b": "384000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "88337000000",
+      "b": "88337000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "161355000000",
+      "b": "161355000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "9492000000",
+      "b": "9492000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1230000000",
+      "b": "1230000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1230000000",
+      "b": "1230000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "150463000000",
+      "b": "150463000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "14000000",
+      "b": "14000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "118816000000",
+      "b": "118816000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "28933000000",
+      "b": "28933000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2700000000",
+      "b": "2700000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "170000000",
+      "b": "170000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "73018000000",
+      "b": "73018000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "72945000000",
+      "b": "72945000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "7000000",
+      "b": "7000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "72150000000",
+      "b": "72150000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "124000000",
+      "b": "124000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "35000000",
+      "b": "35000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "627000000",
+      "b": "627000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "73000000",
+      "b": "73000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "86460000000",
+      "b": "174797000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "154267000000",
+      "b": "315622000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "8493000000",
+      "b": "17985000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1088000000",
+      "b": "2318000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1088000000",
+      "b": "2318000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "144556000000",
+      "b": "295019000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "22000000",
+      "b": "36000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "111613000000",
+      "b": "230429000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "30324000000",
+      "b": "59257000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2597000000",
+      "b": "5297000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "130000000",
+      "b": "300000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "67807000000",
+      "b": "140825000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "67748000000",
+      "b": "140693000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "7000000",
+      "b": "14000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "66934000000",
+      "b": "139084000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "118000000",
+      "b": "242000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "7000000",
+      "b": "42000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "680000000",
+      "b": "1307000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "59000000",
+      "b": "132000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "82220000000",
+      "b": "257017000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "150449000000",
+      "b": "466071000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "10163000000",
+      "b": "28148000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "963000000",
+      "b": "3281000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "963000000",
+      "b": "3281000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "139174000000",
+      "b": "434193000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "21000000",
+      "b": "57000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "106938000000",
+      "b": "337367000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "30279000000",
+      "b": "89536000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1936000000",
+      "b": "7233000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "149000000",
+      "b": "449000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "68229000000",
+      "b": "209054000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "68181000000",
+      "b": "208874000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "7000000",
+      "b": "21000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "67274000000",
+      "b": "206358000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "144000000",
+      "b": "386000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "12000000",
+      "b": "54000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "742000000",
+      "b": "2049000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "48000000",
+      "b": "180000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "79159000000",
+      "b": "336176000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "136714000000",
+      "b": "602785000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "7142000000",
+      "b": "35290000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "839000000",
+      "b": "4120000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "839000000",
+      "b": "4120000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "128579000000",
+      "b": "562772000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "24000000",
+      "b": "81000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "98372000000",
+      "b": "435739000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "28260000000",
+      "b": "117796000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1923000000",
+      "b": "9156000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "154000000",
+      "b": "603000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "57555000000",
+      "b": "266609000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "57463000000",
+      "b": "266337000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "11000000",
+      "b": "32000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "56506000000",
+      "b": "262864000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "163000000",
+      "b": "549000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "6000000",
+      "b": "60000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "775000000",
+      "b": "2824000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "92000000",
+      "b": "272000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "80424000000",
+      "b": "80424000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "126926000000",
+      "b": "126926000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4497000000",
+      "b": "4497000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "891000000",
+      "b": "891000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "891000000",
+      "b": "891000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "121402000000",
+      "b": "121402000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "8000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "89211000000",
+      "b": "89211000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "30280000000",
+      "b": "30280000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1903000000",
+      "b": "1903000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "136000000",
+      "b": "136000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "46502000000",
+      "b": "46502000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "44934000000",
+      "b": "44934000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "42000000",
+      "b": "42000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "44442000000",
+      "b": "44442000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "144000000",
+      "b": "144000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "9000000",
+      "b": "9000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "295000000",
+      "b": "295000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "1504000000",
+      "b": "1504000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "64000000",
+      "b": "64000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "80808000000",
+      "b": "161232000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "126642000000",
+      "b": "253568000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "7605000000",
+      "b": "12102000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1002000000",
+      "b": "1893000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "1002000000",
+      "b": "1893000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "117922000000",
+      "b": "239324000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "9000000",
+      "b": "17000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "81194000000",
+      "b": "170405000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "34584000000",
+      "b": "64864000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "1000000",
+      "b": "1000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2134000000",
+      "b": "4037000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "113000000",
+      "b": "249000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "45834000000",
+      "b": "92336000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "43511000000",
+      "b": "88445000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "63000000",
+      "b": "105000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "43000000000",
+      "b": "87442000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "123000000",
+      "b": "267000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "48000000",
+      "b": "57000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "275000000",
+      "b": "570000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "2273000000",
+      "b": "3777000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010537",
+      "finance_nm": "한국투자저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "50000000",
+      "b": "114000000"
+    }
+  ]
+}

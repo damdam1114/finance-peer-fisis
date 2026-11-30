@@ -1,0 +1,800 @@
+{
+  "query": {
+    "financeCd": "0010370",
+    "listNo": "SE020",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "7017537000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "6718084000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3873593000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "299453000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6819171000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "1318000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "13838026000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "6590373000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "6315812000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3730120000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "274561000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6848939000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "2488000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "13441800000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "6232141000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5962226000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3575098000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "269915000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6665641000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "2851000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "12900633000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5508437000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5350094000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3407501000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "158343000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6411339000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "310892000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "12230668000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "5261209000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "5113866000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3271072000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "147343000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6231388000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "292342000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11784939000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4885288000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4747945000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "3054291000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "137343000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6042615000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "310537000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11238440000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4723742000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4579399000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2925962000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "144343000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6138742000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "303809000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11166293000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4640950000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4495742000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2832784000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "145208000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6313935000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "313066000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11267951000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4558616000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4380408000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2714937000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "178208000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6477969000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "289319000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11325904000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4285285000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "4135810000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2532507000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "149475000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6698414000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "234072000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "11217771000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4111048000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3970407000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2303541000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "140641000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6579088000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "233623000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10923759000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4076257000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3937616000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2210120000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "138641000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6501854000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "214780000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10792891000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4071207000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3934566000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2177369000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "136641000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6354669000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "208577000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10634453000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A",
+      "account_nm": "기업자금 대출",
+      "a": "4128326000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A1",
+      "account_nm": "기업자금 대출_중소기업",
+      "a": "3951685000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A11",
+      "account_nm": "기업자금 대출_중소기업_(개인사업자)",
+      "a": "2208482000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "A2",
+      "account_nm": "기업자금 대출_대기업",
+      "a": "176641000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "B",
+      "account_nm": "가계자금 대출",
+      "a": "6547714000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "C",
+      "account_nm": "공공 및 기타자금 대출",
+      "a": "195249000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010370",
+      "finance_nm": "에스비아이저축은행",
+      "account_cd": "D",
+      "account_nm": "합계",
+      "a": "10871289000000"
+    }
+  ]
+}

@@ -1,0 +1,5057 @@
+{
+  "query": {
+    "financeCd": "0013313",
+    "listNo": "SE014",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "당분기",
+    "b": "누계"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39554000000",
+      "b": "39554000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "65184000000",
+      "b": "65184000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1817000000",
+      "b": "1817000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "215000000",
+      "b": "215000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "215000000",
+      "b": "215000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "62998000000",
+      "b": "62998000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "5000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "54096000000",
+      "b": "54096000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "8897000000",
+      "b": "8897000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "154000000",
+      "b": "154000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "25630000000",
+      "b": "25630000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "24854000000",
+      "b": "24854000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "24735000000",
+      "b": "24735000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "9000000",
+      "b": "9000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "91000000",
+      "b": "91000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "17000000",
+      "b": "17000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "664000000",
+      "b": "664000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "112000000",
+      "b": "112000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39153000000",
+      "b": "78707000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "65856000000",
+      "b": "131040000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1534000000",
+      "b": "3351000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "217000000",
+      "b": "432000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "217000000",
+      "b": "432000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "63962000000",
+      "b": "126960000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "6000000",
+      "b": "11000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "55773000000",
+      "b": "109869000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "8183000000",
+      "b": "17080000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "143000000",
+      "b": "297000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "26703000000",
+      "b": "52333000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "25935000000",
+      "b": "50789000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "25755000000",
+      "b": "50490000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "10000000",
+      "b": "19000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "157000000",
+      "b": "248000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "12000000",
+      "b": "29000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "674000000",
+      "b": "1338000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "94000000",
+      "b": "206000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "38814000000",
+      "b": "117521000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "67222000000",
+      "b": "198262000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "2302000000",
+      "b": "5653000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "219000000",
+      "b": "651000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "219000000",
+      "b": "651000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "64543000000",
+      "b": "191503000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "6000000",
+      "b": "17000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "57005000000",
+      "b": "166874000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "7532000000",
+      "b": "24612000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "158000000",
+      "b": "455000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "28408000000",
+      "b": "80741000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "27647000000",
+      "b": "78436000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "27105000000",
+      "b": "77595000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "9000000",
+      "b": "28000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "520000000",
+      "b": "768000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "11000000",
+      "b": "40000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "670000000",
+      "b": "2008000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "91000000",
+      "b": "297000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "37019000000",
+      "b": "154540000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "64461000000",
+      "b": "262723000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "2267000000",
+      "b": "7920000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "219000000",
+      "b": "870000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "219000000",
+      "b": "870000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "61763000000",
+      "b": "253266000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "6000000",
+      "b": "23000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "55087000000",
+      "b": "221961000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6580000000",
+      "b": "31192000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "90000000",
+      "b": "90000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "212000000",
+      "b": "667000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "27442000000",
+      "b": "108183000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "26626000000",
+      "b": "105062000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "215000000",
+      "b": "220000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "25536000000",
+      "b": "103131000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "8000000",
+      "b": "36000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "851000000",
+      "b": "1619000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "16000000",
+      "b": "56000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "670000000",
+      "b": "2678000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "146000000",
+      "b": "443000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "37539000000",
+      "b": "37539000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "61488000000",
+      "b": "61488000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1964000000",
+      "b": "1964000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "217000000",
+      "b": "217000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "217000000",
+      "b": "217000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "59059000000",
+      "b": "59059000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "52314000000",
+      "b": "52314000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6384000000",
+      "b": "6384000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "359000000",
+      "b": "359000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "248000000",
+      "b": "248000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "23949000000",
+      "b": "23949000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "23122000000",
+      "b": "23122000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1315000000",
+      "b": "1315000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "21289000000",
+      "b": "21289000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "491000000",
+      "b": "491000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "21000000",
+      "b": "21000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "668000000",
+      "b": "668000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "159000000",
+      "b": "159000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "38100000000",
+      "b": "75639000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "60962000000",
+      "b": "122450000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1967000000",
+      "b": "3931000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "259000000",
+      "b": "476000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "64000000",
+      "b": "64000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "195000000",
+      "b": "412000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "58502000000",
+      "b": "117561000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "1000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "53250000000",
+      "b": "105564000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4881000000",
+      "b": "11265000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "370000000",
+      "b": "729000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "234000000",
+      "b": "482000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "22862000000",
+      "b": "46811000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "22046000000",
+      "b": "45168000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1622000000",
+      "b": "2937000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "19359000000",
+      "b": "40648000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "12000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "1031000000",
+      "b": "1522000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "28000000",
+      "b": "49000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "670000000",
+      "b": "1338000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "146000000",
+      "b": "305000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39381000000",
+      "b": "115020000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "61234000000",
+      "b": "183684000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1896000000",
+      "b": "5827000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "445000000",
+      "b": "921000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "247000000",
+      "b": "311000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "198000000",
+      "b": "610000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "58663000000",
+      "b": "176224000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "3000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "53853000000",
+      "b": "159417000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4343000000",
+      "b": "15608000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "464000000",
+      "b": "1193000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "230000000",
+      "b": "712000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "21853000000",
+      "b": "68664000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "21053000000",
+      "b": "66221000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1561000000",
+      "b": "4498000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "18487000000",
+      "b": "59135000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "18000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "965000000",
+      "b": "2487000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "34000000",
+      "b": "83000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "670000000",
+      "b": "2008000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "130000000",
+      "b": "435000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "38902000000",
+      "b": "153922000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "59665000000",
+      "b": "243349000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1994000000",
+      "b": "7821000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "292000000",
+      "b": "1213000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "263000000",
+      "b": "574000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "29000000",
+      "b": "639000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "57173000000",
+      "b": "233397000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "4000000",
+      "b": "10000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "52907000000",
+      "b": "212324000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "3878000000",
+      "b": "19486000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "384000000",
+      "b": "1577000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "206000000",
+      "b": "918000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "20763000000",
+      "b": "89427000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "19966000000",
+      "b": "86187000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1783000000",
+      "b": "6281000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "17299000000",
+      "b": "76434000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "24000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "844000000",
+      "b": "3331000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "34000000",
+      "b": "117000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "670000000",
+      "b": "2678000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "127000000",
+      "b": "562000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39758000000",
+      "b": "39758000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "58613000000",
+      "b": "58613000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1665000000",
+      "b": "1665000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "301000000",
+      "b": "301000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "257000000",
+      "b": "257000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "44000000",
+      "b": "44000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "56412000000",
+      "b": "56412000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "4000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "51928000000",
+      "b": "51928000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4081000000",
+      "b": "4081000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "399000000",
+      "b": "399000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "235000000",
+      "b": "235000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "18855000000",
+      "b": "18855000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "18057000000",
+      "b": "18057000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1801000000",
+      "b": "1801000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "15789000000",
+      "b": "15789000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "417000000",
+      "b": "417000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "44000000",
+      "b": "44000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "664000000",
+      "b": "664000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "134000000",
+      "b": "134000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39763000000",
+      "b": "79521000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "57931000000",
+      "b": "116544000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1661000000",
+      "b": "3326000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "277000000",
+      "b": "578000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "259000000",
+      "b": "516000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "18000000",
+      "b": "62000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "55828000000",
+      "b": "112240000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "52674000000",
+      "b": "104602000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2575000000",
+      "b": "6656000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "577000000",
+      "b": "976000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "165000000",
+      "b": "400000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "18168000000",
+      "b": "37023000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "17448000000",
+      "b": "35505000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1527000000",
+      "b": "3328000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "15559000000",
+      "b": "31348000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "5000000",
+      "b": "11000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "306000000",
+      "b": "723000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "51000000",
+      "b": "95000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "604000000",
+      "b": "1268000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "116000000",
+      "b": "250000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "40900000000",
+      "b": "120421000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "58873000000",
+      "b": "175417000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1642000000",
+      "b": "4968000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "361000000",
+      "b": "939000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "361000000",
+      "b": "877000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "62000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "56706000000",
+      "b": "168946000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "3000000",
+      "b": "9000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "53051000000",
+      "b": "157653000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2451000000",
+      "b": "9107000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1201000000",
+      "b": "2177000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "164000000",
+      "b": "564000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "17973000000",
+      "b": "54996000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "17388000000",
+      "b": "52893000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1475000000",
+      "b": "4803000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "15329000000",
+      "b": "46677000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "5000000",
+      "b": "16000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "526000000",
+      "b": "1249000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "53000000",
+      "b": "148000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "481000000",
+      "b": "1749000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "104000000",
+      "b": "354000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39088000000",
+      "b": "159509000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "56644000000",
+      "b": "232061000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1586000000",
+      "b": "6554000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "372000000",
+      "b": "1311000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "361000000",
+      "b": "1238000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "11000000",
+      "b": "73000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "54469000000",
+      "b": "223415000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "4000000",
+      "b": "13000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "50537000000",
+      "b": "208190000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2273000000",
+      "b": "11380000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1655000000",
+      "b": "3832000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "217000000",
+      "b": "781000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "17556000000",
+      "b": "72552000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "16932000000",
+      "b": "69825000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1531000000",
+      "b": "6334000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "14664000000",
+      "b": "61341000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "22000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "691000000",
+      "b": "1940000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "40000000",
+      "b": "188000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "480000000",
+      "b": "2229000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "144000000",
+      "b": "498000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "39595000000",
+      "b": "39595000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "57397000000",
+      "b": "57397000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1485000000",
+      "b": "1485000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "422000000",
+      "b": "422000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "352000000",
+      "b": "352000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "70000000",
+      "b": "70000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "55162000000",
+      "b": "55162000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "50874000000",
+      "b": "50874000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2354000000",
+      "b": "2354000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1932000000",
+      "b": "1932000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "328000000",
+      "b": "328000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "17802000000",
+      "b": "17802000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "17127000000",
+      "b": "17127000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1560000000",
+      "b": "1560000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "14324000000",
+      "b": "14324000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "1198000000",
+      "b": "1198000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "39000000",
+      "b": "39000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "493000000",
+      "b": "493000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "182000000",
+      "b": "182000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "43263000000",
+      "b": "82858000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "64307000000",
+      "b": "121704000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "2385000000",
+      "b": "3870000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "640000000",
+      "b": "1062000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "493000000",
+      "b": "845000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "147000000",
+      "b": "217000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "61022000000",
+      "b": "116184000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "1000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "55261000000",
+      "b": "106135000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2642000000",
+      "b": "4996000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3118000000",
+      "b": "5050000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "260000000",
+      "b": "588000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "21044000000",
+      "b": "38846000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "20571000000",
+      "b": "37698000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1523000000",
+      "b": "3083000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "17794000000",
+      "b": "32118000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "6000000",
+      "b": "12000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "1211000000",
+      "b": "2409000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "37000000",
+      "b": "76000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "309000000",
+      "b": "802000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013313",
+      "finance_nm": "신한저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "164000000",
+      "b": "346000000"
+    }
+  ]
+}

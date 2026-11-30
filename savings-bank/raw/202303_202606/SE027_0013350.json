@@ -1,0 +1,1920 @@
+{
+  "query": {
+    "financeCd": "0013350",
+    "listNo": "SE027",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "5169182000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "5530489000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "5897000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "4108034000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1403767000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "12791000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "80899000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-20887000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "463093000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4880675000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "5243038000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "4111000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3850252000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1375920000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "12755000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "81555000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21933000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "465851000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4689236000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "5039505000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "5737000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3659200000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1312996000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "61572000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "87887000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21316000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "459472000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4455279000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4779527000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3685000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3448424000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1314558000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "12860000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "99675000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21177000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "445100000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4285959000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4589078000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3640000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3325247000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1241857000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "18334000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "113276000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21186000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "435359000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "2222000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4086410000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4391341000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3340000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3286540000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1083251000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "18210000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "129471000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-23838000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "456836000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "1404000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4224339000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4523333000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3964000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3305897000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "1016199000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "110000000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "87273000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "141150000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-25780000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "463334000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "2590000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4262721000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4514333000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3290000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3478801000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "856174000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "60000000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "116068000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "152691000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-28765000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "431502000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "1566000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4208199000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4476413000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2633000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3523246000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "872735000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "77799000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "163768000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-30804000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "461966000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "820000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4140678000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4375462000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2617000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3512726000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "776180000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "83939000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "178185000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-32454000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "444752000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "671000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4081451000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4307429000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2620000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3497816000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "717655000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "89338000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "192387000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-32885000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "450682000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "568000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "3998200000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4308625000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2258000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3560831000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "655906000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "89630000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "204106000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-34254000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "548380000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "405000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4000884000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4302731000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2665000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3598165000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "610183000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "91718000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "209685000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-34803000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "545919000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "416000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4018041000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4186731000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "3326000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3610217000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "457570000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "115618000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "219991000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-35403000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "423679000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013350",
+      "finance_nm": "웰컴저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "405000000"
+    }
+  ]
+}

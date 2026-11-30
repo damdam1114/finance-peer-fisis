@@ -1,0 +1,5057 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE014",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "당분기",
+    "b": "누계"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "76454000000",
+      "b": "76454000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "131011000000",
+      "b": "131011000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4254000000",
+      "b": "4254000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "814000000",
+      "b": "814000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "814000000",
+      "b": "814000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "125808000000",
+      "b": "125808000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "26000000",
+      "b": "26000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "116518000000",
+      "b": "116518000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6537000000",
+      "b": "6537000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2727000000",
+      "b": "2727000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "135000000",
+      "b": "135000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "54557000000",
+      "b": "54557000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "54448000000",
+      "b": "54448000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "3000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "3000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "50512000000",
+      "b": "50512000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "3544000000",
+      "b": "3544000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "48000000",
+      "b": "48000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "338000000",
+      "b": "338000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "109000000",
+      "b": "109000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "74916000000",
+      "b": "151370000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "133929000000",
+      "b": "264940000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "9295000000",
+      "b": "13549000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1129000000",
+      "b": "1943000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "133000000",
+      "b": "947000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "996000000",
+      "b": "996000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "123275000000",
+      "b": "249083000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "19000000",
+      "b": "45000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "113917000000",
+      "b": "230435000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6537000000",
+      "b": "13074000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2802000000",
+      "b": "5529000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "230000000",
+      "b": "365000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "59013000000",
+      "b": "113570000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "58948000000",
+      "b": "113396000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "3000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "54113000000",
+      "b": "104625000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "4116000000",
+      "b": "7660000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "463000000",
+      "b": "511000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "251000000",
+      "b": "589000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "65000000",
+      "b": "174000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "63891000000",
+      "b": "215261000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "122742000000",
+      "b": "387682000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "7071000000",
+      "b": "20620000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "4004000000",
+      "b": "5947000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "380000000",
+      "b": "1327000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "3624000000",
+      "b": "4620000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "111476000000",
+      "b": "360559000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "26000000",
+      "b": "71000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "102218000000",
+      "b": "332653000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6796000000",
+      "b": "19870000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2436000000",
+      "b": "7965000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "191000000",
+      "b": "556000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "58851000000",
+      "b": "172421000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "58735000000",
+      "b": "172131000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "54236000000",
+      "b": "158861000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "4092000000",
+      "b": "11752000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "107000000",
+      "b": "618000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "297000000",
+      "b": "886000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "116000000",
+      "b": "290000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "54985000000",
+      "b": "270246000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "108630000000",
+      "b": "496312000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "5485000000",
+      "b": "26105000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "8611000000",
+      "b": "14558000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "4379000000",
+      "b": "5706000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "4232000000",
+      "b": "8852000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "94333000000",
+      "b": "454892000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "26000000",
+      "b": "97000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "85691000000",
+      "b": "418344000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6385000000",
+      "b": "26255000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2231000000",
+      "b": "10196000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "201000000",
+      "b": "757000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "53645000000",
+      "b": "226066000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "53532000000",
+      "b": "225663000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "10000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "1000000",
+      "b": "7000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "49934000000",
+      "b": "208795000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "3213000000",
+      "b": "14965000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "40000000",
+      "b": "658000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "342000000",
+      "b": "1228000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "113000000",
+      "b": "403000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "48544000000",
+      "b": "48544000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "84790000000",
+      "b": "84790000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3869000000",
+      "b": "3869000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "1833000000",
+      "b": "1833000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "407000000",
+      "b": "407000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "1426000000",
+      "b": "1426000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "78981000000",
+      "b": "78981000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "20000000",
+      "b": "20000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "71063000000",
+      "b": "71063000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "6073000000",
+      "b": "6073000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1825000000",
+      "b": "1825000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "107000000",
+      "b": "107000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "36246000000",
+      "b": "36246000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "36191000000",
+      "b": "36191000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "34683000000",
+      "b": "34683000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "1256000000",
+      "b": "1256000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "248000000",
+      "b": "248000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "55000000",
+      "b": "55000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "40485000000",
+      "b": "89029000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "70313000000",
+      "b": "155103000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "4145000000",
+      "b": "8014000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "153000000",
+      "b": "1986000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "80000000",
+      "b": "487000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "73000000",
+      "b": "1499000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "65907000000",
+      "b": "144888000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "17000000",
+      "b": "37000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "59984000000",
+      "b": "131047000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4266000000",
+      "b": "10339000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "1640000000",
+      "b": "3465000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "108000000",
+      "b": "215000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "29828000000",
+      "b": "66074000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "29788000000",
+      "b": "65979000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1000000",
+      "b": "3000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "28547000000",
+      "b": "63230000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "1020000000",
+      "b": "2276000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "218000000",
+      "b": "466000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "40000000",
+      "b": "95000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "37386000000",
+      "b": "126415000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "66080000000",
+      "b": "221183000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3942000000",
+      "b": "11956000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "251000000",
+      "b": "2237000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "487000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "251000000",
+      "b": "1750000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "61657000000",
+      "b": "206545000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "14000000",
+      "b": "51000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "54775000000",
+      "b": "185822000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "4168000000",
+      "b": "14507000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2700000000",
+      "b": "6165000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "230000000",
+      "b": "445000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "28694000000",
+      "b": "94768000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "28669000000",
+      "b": "94648000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "1000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "27595000000",
+      "b": "90825000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "896000000",
+      "b": "3172000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "175000000",
+      "b": "641000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "25000000",
+      "b": "120000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "35219000000",
+      "b": "161634000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "61601000000",
+      "b": "282784000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3494000000",
+      "b": "15450000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "648000000",
+      "b": "2885000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "487000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "648000000",
+      "b": "2398000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "57236000000",
+      "b": "263781000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "13000000",
+      "b": "64000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "51255000000",
+      "b": "237077000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2957000000",
+      "b": "17464000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3011000000",
+      "b": "9176000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "223000000",
+      "b": "668000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "26382000000",
+      "b": "121150000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "26348000000",
+      "b": "120996000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "25372000000",
+      "b": "116197000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "797000000",
+      "b": "3969000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "175000000",
+      "b": "816000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "34000000",
+      "b": "154000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "30698000000",
+      "b": "30698000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "54258000000",
+      "b": "54258000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3106000000",
+      "b": "3106000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "365000000",
+      "b": "365000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "365000000",
+      "b": "365000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "50630000000",
+      "b": "50630000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "13000000",
+      "b": "13000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "45555000000",
+      "b": "45555000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2403000000",
+      "b": "2403000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "2659000000",
+      "b": "2659000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "157000000",
+      "b": "157000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "23560000000",
+      "b": "23560000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "23532000000",
+      "b": "23532000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "22608000000",
+      "b": "22608000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "756000000",
+      "b": "756000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "164000000",
+      "b": "164000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "28000000",
+      "b": "28000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "32828000000",
+      "b": "63526000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "54267000000",
+      "b": "108525000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "3296000000",
+      "b": "6402000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "299000000",
+      "b": "664000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "299000000",
+      "b": "664000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "50576000000",
+      "b": "101206000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "14000000",
+      "b": "27000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "44537000000",
+      "b": "90092000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "2324000000",
+      "b": "4727000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3701000000",
+      "b": "6360000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "96000000",
+      "b": "253000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "21439000000",
+      "b": "44999000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "21405000000",
+      "b": "44937000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "3000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "20572000000",
+      "b": "43180000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "678000000",
+      "b": "1434000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "150000000",
+      "b": "314000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "34000000",
+      "b": "62000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "32708000000",
+      "b": "96234000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "52438000000",
+      "b": "160963000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "2507000000",
+      "b": "8909000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "547000000",
+      "b": "1211000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "547000000",
+      "b": "1211000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "49312000000",
+      "b": "150518000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "16000000",
+      "b": "43000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "42873000000",
+      "b": "132965000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1799000000",
+      "b": "6526000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "4624000000",
+      "b": "10984000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "72000000",
+      "b": "325000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "19730000000",
+      "b": "64729000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "19709000000",
+      "b": "64646000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "3000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "18925000000",
+      "b": "62105000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "635000000",
+      "b": "2069000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "144000000",
+      "b": "458000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "21000000",
+      "b": "83000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "31508000000",
+      "b": "127742000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "48735000000",
+      "b": "209698000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1758000000",
+      "b": "10667000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "258000000",
+      "b": "1469000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "412000000",
+      "b": "412000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "-154000000",
+      "b": "1057000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "46628000000",
+      "b": "197146000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "12000000",
+      "b": "55000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "41977000000",
+      "b": "174942000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1373000000",
+      "b": "7899000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3266000000",
+      "b": "14250000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "91000000",
+      "b": "416000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "17227000000",
+      "b": "81956000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "17190000000",
+      "b": "81836000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "3000000",
+      "b": "11000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "16632000000",
+      "b": "78737000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "414000000",
+      "b": "2483000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "139000000",
+      "b": "597000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "37000000",
+      "b": "120000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "31701000000",
+      "b": "31701000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "45757000000",
+      "b": "45757000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1102000000",
+      "b": "1102000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "11000000",
+      "b": "11000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "6000000",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "5000000",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "44575000000",
+      "b": "44575000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "8000000",
+      "b": "8000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "39848000000",
+      "b": "39848000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1450000000",
+      "b": "1450000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3269000000",
+      "b": "3269000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "69000000",
+      "b": "69000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "14056000000",
+      "b": "14056000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "14025000000",
+      "b": "14025000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "2000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "13651000000",
+      "b": "13651000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "244000000",
+      "b": "244000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "126000000",
+      "b": "126000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "31000000",
+      "b": "31000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "이자 순수익",
+      "a": "33477000000",
+      "b": "65178000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "이자수익",
+      "a": "48198000000",
+      "b": "93955000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "이자수익_예치금이자",
+      "a": "1071000000",
+      "b": "2173000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "이자수익_유가증권이자",
+      "a": "0",
+      "b": "11000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A121",
+      "account_nm": "이자수익_유가증권이자_단기매매증권",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A122",
+      "account_nm": "이자수익_유가증권이자_매도가능증권",
+      "a": "0",
+      "b": "6000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A123",
+      "account_nm": "이자수익_유가증권이자_만기보유증권",
+      "a": "0",
+      "b": "5000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "이자수익_대출채권이자",
+      "a": "47024000000",
+      "b": "91599000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A130",
+      "account_nm": "이자수익_대출채권이자_계급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A131",
+      "account_nm": "이자수익_대출채권이자_부금급부이익",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A132",
+      "account_nm": "이자수익_대출채권이자_어음할인료",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A133",
+      "account_nm": "이자수익_대출채권이자_계약금액내대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A134",
+      "account_nm": "이자수익_대출채권이자_예적금담보대출이자",
+      "a": "14000000",
+      "b": "22000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A135",
+      "account_nm": "이자수익_대출채권이자_일반자금 대출이자",
+      "a": "41741000000",
+      "b": "81589000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A136",
+      "account_nm": "이자수익_대출채권이자_종합통장 대출이자",
+      "a": "1641000000",
+      "b": "3091000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A137",
+      "account_nm": "이자수익_대출채권이자_주택자금 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A138",
+      "account_nm": "이자수익_대출채권이자_외상채권 대출이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A139",
+      "account_nm": "이자수익_대출채권이자_기타대출 채권이자",
+      "a": "3628000000",
+      "b": "6897000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "이자수익_할부금융이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "이자수익_기타이자수익",
+      "a": "103000000",
+      "b": "172000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A2",
+      "account_nm": "이자비용",
+      "a": "14721000000",
+      "b": "28777000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21",
+      "account_nm": "이자비용_예수금이자",
+      "a": "14680000000",
+      "b": "28705000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A210",
+      "account_nm": "이자비용_예수금이자_보통예금이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A211",
+      "account_nm": "이자비용_예수금이자_별단예금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A212",
+      "account_nm": "이자비용_예수금이자_계금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A213",
+      "account_nm": "이자비용_예수금이자_부금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A214",
+      "account_nm": "이자비용_예수금이자_자유적립예금 이자",
+      "a": "2000000",
+      "b": "4000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A215",
+      "account_nm": "이자비용_예수금이자_정기예금이자",
+      "a": "14106000000",
+      "b": "27757000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A216",
+      "account_nm": "이자비용_예수금이자_저축예금이자",
+      "a": "432000000",
+      "b": "676000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A217",
+      "account_nm": "이자비용_예수금이자_기업자유예금 이자",
+      "a": "22000000",
+      "b": "22000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A218",
+      "account_nm": "이자비용_예수금이자_정기적금이자",
+      "a": "116000000",
+      "b": "242000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A219",
+      "account_nm": "이자비용_예수금이자_근로자장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21A",
+      "account_nm": "이자비용_예수금이자_가계장기저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21B",
+      "account_nm": "이자비용_예수금이자_근로자우대 저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21C",
+      "account_nm": "이자비용_예수금이자_장기주택마련저축이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A21D",
+      "account_nm": "이자비용_예수금이자_기타 예수금 이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A25",
+      "account_nm": "이자비용_표지어음예수금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A22",
+      "account_nm": "이자비용_차입금이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A23",
+      "account_nm": "이자비용_사채이자",
+      "a": "0",
+      "b": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A24",
+      "account_nm": "이자비용_기타이자비용",
+      "a": "41000000",
+      "b": "72000000"
+    }
+  ]
+}

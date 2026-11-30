@@ -1,0 +1,1920 @@
+{
+  "query": {
+    "financeCd": "0010471",
+    "listNo": "SE027",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "savings-bank"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "5094412000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "5323202000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1342000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "4761052000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "371296000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "189512000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-54404000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "283194000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4613616000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4809417000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "2147000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "4280710000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "371510000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "155050000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-46090000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "241891000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "4131354000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "4364446000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1645000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3839866000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "380044000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "142891000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-37704000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "270796000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "3358694000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "3600895000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1387000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "3113380000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "368630000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "117498000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-27098000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "269299000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2870941000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "3157328000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1014000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2745015000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "310824000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "100475000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-21598000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "307985000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2567056000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2833084000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "982000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2413855000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "276644000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "141603000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-17444000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "283472000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2279001000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2462873000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1011000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "2067762000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "209697000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "184403000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-15057000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "198929000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "2103830000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2280074000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "968000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1911715000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "192063000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "175328000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14422000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "190666000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1927691000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "2095057000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "958000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1785985000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "167220000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "140894000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14320000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "181686000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1824144000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1969492000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1097000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1683806000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "150457000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "134132000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14645000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "159993000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1780231000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1909076000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1517000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1605780000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "122678000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "179101000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14589000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "143434000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1711980000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1827234000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "604000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1554217000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "92136000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "180277000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-14646000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "129900000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1784691000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1895993000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1073000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1579908000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "106946000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "208066000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-15905000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "127207000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A",
+      "account_nm": "대출채권",
+      "a": "1865226000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1",
+      "account_nm": "대출채권_대출금",
+      "a": "1971250000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A15",
+      "account_nm": "대출채권_대출금_(계 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A16",
+      "account_nm": "대출채권_대출금_(부 금 급 부 금)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A11",
+      "account_nm": "대출채권_대출금_(할 인 어 음)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A12",
+      "account_nm": "대출채권_대출금_(계약금액내대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A17",
+      "account_nm": "대출채권_대출금_(예적금담보대출)",
+      "a": "1091000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A13",
+      "account_nm": "대출채권_대출금_(일반 자금 대출)",
+      "a": "1643671000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A14",
+      "account_nm": "대출채권_대출금_(종합 통장 대출)",
+      "a": "114527000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A18",
+      "account_nm": "대출채권_대출금_(주택 자금 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A19",
+      "account_nm": "대출채권_대출금_(외상 채권 대출)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1A",
+      "account_nm": "대출채권_대출금_(C P)",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A1B",
+      "account_nm": "대출채권_대출금_(기타 대출 채권)",
+      "a": "211961000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A6",
+      "account_nm": "대출채권_할부금융채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A3",
+      "account_nm": "대출채권_이연대출부대수익(-)",
+      "a": "-16937000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A4",
+      "account_nm": "대출채권_대손충당금(-)",
+      "a": "122961000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010471",
+      "finance_nm": "페퍼저축은행",
+      "account_cd": "A5",
+      "account_nm": "대출채권_현재가치할인차금(-)",
+      "a": "0"
+    }
+  ]
+}
