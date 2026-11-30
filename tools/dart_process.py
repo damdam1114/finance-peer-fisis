@@ -2,7 +2,8 @@
 
 capital/dart/raw/ 를 읽어 capital/dart/processed/ 에 두 파일을 만든다. raw 는 수정하지 않는다.
     공시목록.csv        정기공시(사업·반기·분기보고서) 목록 + DART 뷰어 링크
-    재무요약_십억원.csv  연결재무제표 핵심 계정 (원 → 십억원)
+    재무요약_연결_십억원.csv  연결재무제표(CFS) 핵심 계정 (원 → 십억원)
+    재무요약_별도_십억원.csv  별도재무제표(OFS) 핵심 계정 — FISIS 캐피탈 통계와 같은 별도 기준
 
 기간 규칙
     FY23/FY24/FY25 : 사업보고서(11011) 당기 금액 (손익은 연간, 재무상태는 기말)
@@ -47,7 +48,7 @@ ITEMS = [
         "ifrs-full_AdditionalAllowanceRecognisedInProfitOrLossAllowanceAccountForCreditLossesOfFinancialAssets"]),
     ("영업이익", "PL", ["ifrs-full_ProfitLossFromOperatingActivities", "dart_OperatingIncomeLoss"]),
     ("법인세차감전순이익", "PL", ["ifrs-full_ProfitLossBeforeTax"]),
-    ("당기순이익(연결)", "PL", ["ifrs-full_ProfitLoss"]),
+    ("당기순이익", "PL", ["ifrs-full_ProfitLoss"]),
     ("지배기업 순이익", "PL", ["ifrs-full_ProfitLossAttributableToOwnersOfParent"]),
 ]
 
@@ -59,12 +60,10 @@ PERIODS = [
 ]
 
 
-def load_fin(cd: str, year: int, rc: str):
-    for fs in ("CFS", "OFS"):
-        p = RAW / "fin" / f"{cd}_{year}_{rc}_{fs}.json"
-        if p.exists():
-            return json.loads(p.read_text(encoding="utf-8"))
-    return None
+def load_fin(cd: str, year: int, rc: str, fs: str):
+    """fs: 'CFS'(연결) 또는 'OFS'(별도). 한쪽이 없다고 다른 쪽으로 대체하지 않는다."""
+    p = RAW / "fin" / f"{cd}_{year}_{rc}_{fs}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
 def to_num(v):
@@ -110,8 +109,9 @@ def gap(b, l):
     return g, (("△" + f"{abs(p):.1f}") if p < 0 else f"{p:.1f}")
 
 
-def build_fin():
-    cache = {(cd, y, rc): load_fin(cd, y, rc) for cd in COMPANIES for _, y, rc in PERIODS}
+def build_fin(fs: str):
+    fs_label = "연결" if fs == "CFS" else "별도"
+    cache = {(cd, y, rc): load_fin(cd, y, rc, fs) for cd in COMPANIES for _, y, rc in PERIODS}
     size = {cd: pick(cache[(cd, 2026, "11014")], "BS", ["ifrs-full_Assets"], "11014") or -1 for cd in COMPANIES}
     order = [SELF] + sorted((c for c in COMPANIES if c != SELF), key=lambda c: size[c], reverse=True)
     header = ["회사명", "corp_code", "항목", *[p[0] for p in PERIODS], "Gap금액(26.9−25.9)", "Gap%", "비고"]
@@ -121,9 +121,9 @@ def build_fin():
             vals = [pick(cache[(cd, y, rc)], kind, ids, rc) for _, y, rc in PERIODS]
             ga, gp = gap(vals[4], vals[6])
             note = "기말 잔액" if kind == "BS" else "손익: FY=연간, 반기·3분기=누적"
-            rows.append([COMPANIES[cd], cd, label, *[fmt(v) for v in vals], ga, gp, note])
+            rows.append([COMPANIES[cd], cd, label, *[fmt(v) for v in vals], ga, gp, f"{fs_label} 기준. {note}"])
     OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / "재무요약_십억원.csv"
+    path = OUT / f"재무요약_{fs_label}_십억원.csv"
     with path.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(header)
@@ -152,5 +152,6 @@ def build_list():
 
 
 if __name__ == "__main__":
-    build_fin()
+    build_fin("CFS")   # 재무요약_연결_십억원.csv
+    build_fin("OFS")   # 재무요약_별도_십억원.csv  (FISIS와 같은 별도 기준)
     build_list()

@@ -14,7 +14,9 @@
 | 캐피탈 총자산·자본 평잔, 당기순이익 | `capital/processed/수익성/규모참고_십억원.csv` | 3KB |
 | 캐피탈 고정이하여신비율·연체채권비율·충당금적립률 | `capital/processed/건전성/건전성_공시비율.csv` | 2KB |
 | 캐피탈 총채권·고정이하여신·충당금 금액 | `capital/processed/건전성/규모참고_십억원.csv` | 2KB |
-| 캐피탈 6개사 **DART 연결재무** 핵심 계정(자산·순이자이익·영업이익·당기순이익 등, 2026.9월까지) | `capital/dart/processed/재무요약_십억원.csv` | 12KB |
+| 캐피탈 6개사 **DART 별도재무**(FISIS와 같은 별도 기준) 핵심 계정, 2026.9월까지 | `capital/dart/processed/재무요약_별도_십억원.csv` | 12KB |
+| 캐피탈 6개사 **DART 연결재무** 핵심 계정, 2026.9월까지 | `capital/dart/processed/재무요약_연결_십억원.csv` | 12KB |
+| 캐피탈 FISIS 값 ↔ DART 별도·연결 대조(이상치 판정 포함) | `capital/dart/processed/FISIS_DART_대조.csv` | 17KB |
 | 캐피탈 6개사 정기공시 목록(사업·반기·분기보고서, 원문 링크) | `capital/dart/processed/공시목록.csv` | 15KB |
 | 저축은행 **업권 M/S·순위, 79사 전체** 잔액·손익 (long, **백만원**, 7시점) | `savings-bank/processed/업권MS/sb_79_2312_2606.csv` | 49KB (553행) |
 | 저축은행 ROA·ROE·경비율·수지비율 (연 1회) | `savings-bank/processed/수익성/수익성_공시비율.csv` | 4KB |
@@ -34,7 +36,7 @@
 
 | 파일/폴더 | 이유 |
 |---|---|
-| `*/raw/**`, `capital/dart/raw/**` (캐피탈 FISIS 0.6MB, 캐피탈 DART 8.8MB, 저축은행 19MB) | 원본 API 응답. 가공표(processed)에 이미 반영됨. 감사 추적용 |
+| `*/raw/**`, `capital/dart/raw/**` (캐피탈 FISIS 0.6MB, 캐피탈 DART 16MB, 저축은행 19MB) | 원본 API 응답. 가공표(processed)에 이미 반영됨. 감사 추적용 |
 | `*/schema/fisis_catalog.json` (757KB, 223KB) | 통계표·계정항목 카탈로그 전수. 사람이 읽는 용도 아님 |
 | `*/schema/fisis_catalog.md` (22KB, 14KB) | 카탈로그 요약. 새 통계표를 찾을 때만 |
 | `tools/*.py` | 수집·가공 코드. 보고서 작성에는 불필요 |
@@ -51,9 +53,9 @@
 4. **FISIS에 없는 지표:** NIM, 총영업이익률(캐피탈·저축은행 공통), 예대율·조달비용률(저축은행).
    예대율은 `자금조달/규모참고_십억원.csv`의 대출금 ÷ 예수금으로 엑셀에서 산출한다(정의는 통일경영공시와 대조 필요).
 5. **캐피탈 당기순이익은 연환산(연간 기준) 값**이라 분기 단독 손익이 아니다. 저축은행 `손익현황`은 연환산이 아니라 누적이다. 둘을 직접 비교하지 않는다.
-6. **[확인 필요] 하나캐피탈 25.6월 총자산 평잔 28,251.9십억** — 전후 분기(약 18~19천십억)와 어긋나는 FISIS 원본 이상치. 공시 원문 대조 전 인용 금지.
+6. **[FISIS 원본 이상치 확정] 하나캐피탈 25.6월 총자산 평잔 28,251.9십억**은 DART 별도 18,681.8십억과 달라 인용 금지. KB캐피탈 FY24 자본 평잔·FY25 세전이익도 의심 값(`capital/processed/README.md` 주의 9). 원본 값은 수정하지 않았다.
 7. **통일경영공시는 대체하지 않는다.** 저축은행 FISIS 데이터는 중앙회 통일경영공시(79사)의 **보완**이다. 같은 항목이 겹치면 산식이 다를 수 있다.
-8. **DART 재무(`capital/dart`)는 FISIS와 별개 출처다.** 연결 기준이고 최신이 2026.9월(3분기 누적)이다. FISIS 표(2026.6월)와 숫자·시점이 달라 한 표에 섞지 않는다. 계정 표시가 회사마다 달라 `없음`이 있다. 자세한 내용은 `capital/dart/README.md`.
+8. **FISIS 캐피탈은 별도 기준이다**(DART 별도와 대조해 확인). DART와 비교할 때는 `재무요약_별도`를 쓰고 연결과 섞지 않는다. DART 최신은 2026.9월(3분기 누적), FISIS는 2026.6월이라 시점도 다르다. **FISIS 당기순이익·ROA·ROE는 DART 별도 당기순이익과 맞지 않는 경우가 대부분이다(원인 미확인)** — 직접 비교 금지. 상세는 `capital/dart/README.md`.
 9. **업권 M/S·비율 규칙(79사 CSV).** M/S 분모는 현존 79사 합계이며 비교군 7·26사 합계로 내지 않는다. 연체율·NPL·BIS는 분자 합계 ÷ 분모 합계이고 회사별 비율 평균은 금지. M/S는 소수 첫째 자리, 숫자 검증은 기준월부터 맞춘다. 손익은 연간 누적이며 분기끼리는 전년 같은 분기와 비교한다. 단위는 **백만원**(다른 processed 표는 십억원). 상세는 `savings-bank/processed/업권MS/README.md`. **KB 26.6 이자손익은 원본 CSV(56,576)와 현재 API(53,551)가 다르다 — README "재현 검증" 확인 후 인용.**
 10. 저축은행 정기예금 비중은 값을 넣지 않았다. `정기예금 ÷ 예수금`을 엑셀 수식으로 산출한다.
 
@@ -94,7 +96,7 @@
 INDEX.md                  ← 지금 이 파일
 README.md                 ← 리포 소개·수집 사용법(수집 담당용)
 capital/processed/        ← 캐피탈 FISIS 가공표 4개 + README  ★ 보고서에서 읽는 곳
-capital/dart/processed/   ← 캐피탈 DART 재무요약·공시목록 + capital/dart/README.md ★ 보고서에서 읽는 곳
+capital/dart/processed/   ← 캐피탈 DART 재무요약(별도·연결)·FISIS 대조·공시목록 + capital/dart/README.md ★ 보고서에서 읽는 곳
 savings-bank/processed/   ← 저축은행 가공표 9개 + README ★ 보고서에서 읽는 곳
 savings-bank/processed/업권MS/ ← 79사 업권 M/S 원천(long, 백만원) + README ★ 보고서에서 읽는 곳
 shared/table_format.md    ← 표 양식 표준
