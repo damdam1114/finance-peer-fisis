@@ -1,0 +1,206 @@
+{
+ "corp_code": "00208514",
+ "corp_name": "현대캐피탈",
+ "bgn_de": "20230101",
+ "end_de": "20261130",
+ "rows": [
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_no": "20261113000883",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20261113",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2026.06)",
+   "rcept_no": "20260814002522",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20260814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.03)",
+   "rcept_no": "20260515001806",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20260515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2025.12)",
+   "rcept_no": "20260318001032",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20260318",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.09)",
+   "rcept_no": "20251114001077",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20251114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2025.06)",
+   "rcept_no": "20250814002418",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20250814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.03)",
+   "rcept_no": "20250515001767",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20250515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2024.12)",
+   "rcept_no": "20250331002733",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20250331",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.09)",
+   "rcept_no": "20241114001985",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20241114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2024.06)",
+   "rcept_no": "20240814002744",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20240814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]사업보고서 (2023.12)",
+   "rcept_no": "20240516001064",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20240516",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.03)",
+   "rcept_no": "20240516000810",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20240516",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2023.12)",
+   "rcept_no": "20240401003181",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20240401",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]분기보고서 (2023.09)",
+   "rcept_no": "20231127000430",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20231127",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.09)",
+   "rcept_no": "20231114002053",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20231114",
+   "rm": "정"
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2023.06)",
+   "rcept_no": "20230814002475",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20230814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.03)",
+   "rcept_no": "20230515002239",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20230515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00208514",
+   "corp_name": "현대캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2022.12)",
+   "rcept_no": "20230331003877",
+   "flr_nm": "현대캐피탈",
+   "rcept_dt": "20230331",
+   "rm": "연"
+  }
+ ]
+}

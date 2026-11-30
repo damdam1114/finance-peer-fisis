@@ -1,0 +1,195 @@
+{
+ "corp_code": "00152932",
+ "corp_name": "하나캐피탈",
+ "bgn_de": "20230101",
+ "end_de": "20261130",
+ "rows": [
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_no": "20261116001412",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20261116",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2026.06)",
+   "rcept_no": "20260814001847",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20260814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.03)",
+   "rcept_no": "20260515001925",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20260515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "[첨부정정]사업보고서 (2025.12)",
+   "rcept_no": "20260410003360",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20260410",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2025.12)",
+   "rcept_no": "20260316000663",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20260316",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.09)",
+   "rcept_no": "20251114000620",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20251114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2025.06)",
+   "rcept_no": "20250814001622",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20250814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.03)",
+   "rcept_no": "20250515000865",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20250515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2024.12)",
+   "rcept_no": "20250317000495",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20250317",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.09)",
+   "rcept_no": "20241114001375",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20241114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2024.06)",
+   "rcept_no": "20240814000720",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20240814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.03)",
+   "rcept_no": "20240516000969",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20240516",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2023.12)",
+   "rcept_no": "20240314001086",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20240314",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.09)",
+   "rcept_no": "20231114002042",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20231114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2023.06)",
+   "rcept_no": "20230814002350",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20230814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.03)",
+   "rcept_no": "20230515001981",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20230515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00152932",
+   "corp_name": "하나캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2022.12)",
+   "rcept_no": "20230315001084",
+   "flr_nm": "하나캐피탈",
+   "rcept_dt": "20230315",
+   "rm": "연"
+  }
+ ]
+}

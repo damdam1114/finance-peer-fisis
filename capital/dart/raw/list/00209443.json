@@ -1,0 +1,195 @@
+{
+ "corp_code": "00209443",
+ "corp_name": "우리금융캐피탈",
+ "bgn_de": "20230101",
+ "end_de": "20261130",
+ "rows": [
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_no": "20261116001986",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20261116",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]반기보고서 (2026.06)",
+   "rcept_no": "20260923000468",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20260923",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2026.06)",
+   "rcept_no": "20260814003517",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20260814",
+   "rm": "정"
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.03)",
+   "rcept_no": "20260515001692",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20260515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2025.12)",
+   "rcept_no": "20260313000957",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20260313",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.09)",
+   "rcept_no": "20251114002444",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20251114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2025.06)",
+   "rcept_no": "20250814003453",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20250814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.03)",
+   "rcept_no": "20250515001560",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20250515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2024.12)",
+   "rcept_no": "20250318000865",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20250318",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.09)",
+   "rcept_no": "20241114001903",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20241114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2024.06)",
+   "rcept_no": "20240814003945",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20240814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.03)",
+   "rcept_no": "20240516001734",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20240516",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2023.12)",
+   "rcept_no": "20240314001079",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20240314",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.09)",
+   "rcept_no": "20231114002260",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20231114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2023.06)",
+   "rcept_no": "20230814002677",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20230814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.03)",
+   "rcept_no": "20230515002429",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20230515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00209443",
+   "corp_name": "우리금융캐피탈",
+   "stock_code": "033660",
+   "corp_cls": "E",
+   "report_nm": "[첨부추가]사업보고서 (2022.12)",
+   "rcept_no": "20230316001500",
+   "flr_nm": "우리금융캐피탈",
+   "rcept_dt": "20230316",
+   "rm": "연"
+  }
+ ]
+}

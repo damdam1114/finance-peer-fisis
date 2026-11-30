@@ -1,0 +1,195 @@
+{
+ "corp_code": "00137456",
+ "corp_name": "신한캐피탈",
+ "bgn_de": "20230101",
+ "end_de": "20261130",
+ "rows": [
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_no": "20261116002096",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20261116",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2026.06)",
+   "rcept_no": "20260814003305",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20260814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.03)",
+   "rcept_no": "20260515001408",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20260515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2025.12)",
+   "rcept_no": "20260331003674",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20260331",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.09)",
+   "rcept_no": "20251114001714",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20251114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2025.06)",
+   "rcept_no": "20250814001378",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20250814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.03)",
+   "rcept_no": "20250514001179",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20250514",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2024.12)",
+   "rcept_no": "20250331000197",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20250331",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.09)",
+   "rcept_no": "20241114001823",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20241114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2024.06)",
+   "rcept_no": "20240814002338",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20240814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.03)",
+   "rcept_no": "20240516000816",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20240516",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]사업보고서 (2023.12)",
+   "rcept_no": "20240516000693",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20240516",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2023.12)",
+   "rcept_no": "20240329001681",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20240329",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.09)",
+   "rcept_no": "20231114001813",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20231114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2023.06)",
+   "rcept_no": "20230814002232",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20230814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.03)",
+   "rcept_no": "20230515001093",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20230515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00137456",
+   "corp_name": "신한캐피탈",
+   "stock_code": "",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2022.12)",
+   "rcept_no": "20230330001049",
+   "flr_nm": "신한캐피탈",
+   "rcept_dt": "20230330",
+   "rm": "연"
+  }
+ ]
+}

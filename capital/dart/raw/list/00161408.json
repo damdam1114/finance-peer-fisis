@@ -1,0 +1,228 @@
+{
+ "corp_code": "00161408",
+ "corp_name": "KB캐피탈",
+ "bgn_de": "20230101",
+ "end_de": "20261130",
+ "rows": [
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_no": "20261116000149",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20261116",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2026.06)",
+   "rcept_no": "20260814001742",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2026.03)",
+   "rcept_no": "20260515000612",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "rcept_no": "20260331004951",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260331",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "rcept_no": "20260317000642",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260317",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]사업보고서 (2025.12)",
+   "rcept_no": "20260317000609",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260317",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2025.12)",
+   "rcept_no": "20260313001068",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20260313",
+   "rm": "정연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.09)",
+   "rcept_no": "20251114001334",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20251114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2025.06)",
+   "rcept_no": "20250814002123",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20250814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2025.03)",
+   "rcept_no": "20250515002506",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20250515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2024.12)",
+   "rcept_no": "20250314001558",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20250314",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.09)",
+   "rcept_no": "20241114002741",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20241114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "[기재정정]반기보고서 (2024.06)",
+   "rcept_no": "20240814004453",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20240814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2024.06)",
+   "rcept_no": "20240814003165",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20240814",
+   "rm": "정"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2024.03)",
+   "rcept_no": "20240516000596",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20240516",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2023.12)",
+   "rcept_no": "20240314000449",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20240314",
+   "rm": "연"
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.09)",
+   "rcept_no": "20231114000758",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20231114",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "반기보고서 (2023.06)",
+   "rcept_no": "20230814000866",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20230814",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "분기보고서 (2023.03)",
+   "rcept_no": "20230515000822",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20230515",
+   "rm": ""
+  },
+  {
+   "corp_code": "00161408",
+   "corp_name": "케이비캐피탈",
+   "stock_code": "021960",
+   "corp_cls": "E",
+   "report_nm": "사업보고서 (2022.12)",
+   "rcept_no": "20230316000472",
+   "flr_nm": "케이비캐피탈",
+   "rcept_dt": "20230316",
+   "rm": "연"
+  }
+ ]
+}
