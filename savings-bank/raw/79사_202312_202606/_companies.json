@@ -1,0 +1,397 @@
+[
+ {
+  "finance_cd": "0010478",
+  "finance_nm": "CK저축은행",
+  "finance_path": "저축은행/CK저축은행"
+ },
+ {
+  "finance_cd": "0010358",
+  "finance_nm": "HB저축은행",
+  "finance_path": "저축은행/HB저축은행"
+ },
+ {
+  "finance_cd": "0010390",
+  "finance_nm": "고려저축은행",
+  "finance_path": "저축은행/고려저축은행"
+ },
+ {
+  "finance_cd": "0010391",
+  "finance_nm": "국제저축은행",
+  "finance_path": "저축은행/국제저축은행"
+ },
+ {
+  "finance_cd": "0010421",
+  "finance_nm": "금화저축은행",
+  "finance_path": "저축은행/금화저축은행"
+ },
+ {
+  "finance_cd": "0010449",
+  "finance_nm": "남양저축은행",
+  "finance_path": "저축은행/남양저축은행"
+ },
+ {
+  "finance_cd": "0010388",
+  "finance_nm": "다올저축은행",
+  "finance_path": "저축은행/다올저축은행"
+ },
+ {
+  "finance_cd": "0010485",
+  "finance_nm": "대명상호저축은행",
+  "finance_path": "저축은행/대명상호저축은행"
+ },
+ {
+  "finance_cd": "0010437",
+  "finance_nm": "대백저축은행",
+  "finance_path": "저축은행/대백저축은행"
+ },
+ {
+  "finance_cd": "0012840",
+  "finance_nm": "대신저축은행",
+  "finance_path": "저축은행/대신저축은행"
+ },
+ {
+  "finance_cd": "0010553",
+  "finance_nm": "대아상호저축은행",
+  "finance_path": "저축은행/대아상호저축은행"
+ },
+ {
+  "finance_cd": "0010568",
+  "finance_nm": "대원상호저축은행",
+  "finance_path": "저축은행/대원상호저축은행"
+ },
+ {
+  "finance_cd": "0010526",
+  "finance_nm": "대한저축은행",
+  "finance_path": "저축은행/대한저축은행"
+ },
+ {
+  "finance_cd": "0010528",
+  "finance_nm": "더블저축은행",
+  "finance_path": "저축은행/더블저축은행"
+ },
+ {
+  "finance_cd": "0010363",
+  "finance_nm": "더케이저축은행",
+  "finance_path": "저축은행/더케이저축은행"
+ },
+ {
+  "finance_cd": "0010527",
+  "finance_nm": "동양저축은행",
+  "finance_path": "저축은행/동양저축은행"
+ },
+ {
+  "finance_cd": "0010574",
+  "finance_nm": "동원제일저축은행",
+  "finance_path": "저축은행/동원제일저축은행"
+ },
+ {
+  "finance_cd": "0010551",
+  "finance_nm": "드림저축은행",
+  "finance_path": "저축은행/드림저축은행"
+ },
+ {
+  "finance_cd": "0010349",
+  "finance_nm": "디비저축은행",
+  "finance_path": "저축은행/디비저축은행"
+ },
+ {
+  "finance_cd": "0010404",
+  "finance_nm": "디에이치저축은행",
+  "finance_path": "저축은행/디에이치저축은행"
+ },
+ {
+  "finance_cd": "0010550",
+  "finance_nm": "라온저축은행",
+  "finance_path": "저축은행/라온저축은행"
+ },
+ {
+  "finance_cd": "0010556",
+  "finance_nm": "머스트삼일저축은행",
+  "finance_path": "저축은행/머스트삼일저축은행"
+ },
+ {
+  "finance_cd": "0010430",
+  "finance_nm": "모아저축은행",
+  "finance_path": "저축은행/모아저축은행"
+ },
+ {
+  "finance_cd": "0010354",
+  "finance_nm": "민국저축은행",
+  "finance_path": "저축은행/민국저축은행"
+ },
+ {
+  "finance_cd": "0010378",
+  "finance_nm": "바로저축은행",
+  "finance_path": "저축은행/바로저축은행"
+ },
+ {
+  "finance_cd": "0010453",
+  "finance_nm": "부림저축은행",
+  "finance_path": "저축은행/부림저축은행"
+ },
+ {
+  "finance_cd": "0013002",
+  "finance_nm": "비엔케이저축은행",
+  "finance_path": "저축은행/비엔케이저축은행"
+ },
+ {
+  "finance_cd": "0010457",
+  "finance_nm": "삼정저축은행",
+  "finance_path": "저축은행/삼정저축은행"
+ },
+ {
+  "finance_cd": "0012120",
+  "finance_nm": "삼호저축은행",
+  "finance_path": "저축은행/삼호저축은행"
+ },
+ {
+  "finance_cd": "0010473",
+  "finance_nm": "상상인저축은행",
+  "finance_path": "저축은행/상상인저축은행"
+ },
+ {
+  "finance_cd": "0010508",
+  "finance_nm": "상상인플러스저축은행",
+  "finance_path": "저축은행/상상인플러스저축은행"
+ },
+ {
+  "finance_cd": "0010468",
+  "finance_nm": "세람상호저축은행",
+  "finance_path": "저축은행/세람상호저축은행"
+ },
+ {
+  "finance_cd": "0010533",
+  "finance_nm": "센트럴저축은행",
+  "finance_path": "저축은행/센트럴저축은행"
+ },
+ {
+  "finance_cd": "0010572",
+  "finance_nm": "솔브레인저축은행",
+  "finance_path": "저축은행/솔브레인저축은행"
+ },
+ {
+  "finance_cd": "0010534",
+  "finance_nm": "스마트저축은행",
+  "finance_path": "저축은행/스마트저축은행"
+ },
+ {
+  "finance_cd": "0010350",
+  "finance_nm": "스카이저축은행",
+  "finance_path": "저축은행/스카이저축은행"
+ },
+ {
+  "finance_cd": "0010521",
+  "finance_nm": "스타저축은행",
+  "finance_path": "저축은행/스타저축은행"
+ },
+ {
+  "finance_cd": "0013313",
+  "finance_nm": "신한저축은행",
+  "finance_path": "저축은행/신한저축은행"
+ },
+ {
+  "finance_cd": "0010509",
+  "finance_nm": "아산저축은행",
+  "finance_path": "저축은행/아산저축은행"
+ },
+ {
+  "finance_cd": "0012889",
+  "finance_nm": "아이비케이저축은행",
+  "finance_path": "저축은행/아이비케이저축은행"
+ },
+ {
+  "finance_cd": "0010448",
+  "finance_nm": "안국저축은행",
+  "finance_path": "저축은행/안국저축은행"
+ },
+ {
+  "finance_cd": "0010463",
+  "finance_nm": "안양저축은행",
+  "finance_path": "저축은행/안양저축은행"
+ },
+ {
+  "finance_cd": "0010345",
+  "finance_nm": "애큐온저축은행",
+  "finance_path": "저축은행/애큐온저축은행"
+ },
+ {
+  "finance_cd": "0010370",
+  "finance_nm": "에스비아이저축은행",
+  "finance_path": "저축은행/에스비아이저축은행"
+ },
+ {
+  "finance_cd": "0010569",
+  "finance_nm": "에스앤티저축은행",
+  "finance_path": "저축은행/에스앤티저축은행"
+ },
+ {
+  "finance_cd": "0012711",
+  "finance_nm": "엔에이치저축은행",
+  "finance_path": "저축은행/엔에이치저축은행"
+ },
+ {
+  "finance_cd": "0010439",
+  "finance_nm": "엠에스상호저축은행",
+  "finance_path": "저축은행/엠에스상호저축은행"
+ },
+ {
+  "finance_cd": "0010464",
+  "finance_nm": "영진저축은행",
+  "finance_path": "저축은행/영진저축은행"
+ },
+ {
+  "finance_cd": "0011551",
+  "finance_nm": "예가람저축은행",
+  "finance_path": "저축은행/예가람저축은행"
+ },
+ {
+  "finance_cd": "0010562",
+  "finance_nm": "오성저축은행",
+  "finance_path": "저축은행/오성저축은행"
+ },
+ {
+  "finance_cd": "0010346",
+  "finance_nm": "오에스비저축은행",
+  "finance_path": "저축은행/오에스비저축은행"
+ },
+ {
+  "finance_cd": "0013351",
+  "finance_nm": "오케이저축은행",
+  "finance_path": "저축은행/오케이저축은행"
+ },
+ {
+  "finance_cd": "0010510",
+  "finance_nm": "오투저축은행",
+  "finance_path": "저축은행/오투저축은행"
+ },
+ {
+  "finance_cd": "0010488",
+  "finance_nm": "우리금융저축은행",
+  "finance_path": "저축은행/우리금융저축은행"
+ },
+ {
+  "finance_cd": "0010418",
+  "finance_nm": "우리저축은행",
+  "finance_path": "저축은행/우리저축은행"
+ },
+ {
+  "finance_cd": "0013350",
+  "finance_nm": "웰컴저축은행",
+  "finance_path": "저축은행/웰컴저축은행"
+ },
+ {
+  "finance_cd": "0010438",
+  "finance_nm": "유니온상호저축은행",
+  "finance_path": "저축은행/유니온상호저축은행"
+ },
+ {
+  "finance_cd": "0010389",
+  "finance_nm": "유안타저축은행",
+  "finance_path": "저축은행/유안타저축은행"
+ },
+ {
+  "finance_cd": "0010467",
+  "finance_nm": "융창저축은행",
+  "finance_path": "저축은행/융창저축은행"
+ },
+ {
+  "finance_cd": "0010419",
+  "finance_nm": "인성저축은행",
+  "finance_path": "저축은행/인성저축은행"
+ },
+ {
+  "finance_cd": "0010426",
+  "finance_nm": "인천저축은행",
+  "finance_path": "저축은행/인천저축은행"
+ },
+ {
+  "finance_cd": "0011767",
+  "finance_nm": "제이티저축은행",
+  "finance_path": "저축은행/제이티저축은행"
+ },
+ {
+  "finance_cd": "0013308",
+  "finance_nm": "제이티친애저축은행",
+  "finance_path": "저축은행/제이티친애저축은행"
+ },
+ {
+  "finance_cd": "0010366",
+  "finance_nm": "조은저축은행",
+  "finance_path": "저축은행/조은저축은행"
+ },
+ {
+  "finance_cd": "0010575",
+  "finance_nm": "조흥저축은행",
+  "finance_path": "저축은행/조흥저축은행"
+ },
+ {
+  "finance_cd": "0010576",
+  "finance_nm": "진주저축은행",
+  "finance_path": "저축은행/진주저축은행"
+ },
+ {
+  "finance_cd": "0010560",
+  "finance_nm": "참저축은행",
+  "finance_path": "저축은행/참저축은행"
+ },
+ {
+  "finance_cd": "0010489",
+  "finance_nm": "청주저축은행",
+  "finance_path": "저축은행/청주저축은행"
+ },
+ {
+  "finance_cd": "0013127",
+  "finance_nm": "케이비저축은행",
+  "finance_path": "저축은행/케이비저축은행"
+ },
+ {
+  "finance_cd": "0010359",
+  "finance_nm": "키움예스저축은행",
+  "finance_path": "저축은행/키움예스저축은행"
+ },
+ {
+  "finance_cd": "0010456",
+  "finance_nm": "키움저축은행",
+  "finance_path": "저축은행/키움저축은행"
+ },
+ {
+  "finance_cd": "0010471",
+  "finance_nm": "페퍼저축은행",
+  "finance_path": "저축은행/페퍼저축은행"
+ },
+ {
+  "finance_cd": "0010460",
+  "finance_nm": "평택저축은행",
+  "finance_path": "저축은행/평택저축은행"
+ },
+ {
+  "finance_cd": "0010356",
+  "finance_nm": "푸른저축은행",
+  "finance_path": "저축은행/푸른저축은행"
+ },
+ {
+  "finance_cd": "0013166",
+  "finance_nm": "하나저축은행",
+  "finance_path": "저축은행/하나저축은행"
+ },
+ {
+  "finance_cd": "0010537",
+  "finance_nm": "한국투자저축은행",
+  "finance_path": "저축은행/한국투자저축은행"
+ },
+ {
+  "finance_cd": "0010492",
+  "finance_nm": "한성저축은행",
+  "finance_path": "저축은행/한성저축은행"
+ },
+ {
+  "finance_cd": "0010477",
+  "finance_nm": "한화저축은행",
+  "finance_path": "저축은행/한화저축은행"
+ },
+ {
+  "finance_cd": "0010416",
+  "finance_nm": "흥국저축은행",
+  "finance_path": "저축은행/흥국저축은행"
+ }
+]
