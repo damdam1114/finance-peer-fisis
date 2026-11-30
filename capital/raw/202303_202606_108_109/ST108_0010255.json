@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0010255",
+    "listNo": "ST108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1422501000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "40496000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1289274000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1289262000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "12000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "134747000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1420363000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "38956000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1283381000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1283371000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "9000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "138419000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1450861000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "37352000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1315492000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1315486000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "5000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "136104000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1496590000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "37979000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1370416000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1370413000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "3000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "127389000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1546715000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "38156000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1425589000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1425587000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "2000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "123340000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1654374000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "37924000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1535549000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1535548000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "120055000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1700938000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "37250000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1587969000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1587968000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "114004000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1732775000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "35257000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1633666000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1633666000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "105089000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1743879000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "35541000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1654039000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1654039000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "99195000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1782559000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "36949000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1700270000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1700270000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "93896000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1835471000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "37291000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1756172000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1756172000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "92341000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1878584000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "38946000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1807006000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1807006000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "85944000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1913472000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "41190000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1841034000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1841034000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "88925000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2022938000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "45799000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1956054000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1956054000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "85783000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010255",
+      "finance_nm": "우리금융캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}

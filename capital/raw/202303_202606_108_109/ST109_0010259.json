@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0010259",
+    "listNo": "ST109",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2539854000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "374183000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "908989000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1896030000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1896030000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3848000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2360000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1488000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "3457000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "512000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "2945000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "92722000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "8991000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2368681000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "352134000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "819696000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1754879000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1754879000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3371000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2260000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1111000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "6182000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "267000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "5915000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "129031000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "7699000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2278769000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "338242000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "744699000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1690405000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1690405000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "2823000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2033000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "790000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "2356000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "356000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "2000000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "170184000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "6575000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2322669000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "327784000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "675106000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1769419000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1769419000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3106000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1919000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1187000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "1042000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "131000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "911000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "196333000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "5547000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2207439000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "321953000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "623492000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1636361000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1636361000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3299000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2055000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1243000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "4489000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "732000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "3757000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "257595000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "4695000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2060947000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "306625000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "560788000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1497702000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1497702000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3364000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2249000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1115000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "9151000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "448000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "8703000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "293351000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "3985000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "1972655000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "280473000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "481400000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1423863000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1423863000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "3543000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2003000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "1539000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "8979000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "249000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "8729000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "333090000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "3394000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2093005000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "262644000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "420768000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1529188000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1529188000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "4415000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2180000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "2235000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "9456000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "417000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "9039000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "390452000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "2909000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "1982356000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "248683000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "374215000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1409401000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1409401000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "2068000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1725000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "343000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "14560000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "99000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "14461000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "429990000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "2471000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "1893257000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "204789000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "285475000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1346093000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1346093000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "2680000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1696000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "984000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "12554000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "247000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "12307000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "451097000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "2097000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "1905075000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "182853000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "249474000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1331776000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1331776000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "2072000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1425000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "647000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "27720000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "383000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "27337000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "476962000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1866000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2058831000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "168315000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "233426000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1453543000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1453543000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "1667000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1240000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "427000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "23330000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "77000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "23253000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "514622000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1628000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2026485000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "154783000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "223638000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1392362000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1392362000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "2303000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1326000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "977000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "18211000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "151000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "18060000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "544587000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1401000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "2041177000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "138776000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "205285000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1403353000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1403353000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "1558000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "1013000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "544000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "14532000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "14532000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "555350000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010259",
+      "finance_nm": "롯데캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "1210000000"
+    }
+  ]
+}

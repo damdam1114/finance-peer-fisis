@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0010271",
+    "listNo": "ST108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15167650000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "571577000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "15739148000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "15739147000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "80000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": ""
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15732397000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "548704000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16281026000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16281025000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "75000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15931468000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "567535000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16498930000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16498930000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "73000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "16411329000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "594219000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "17005477000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "17005477000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "71000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "16265588000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "616562000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16882082000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16882082000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "69000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "16124968000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "603417000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16728349000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16728349000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "37000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15825240000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "586411000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16411615000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16411615000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "35000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15803340000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "596237000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16399554000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16399554000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "22000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15479475000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "583615000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16063069000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16063069000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "21000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15519939000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "571466000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16091385000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16091385000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "20000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15934014000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "568370000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16502365000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16502365000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "20000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "16189299000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "617407000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16806687000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16806687000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "19000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "16012006000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "637753000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16649742000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16649742000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "18000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "15760454000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "675799000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "16436236000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "16436236000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "17000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010271",
+      "finance_nm": "현대캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}

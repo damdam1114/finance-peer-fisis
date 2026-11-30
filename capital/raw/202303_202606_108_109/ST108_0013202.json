@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0013202",
+    "listNo": "ST108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "275699000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "677000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "266655000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "248710000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "17945000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": ""
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "8366000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "287113000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "768000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "277306000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "263585000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "13721000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "9039000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "317507000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1115000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "305162000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "295095000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "10067000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "11230000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "337652000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1252000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "323177000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "316188000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "6989000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "13224000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "369098000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "841000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "352800000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "348036000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "4764000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "15457000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "403700000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "504000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "383346000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "379944000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "3403000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "19850000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "433817000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-4000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "407082000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "404588000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "2494000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "26737000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "467622000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-224000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "435777000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "434142000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1635000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "32069000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "497056000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-850000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "463569000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "462446000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1122000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "34337000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "513284000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-1614000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "481837000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "481021000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "816000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "33061000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "538693000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-1843000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "506229000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "505687000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "542000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "34306000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "565662000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-1458000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "532045000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "531746000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "299000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "35075000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "598881000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-1251000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "563698000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "563512000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "186000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "36433000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "663099000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "-963000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "622526000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "622408000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "118000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0013202",
+      "finance_nm": "메리츠캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "41537000000"
+    }
+  ]
+}

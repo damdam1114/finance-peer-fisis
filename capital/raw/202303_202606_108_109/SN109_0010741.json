@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0010741",
+    "listNo": "SN109",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "281365000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "1020000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "279946000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "279946000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "2439000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2439000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "262442000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "894000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "261187000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "261187000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "2149000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2149000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "244421000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "886000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "243182000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "243182000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "2125000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "2125000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "268415000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "308000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "268013000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "268013000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "710000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "710000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "257632000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "311000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "257234000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "257234000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "709000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "709000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "263673000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "308000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "263294000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "263294000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "687000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "687000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "244118000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "306000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "243755000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "243755000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "669000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "669000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "237944000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "339000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "237410000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "237410000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "873000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "873000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "203805000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "223000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "203468000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "203468000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "560000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "560000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "180395000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "157000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "180210000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "180210000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "342000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "342000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "168257000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "114000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "168180000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "168180000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "191000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "191000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "171299000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "532000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "171308000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "171308000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "523000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "523000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "170931000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "509000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "170919000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "170919000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "521000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "521000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "148566000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A1",
+      "account_nm": "리스자산_(대손충당금 등)",
+      "a": "546000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A2",
+      "account_nm": "리스자산_운용리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A3",
+      "account_nm": "리스자산_금융리스자산",
+      "a": "148604000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "148604000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A4",
+      "account_nm": "리스자산_해지리스자산",
+      "a": "508000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "508000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A5",
+      "account_nm": "리스자산_선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A6",
+      "account_nm": "리스자산_렌탈자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010741",
+      "finance_nm": "㈜아이비케이캐피탈",
+      "account_cd": "A7",
+      "account_nm": "리스자산_기타",
+      "a": "0"
+    }
+  ]
+}

@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0010268",
+    "listNo": "ST108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1149271000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "2005000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1151275000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "966811000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "184464000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1137089000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "2365000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1139455000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "960772000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "178683000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1225428000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "2053000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1227480000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1056599000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "170881000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1319173000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "3207000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1322380000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1156389000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "165991000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1433082000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "3308000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1436390000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1270569000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "165821000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1568966000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "3784000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1572749000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1407662000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "165088000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1642548000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "48503000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1691051000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1535981000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "155070000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1676064000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "7990000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1684055000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1580699000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "103356000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1672802000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "8151000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1680953000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1592472000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "88481000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1691809000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "10230000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1702038000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1624238000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "77800000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1702308000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "12624000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1714932000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1646670000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "68263000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1737719000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "14848000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1752567000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1693467000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "59101000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1724005000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "15936000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1739940000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1689403000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "50537000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1750872000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "16281000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "1767153000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "1722246000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "44907000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}

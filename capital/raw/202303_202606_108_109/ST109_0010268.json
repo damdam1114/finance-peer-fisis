@@ -1,0 +1,2032 @@
+{
+  "query": {
+    "financeCd": "0010268",
+    "listNo": "ST109",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "4475905000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "562628000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "1617635000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1784372000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1784372000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "21552000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "20738000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "814000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "1614975000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "4704276000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "631062000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "1875437000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1649144000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1649144000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "20000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "20000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "20690000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "19795000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "894000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "1790047000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "4844279000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "720076000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2075583000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1519075000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1519075000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "47000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "47000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "13263000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "11261000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "2001000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "1956387000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5142678000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "832896000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2311192000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1457627000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1457627000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "98000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "98000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "53246000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "17826000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "35420000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "2153412000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5219016000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "955421000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2451181000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1376295000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1376295000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "163000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "163000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "9701000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "8385000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "1316000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "2337097000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5387535000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1076417000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2574445000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1270848000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1270848000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "31000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "31000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "14309000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "13882000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "427000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "2604319000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5472043000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1203136000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2656981000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1169148000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1169148000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "10678000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "2571000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "8108000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "2838372000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5641297000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1342154000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2709541000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1198981000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1198981000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "16392000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "4607000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "11785000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3058538000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5739851000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1477756000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2721893000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1217825000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1217825000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "20477000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "7658000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "12819000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3257410000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "5909858000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1604002000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2754712000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1385411000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1385411000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "20773000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "4503000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "16270000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3352965000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "6023014000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1709094000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2743410000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1583493000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1583493000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "20607000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "5416000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "15192000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3384597000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "6171144000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1802169000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2826599000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1705625000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1705625000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "40296000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "13184000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "27112000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3400793000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "6253063000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1885068000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2857753000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "1896954000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "1896954000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "28590000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "7829000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "20761000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3354834000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "리스자산",
+      "a": "6352458000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "1945660000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "운용리스자산",
+      "a": "2845747000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "금융리스자산",
+      "a": "2044929000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A31",
+      "account_nm": "금융리스자산_원화금융리스자산",
+      "a": "2044929000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A32",
+      "account_nm": "금융리스자산_외화금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "해지리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A41",
+      "account_nm": "해지리스자산_해지금융리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A42",
+      "account_nm": "해지리스자산_해지금융리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A43",
+      "account_nm": "리스자산_해지리스자산_해지운용리스채권",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "선급리스자산",
+      "a": "30684000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A51",
+      "account_nm": "리스자산_선급리스자산_원화운용선급리스자산",
+      "a": "8355000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A52",
+      "account_nm": "리스자산_선급리스자산_외화운용선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A53",
+      "account_nm": "리스자산_선급리스자산_원화금융선급리스자산",
+      "a": "22329000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A54",
+      "account_nm": "리스자산_선급리스자산_외화금융선급리스자산",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A8",
+      "account_nm": "리스자산_연불판매미수금",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A6",
+      "account_nm": "렌탈자산",
+      "a": "3376759000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010268",
+      "finance_nm": "하나캐피탈㈜",
+      "account_cd": "A7",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}

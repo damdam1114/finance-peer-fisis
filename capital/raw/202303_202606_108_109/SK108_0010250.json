@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0010250",
+    "listNo": "SK108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2669347000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "19261000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "2688608000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "2684842000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "3766000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2829932000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "25080000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "2855012000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "2852161000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "2851000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2921721000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "30554000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "2952274000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "2950041000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "2233000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3004313000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "35197000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3039509000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3037729000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1780000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3115612000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "35778000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3151390000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3149924000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1466000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3183825000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "39688000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3223512000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3222375000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "1137000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3200748000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "42287000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3243035000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3242148000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "887000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3143920000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "53845000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3197765000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3197058000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "708000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3149199000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "54144000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3203342000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3202816000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "526000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3134853000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "58522000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3193374000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3192997000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "377000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3138509000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "45843000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3184352000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3184064000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "288000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3090652000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "39854000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3130506000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3130289000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "217000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3098879000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "45379000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3144257000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3144055000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "202000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3052787000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "54067000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "3106854000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "3106669000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "185000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010250",
+      "finance_nm": "케이비캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}

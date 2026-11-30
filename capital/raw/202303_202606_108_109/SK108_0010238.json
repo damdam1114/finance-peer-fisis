@@ -1,0 +1,1024 @@
+{
+  "query": {
+    "financeCd": "0010238",
+    "listNo": "SK108",
+    "term": "Q",
+    "startBaseMm": "202303",
+    "endBaseMm": "202606",
+    "sector": "capital"
+  },
+  "columns": {
+    "a": "금액"
+  },
+  "unit": "원",
+  "rows": [
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "4677000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "483000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "353000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "346000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "7000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "4806000000"
+    },
+    {
+      "base_month": "202303",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "3884000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "517000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "304000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "297000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "7000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "4097000000"
+    },
+    {
+      "base_month": "202306",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2934000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "454000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "226000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "226000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "3162000000"
+    },
+    {
+      "base_month": "202309",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "2146000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "443000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "182000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "182000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "2407000000"
+    },
+    {
+      "base_month": "202312",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "1253000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "468000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "151000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "151000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "1570000000"
+    },
+    {
+      "base_month": "202403",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "823000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "460000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "107000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "107000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "1175000000"
+    },
+    {
+      "base_month": "202406",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "499000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "470000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "76000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "76000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "893000000"
+    },
+    {
+      "base_month": "202409",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "343000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "135000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "66000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "66000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "411000000"
+    },
+    {
+      "base_month": "202412",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "212000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "121000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "53000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "53000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "279000000"
+    },
+    {
+      "base_month": "202503",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "110000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "109000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "42000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "42000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "177000000"
+    },
+    {
+      "base_month": "202506",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "59000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "103000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "37000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "37000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "125000000"
+    },
+    {
+      "base_month": "202509",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "17000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "100000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "31000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "31000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "87000000"
+    },
+    {
+      "base_month": "202512",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "12000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "100000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "25000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "25000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "87000000"
+    },
+    {
+      "base_month": "202603",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A",
+      "account_nm": "할부금융자산",
+      "a": "7000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A1",
+      "account_nm": "(대손충당금 등)",
+      "a": "99000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A2",
+      "account_nm": "내구재할부금융",
+      "a": "19000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A21",
+      "account_nm": "내구재할부금융_자동차할부금융",
+      "a": "19000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A22",
+      "account_nm": "내구재할부금융_가전제품할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A23",
+      "account_nm": "내구재할부금융_기타내구재할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A3",
+      "account_nm": "주택할부금융",
+      "a": "0"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A4",
+      "account_nm": "기계류할부금융",
+      "a": "87000000"
+    },
+    {
+      "base_month": "202606",
+      "finance_cd": "0010238",
+      "finance_nm": "신한캐피탈㈜",
+      "account_cd": "A5",
+      "account_nm": "기타",
+      "a": "0"
+    }
+  ]
+}
